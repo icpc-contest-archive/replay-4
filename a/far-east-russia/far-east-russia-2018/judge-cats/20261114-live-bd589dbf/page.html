@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://imcs.dvfu.ru/cats/problems?cid=1821567;lang=en;rows=100">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+<meta name='csrf-token-name' content='csrftoken'/>
+<meta name='csrf-token-value' content='18e7d71ea7f6a7eee598bfec57dbffde9e36c9d51b39f1d7092a37309c45b0b45f6b657c1ac3adb6'/>
+<meta name='hmac-token-name' content='Ajax-Token'/>
+
+<meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta http-equiv="Content-Security-Policy" content="script-src imcs.dvfu.ru/cats/js/ 'nonce-xsHv7mvvmpKvBPgUISfNsw0uNOFxmC0g'">
+<link rel="shortcut icon" href="../../../../_assets/e8/e8585e08423b8f06213c2cfcf2fc30075beb1723.ico" type="image/x-icon">
+<title>ACM 2018   - problems</title>
+
+<link rel="stylesheet" type="text/css" href="../../../../_assets/5c/5c37040507fc6df4d89966c16d39717cdfd6d875.css">
+  <script charset="utf-8" src="/67fc9fc3e2236f99826dd5c2.js?1789017291827"></script>
+<script src="js/lib/jquery.min.js"></script>
+
+
+
+  <script src="js/lib/ace/ace.js"></script>
+  <script src="js/lib/ace/ext-language_tools.js"></script>
+  <script src="js/editor.js"></script>
+  
+
+
+<script nonce="xsHv7mvvmpKvBPgUISfNsw0uNOFxmC0g">
+window.addEventListener('load', function() {
+  var switch_lang = function(e) {
+    e.preventDefault();
+    var lang = this.innerText.toLowerCase();
+    var d = document;
+    d.location = d.location.pathname + '?lang=' + lang + ';' +
+      d.location.search.replace(/([\?&;])lang=\w+[&;]?/, '$1').replace('?', '');
+  };
+  var langs = document.getElementById('switch_lang').getElementsByTagName('a');
+  for (var i = 0; i < langs.length; ++i) {
+    langs[i].addEventListener('click', switch_lang);
+  }
+});
+</script>
+<style>
+  .last_verdict { display: inline-block; width: 2em; padding: 2px; border-radius: 3px; }
+  .last_verdict a { color: inherit; font-weight: inherit; }
+
+  td.problem_radio { width: 3%; height: 100%; padding: 0; margin: 0; }
+  td.problem_radio label { display: block; width: 100%; height: 100%; vertical-align: middle; }
+  td.problem_radio label a { vertical-align: middle; }
+  span.pcode input { width: 2em; }
+  span.pcode input.modified { background-color: #fffd9d; }
+  input[type=color] {
+    width: 1.2em;
+    height: 1.2em;
+    padding: 0; margin: 0; border: 0; background-color: inherit;
+    vertical-align: middle;
+  }
+  .yscroll { display: block; overflow-y: scroll; max-height: 7ex; }
+
+  .dl_missed a { color: #901010; }
+
+  .problem_submit table { border-collapse: collapse; }
+  .problem_submit table tr.sep { border-top: 1px dotted #4040ff; padding-top: 10px; }
+  .problem_submit table tr.sep td { padding-top: 10px; }
+  .problem_submit table td { padding: 3px; }
+  .problem_submit table td input[type!=checkbox] { width: 97%; }
+
+  div#tabbed_header > a {
+    border: 1px solid blue;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    background-color: white;
+    display: block;
+    float: left;
+    height: 20px;
+    color: black;
+    padding: 2px 5px;
+  }
+  div#tabbed_header div {
+    float: left;
+    border-bottom: 2px solid blue;
+    height: 24px;
+    width: 8px;
+  }
+  div#tabbed_header div:last-child {
+    float: none;
+    overflow: hidden;
+    width: auto;
+  }
+  div#tabbed_header { padding: 0; width: 100%; overflow: hidden; }
+  div#edit_tabs > div { margin-top: 5px; min-width: 300px; }
+
+  tr.topic_row { position: relative; }
+  div.toggle_topic { position: absolute; right: 0; top: 3px; }
+  div.toggle_topic > span { font-weight: normal; font-size: small; }
+  a.js_toggle_topic {
+    display: inline-block;
+    padding: 1px 5px;
+    transition: 0.25s ease-in-out;
+  }
+  a.js_toggle_topic:after { content: 'v'; }
+  a.js_toggle_topic.collapsed { transform: rotate(90deg); }
+}
+</style>
+<style>/*<body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://imcs.dvfu.ru/cats/problems?cid=1821567;lang=en;rows=100">https://imcs.dvfu.ru/cats/problems?cid=1821567;lang=en;rows=100</a> (live fetch 2026-11-14)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/far-east-russia-2018.html">far-east-russia-2018</a>  <a href="https://web.archive.org/web/*/https://imcs.dvfu.ru/cats/problems?cid=1821567;lang=en;rows=100">wayback</a>  <a href="https://imcs.dvfu.ru/cats/problems?cid=1821567;lang=en;rows=100">live</a></div>
+<noscript><img src="../../../../_assets/44/44927a770ed913b4c6743c287714d8505daf4a52.gif" width="0" height="0" alt="" /></noscript>
+*/</style>
+</head>
+<body>
+<table class="iface header">
+  <tr>
+    <td class="logo"><a href="about?cid=1821567;sid=" title="CATS"></a></td>
+    <td class="contest_title"><a href="problems?cid=1821567;sid=">ACM 2018</a></td>
+    <td class="elapsed">
+      <p id="switch_lang">        <a href="contests?cid=1821567;lang=ru;sid=">ru</a>         <a href="contests?cid=1821567;lang=en;sid=" class="selected">en</a>         <a href="contests?cid=1821567;lang=cn;sid=">cn</a>       </p>
+      <span>
+        <span id="elapsed">time since start: 2932 d. 06:53</span><br>
+        page last updated: <span id="server_time">14.11.2026 16:58</span>
+        </span>
+    </td>
+  </tr>
+</table>
+
+<table class="iface">
+  <tr class="main_menu top">
+    <td><a href="login">login</a><a href="contests?cid=1821567;sid=">courses / contests</a><a class="main_menu_selected" href="problems?cid=1821567;sid=">problems</a><a href="users?cid=1821567;sid=">participants</a><a href="console?cid=1821567;sid=;uf=500638">console</a><a href="import_sources?cid=1821567;sid=">modules</a><a href="compilers?cid=1821567;sid=">compilers</a><a href="keywords?cid=1821567;sid=">keywords</a><a href="rank_table?cache=1;cid=1821567;hide_virtual=1;sid=">rank table</a></td>
+    <td><a href="about?cid=1821567;sid=">about</a><a href="problems_all?cid=1821567;sid=">archive</a><a href="registration?cid=1821567;sid=">register</a></td>
+  </tr>
+  <tr class="sub_menu">
+    <td colspan="2"><a href="./static/problem_text-cid-1821567.html?nosubmit=1">for printing</a><span class="sub_sub_menu"><a href="./static/problem_text-cid-1821567-pl-en.html?nosubmit=1">en</a><a href="./static/problem_text-cid-1821567-pl-ru.html?nosubmit=1">ru</a></span><a href="./static/problem_text-cid-1821567.html">all problems</a><span class="sub_sub_menu"><a href="./static/problem_text-cid-1821567-pl-en.html">en</a><a href="./static/problem_text-cid-1821567-pl-ru.html">ru</a></span><a href="contest_params?cid=1821567;id=1821567;sid=">contest details</a></td>
+  </tr>
+</table>
+<div class="main_page">
+<div><span class="messages" id="messages"></span></div>
+<svg version="2.0" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+<symbol id="download_icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="arcs" stroke="currentColor">
+  <path d="M3 15v4c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2v-4M17 9l-5 5-5-5M12 12.8V2.5"></path>
+</symbol></svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+<symbol id="external_link_icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor">
+  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+  <polyline points="15 3 21 3 21 9" />
+  <line x1="10" y1="14" x2="21" y2="3" />
+</symbol></svg>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+<symbol id="hide_icon" viewBox="0 0 330 330" stroke="currentColor">
+  <path d="M325.607,304.394l-63.479-63.479c38.57-29.035,63.522-64.92,65.247-67.437c3.501-5.11,3.501-11.846,0-16.956
+    c-2.925-4.269-72.659-104.544-162.371-104.544c-25.872,0-50.075,8.345-71.499,20.313L25.607,4.394
+    c-5.857-5.858-15.355-5.858-21.213,0c-5.858,5.858-5.858,15.355,0,21.213l63.478,63.478C29.299,118.12,4.35,154.006,2.625,156.523
+    c-3.5,5.109-3.5,11.845,0,16.955c2.925,4.268,72.65,104.546,162.378,104.546c25.868,0,50.069-8.345,71.493-20.314l67.897,67.898
+    C307.323,328.536,311.161,330,315,330c3.839,0,7.678-1.464,10.606-4.394C331.465,319.749,331.465,310.252,325.607,304.394z
+    M165.003,81.977c60.26,0,113.408,60.338,131.257,83.022c-9.673,12.294-29.705,35.629-55.609,54.439L115.673,94.461
+    C131.079,86.902,147.736,81.977,165.003,81.977z M165.003,248.023c-60.285,0-113.439-60.364-131.273-83.037
+    c9.651-12.303,29.652-35.658,55.574-54.47l124.99,124.99C198.884,243.084,182.236,248.023,165.003,248.023z"/>
+</symbol></svg>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+<symbol id="save_icon" viewBox="0 0 461 461" fill="currentColor" stroke-width="10" stroke="currentColor">
+<path d="M427.137,0C408.93,0,51.379,0,32.865,0C14.743,0,0,14.743,0,32.865v394.272c0,18.122,14.743,32.865,32.865,32.865
+  c0,0,374.895,0,394.272,0c18.122,0,32.865-14.743,32.865-32.865V32.865C460.001,14.743,445.258,0,427.137,0z M245.812,30h50.995
+  v54.466h-50.995V30z M107.198,30h108.615v69.466c0,8.284,6.716,15,15,15h80.995c8.284,0,15-6.716,15-15V30h26.377v119.636H107.198
+  V30z M107.007,430.001V308.673h245.986v121.328H107.007z M430.002,427.137L430.002,427.137c-0.001,1.58-1.286,2.865-2.866,2.865
+  h-44.143V293.673c0-8.284-6.716-15-15-15H92.007c-8.284,0-15,6.716-15,15v136.328H32.865c-1.58,0-2.865-1.285-2.865-2.865V32.865
+  C30,31.285,31.285,30,32.865,30h44.333v134.636c0,8.284,6.716,15,15,15h275.986c8.284,0,15-6.716,15-15V30h43.953
+  c1.58,0,2.865,1.285,2.865,2.865V427.137z"/>
+</symbol></svg>
+
+
+
+
+
+
+
+
+
+
+<p>You must <a href="login?cid=1821567;redir=BQoDAAAABBcHMTgyMTU2NwAAAANjaWQKCHByb2JsZW1zAAAAAWYXAmVuAAAABGxhbmcXAzEwMAAAAARyb3dz;sid=">log in</a> to participate in this contest.</p>
+
+
+
+
+<p>Far Eastern regional contest of NEERC ACM ICPC</p>
+
+
+
+
+
+
+
+
+<form method="post" enctype="multipart/form-data" action="problems?cid=1821567;sid=" accept-charset="UTF-8" name="problems_form">
+<table class="listview_header">
+<tr>
+<td width="40%">
+  <input type="hidden" name="submitted" value="1" />
+  <button type="submit" name="do_search" id="do_search" value="1" style="min-width: 50px; width: 15%;" class="button">search</button>
+  <span class="nobr">
+  <input type="text" name="search" id="search" value="" style="min-width: 100px; width: 70%;" maxlength="100" class="bordered" />
+  <a href="problems?cid=1821567;sid=;search=" class="listview_dropper" id="clear_search" title="clear search">&#xD7;</a>  </span>
+  
+</td>
+<td>
+  
+</td>
+<td>
+  
+  <button type="submit" name="visible" value="1" class="button">show</button>   <select name="rows"><option value="10">10  </option><option value="20">20  </option><option value="30">30  </option><option value="40">40  </option><option value="50">50  </option><option value="100" selected="selected">100  </option><option value="200">200  </option><option value="300">300  </option>  </select>
+  <div id="pages_top" class="pages" title="1 .. 10">  pages:
+  <span class="bordered"><a href="problems?cid=1821567;sid=;page=0" class="current_link">1</a></span></div>
+
+</td>
+</tr>
+</table>
+
+<script nonce="xsHv7mvvmpKvBPgUISfNsw0uNOFxmC0g">
+function _hide(el) { el.style.display = 'none'; }
+function _toggle(el) { el.style.display = el.style.display === 'block' ? 'none' : 'block'; }
+
+function _add_search(text, comma) {
+  var i = document.getElementById('search');
+  if (comma && i.value && i.value.substring(i.value.length - 1) !== ',')
+    i.value += ',';
+  i.value += text;
+}
+
+function activate_search_hint(a, comma, type) {
+  var ul = a.nextElementSibling;
+  if (ul) {
+    _toggle(ul);
+    if (ul.style.display === 'none')
+      return;
+  }
+  _add_search(a.text + (type == 2 ? '()' : ''), comma);
+}
+
+function add_search(field, value) { _add_search(field + '=' + value, true); }
+
+function click_enum() {
+  var a = this;
+  var i = document.getElementById('search');
+  if (i.value && i.value.substring (i.value.length - 2) === '()')
+    i.value = i.value.substring(0, i.value.length - 1) + a.text + ')';
+  else {
+    
+    if (i.value && '<>='.indexOf(i.value.charAt(i.value.length - 1)) < 0)
+      i.value += '==';
+    i.value += a.text;
+  }
+  _hide(document.getElementById('search_hint'));
+}
+
+var handlers = {
+  toggle_search_hints: function (e) {
+    e.preventDefault();
+    var s = document.getElementById('search_hint');
+    _toggle(s);
+    var ul = s.getElementsByTagName('ul');
+    for (var i = 0; i < ul.length; ++i)
+      ul[i].style.display = 'none';
+  },
+
+  toggle_select_cols: function (e) {
+    e.preventDefault();
+    _hide(document.getElementById('csv'));
+    _toggle(document.getElementById('select_cols'));
+  },
+
+  toggle_csv: function (e) {
+    e.preventDefault();
+    _hide(document.getElementById('select_cols'));
+    _toggle(document.getElementById('csv'));
+  },
+
+  link_to_csv: function () {
+    var csv = document.getElementById('csv');
+    var fields = csv.getElementsByTagName('input');
+    var p = '';
+    for (var i = 0; i < fields.length; ++i) {
+      if (fields[i].checked) {
+        if (p) p = p + ',';
+        p = p + fields[i].value;
+      }
+    }
+    if (p) {
+      var dl = document.location;
+      window.open([ dl.protocol, '//', dl.host, dl.pathname, dl.search, ';csv=', p ].join(''), '_blank');
+    }
+  },
+
+  clear_search: function (e) {
+    e.preventDefault();
+    var s = document.getElementById('search');
+    if (s.value === '') return;
+    s.value = '';
+    document.getElementById('do_search').click();
+    return false;
+  }
+};
+
+function add_click_fn(fn) { return function (a) { a.addEventListener('click', fn); }; }
+
+function apply_cell_search(root) {
+  var cell_search = function (e) {
+    var a = this;
+    e.preventDefault();
+    add_search(a.getAttribute('data-field'), a.getAttribute('data-value'));
+  };
+  root.querySelectorAll('a.add_search').forEach(add_click_fn(cell_search));
+  var cell_search_any = function (e) {
+    var a = this;
+    e.preventDefault();
+    _add_search(a.getAttribute('data-search'), true);
+  };
+  root.querySelectorAll('a.add_search_any').forEach(add_click_fn(cell_search_any));
+}
+
+
+window.addEventListener('load', function() {  Object.keys(handlers).forEach(function (h) {
+    var el = document.getElementById(h);
+    if (el) el.addEventListener('click', handlers[h]);
+  });
+  var add_search_op = function() { _add_search(this.innerText, false); };
+  document.querySelectorAll('#search_ops a').forEach(add_click_fn(add_search_op));
+
+  document.querySelectorAll('#search_hint td.drop ul li a').forEach(add_click_fn(click_enum));
+  for (var type = 0; type <= 2; ++type) { (function() {
+    var t = type;
+    var onclick = function() { activate_search_hint(this, true, t); };
+    document.querySelectorAll('#search_hint td.sh' + type + ' > a').forEach(add_click_fn(onclick));
+  })(); }
+
+  apply_cell_search(document);
+  });
+
+</script>
+
+<table class="listview bordered cell_search highlight">
+
+
+
+
+<tr class="odd problem_row" id="pr_1906124" data-code="A">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1906124.html" target="_blank">
+  
+  A</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1906124.html" target="_blank">Alphabetic replacement</a>
+          <span class="nobr">[<a href="problem_download?cid=1821567;pid=1906123;sid=" title="package" download="A_1906123.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+
+
+<tr class="even problem_row" id="pr_1910385" data-code="B">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1910385.html" target="_blank">
+  
+  B</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1910385.html" target="_blank">Biota</a>
+          <span class="nobr">[<a href="problem_download?cid=1821567;pid=1910380;sid=" title="package" download="B_1910380.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+
+
+<tr class="odd problem_row" id="pr_1831564" data-code="C">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1831564.html" target="_blank">
+  
+  C</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1831564.html" target="_blank">Cyclic state machine</a>
+          <span class="nobr">[<a href="problem_download?cid=1821567;pid=1831528;sid=" title="package" download="C_1831528.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+
+
+<tr class="even problem_row" id="pr_1856640" data-code="D">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1856640.html" target="_blank">
+  
+  D</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1856640.html" target="_blank">Dense schedule</a>
+          <span class="nobr">[<a href="problem_download?cid=1821567;pid=1851477;sid=" title="package" download="D_1851477.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+
+
+<tr class="odd problem_row" id="pr_1910441" data-code="E">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1910441.html" target="_blank">
+  
+  E</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1910441.html" target="_blank">Easy patrol</a>
+          <span class="nobr">[<a href="problem_download?cid=1821567;pid=1910438;sid=" title="package" download="E_1910438.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+
+
+<tr class="even problem_row" id="pr_1832936" data-code="F">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1832936.html" target="_blank">
+  
+  F</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1832936.html" target="_blank">Fancy substring</a>
+          <span class="nobr">[<a href="problem_download?cid=1821567;pid=1832935;sid=" title="package" download="F_1832935.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+
+
+<tr class="odd problem_row" id="pr_1821979" data-code="G">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1821979.html" target="_blank">
+  
+  G</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1821979.html" target="_blank">Great triangle</a>
+          <span class="nobr">[<a href="problem_download?cid=1821567;pid=1821973;sid=" title="package" download="G_1821973.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+
+
+<tr class="even problem_row" id="pr_1913726" data-code="H">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1913726.html" target="_blank">
+  
+  H</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1913726.html" target="_blank">Highway cycle</a>
+          <span class="nobr">[<a href="problem_download?cid=1821567;pid=1913724;sid=" title="package" download="H_1913724.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+
+
+<tr class="odd problem_row" id="pr_1911246" data-code="I">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1911246.html" target="_blank">
+  
+  I</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1911246.html" target="_blank">Interactive increment</a>
+  [<a href="./static/problem_text-cpid-1911246-pl-ru.html">ru</a>]        <span class="nobr">[<a href="problem_download?cid=1821567;pid=1911238;sid=" title="package" download="I_1911238.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+
+
+<tr class="even problem_row" id="pr_1913578" data-code="J">
+
+<td class="narrow nobr">
+  <a href="./static/problem_text-cpid-1913578.html" target="_blank">
+  
+  J</a>
+</td>
+<td>
+  
+  <a href="./static/problem_text-cpid-1913578.html" target="_blank">Jigsaw separation</a>
+          <span class="nobr">[<a href="problem_download?cid=1821567;pid=1913576;sid=" title="package" download="J_1913576.zip"><svg width="15" height="15"><use xlink:href="#download_icon"/></svg></a>]</span>
+</td>
+
+
+<td class="num"></td>
+
+</tr>
+
+</table>
+<div class="pages" title="1 .. 10">  pages:
+  <span class="bordered"><a href="problems?cid=1821567;sid=;page=0" class="current_link">1</a></span></div>
+
+
+
+</form>
+<script nonce="xsHv7mvvmpKvBPgUISfNsw0uNOFxmC0g">
+  $(function() { Editor.set_syntax('ed_p1821567', 'de_id'); });
+</script>
+
+<script nonce="xsHv7mvvmpKvBPgUISfNsw0uNOFxmC0g">
+
+function tr_animate(rows, total_time_sec, onrow, onfinish) {
+  var i = 0;
+  var steps = 5;
+  var rows_per_step = Math.ceil(rows.length / steps);
+  var interval = setInterval(function () {
+    for (var j = 0; j < rows_per_step; ++j) {
+      if (i >= rows.length) {
+        clearInterval(interval);
+        onfinish();
+        return;
+      }
+      onrow($(rows[i++]));
+    }
+  }, total_time_sec / steps * 1000);
+}
+
+function toggle_topic(e) {
+  e.preventDefault();
+  var el = $(this);
+  var prefix = el.parents('th').data('topic');
+  var rows = $('tr.problem_row').filter(function (_, tr) {
+    var code = $(tr).data('code');
+    return code !== undefined && code.toString().startsWith(prefix);
+  });
+  var topic_headers = $('tr.col_defs').filter(function (_, tr) {
+    return $(tr).children('th').data('topic') === prefix;
+  }).find('a.js_toggle_topic');
+
+  var dur_str = el.css('transition-duration');
+  var duration = dur_str.substr(0, dur_str.length - 1) * 1;
+  var was_collapsed = el.hasClass('collapsed');
+  if (was_collapsed)
+    topic_headers.removeClass('collapsed');
+  else
+    topic_headers.addClass('collapsed');
+  tr_animate(rows, duration,
+    function (row) {
+      if (was_collapsed) row.show(); else row.hide();
+    },
+    function() {
+      el.parent().children('span').text(
+        was_collapsed || !rows.length ? '' : '+' + rows.length);
+    });
+}
+
+$(function() { $('a.js_toggle_topic').click(toggle_topic); });
+
+</script>
+
+</div>
+<table class="iface" style="flex-shrink: 0;">
+<tr class="footer top">
+  <td>
+    &nbsp;current user:
+    anonymous
+  </td>
+  <td>
+    <a href="https://github.com/klenin/cats-main">
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: bottom;">
+  <title>GitHub repository</title>
+  <g id="Octicons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+    <g id="mark-github" fill="#000000">
+      <path d="M8,0 C3.58,0 0,3.58 0,8 C0,11.54 2.29,14.53 5.47,15.59 C5.87,15.66 6.02,15.42 6.02,15.21 C6.02,15.02 6.01,14.39 6.01,13.72 C4,14.09 3.48,13.23 3.32,12.78 C3.23,12.55 2.84,11.84 2.5,11.65 C2.22,11.5 1.82,11.13 2.49,11.12 C3.12,11.11 3.57,11.7 3.72,11.94 C4.44,13.15 5.59,12.81 6.05,12.6 C6.12,12.08 6.33,11.73 6.56,11.53 C4.78,11.33 2.92,10.64 2.92,7.58 C2.92,6.71 3.23,5.99 3.74,5.43 C3.66,5.23 3.38,4.41 3.82,3.31 C3.82,3.31 4.49,3.1 6.02,4.13 C6.66,3.95 7.34,3.86 8.02,3.86 C8.7,3.86 9.38,3.95 10.02,4.13 C11.55,3.09 12.22,3.31 12.22,3.31 C12.66,4.41 12.38,5.23 12.3,5.43 C12.81,5.99 13.12,6.7 13.12,7.58 C13.12,10.65 11.25,11.33 9.47,11.53 C9.76,11.78 10.01,12.26 10.01,13.01 C10.01,14.08 10,14.94 10,15.21 C10,15.42 10.15,15.67 10.55,15.59 C13.71,14.53 16,11.53 16,8 C16,3.58 12.42,0 8,0 L8,0 Z" id="Shape"></path>
+    </g>
+  </g>
+</svg>
+ development</a><a href="docs/index.en.html">documentation</a><a href="docs/authors.html">&copy; 2002-2022 Authors</a>
+  </td>
+</tr>
+<tr class="footer2">
+  <td class="footer_image">
+    &nbsp;<span class="timing">0.016s 0.003s 34</span>
+
+  </td>
+  <td>
+    <a href="https://dvfu.ru"> Far Eastern Federal University &nbsp;</a>
+  </td>
+</tr>
+</table>
+
+</body>
+</html>
+

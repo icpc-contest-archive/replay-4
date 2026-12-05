@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://open.kattis.com/problem-sources/2024%20ICPC%20North%20America%20Championship">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <!-- Load sentry as early as possible -->
+            <script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "de832f010202881b0ece838b28141cda1d5890d7",
+                environment: "edu",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded'                ],
+                ignoreUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problem_source"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+    Problems from 2024 ICPC North America Championship     &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="../../../../_assets/c7/c7f6698f94efb9a38ca8dcc2b984907789f736dc.css" rel="stylesheet">
+    <script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" src="/assets/85d76cccc270baca2b8c8b9e2db53d4f/jquery/dist/jquery.min.js"></script>
+    <script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" src="/assets/85d76cccc270baca2b8c8b9e2db53d4f/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="module" src="/js/495de6b37acb4e96e30dfa8111332cb2/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="../../../../_assets/8a/8a95704235150bd2f09e6c7d76a3c42b26434531.css" rel="stylesheet">
+
+            <link href="../../../../_assets/21/21418da274bca44dd186064107610c19b1aab5ad.css" rel="stylesheet">
+        <link href="../../../../_assets/c1/c1ae93d29c8c82bad6137e328494617fde8aa8a7.css" rel="stylesheet">
+            <link href="../../../../_assets/b2/b28395451aa0ba349639585964a8e0c6ba9d97e3.css" rel="stylesheet">
+        <link href="../../../../_assets/47/47b40352305ca37ee961a4599742585aee3e2908.css" rel="stylesheet">
+            <link href="../../../../_assets/e4/e428cdffa0a168a8a136c034789adf204f1a24fb.css" rel="stylesheet">
+        <link href="../../../../_assets/ee/eedf9d20880313b768f5f7754b2606b10f88acce.css" rel="stylesheet">
+                <link href="../../../../_assets/e3/e322eecc8d9372bcdd9fc033ba95fc9a46e3fee4.css" rel="stylesheet">
+        <link href="../../../../_assets/a0/a07fcfa8900ceb157545cfc1d47aaeb59abb4cbc.css" rel="stylesheet">
+            <link href="../../../../_assets/f0/f0093308aa52c4e04379e59fc111da0a6f4fe816.css" rel="stylesheet">
+        <link href="../../../../_assets/b6/b60b8a4df73be7c6ded859f2fa99668fe91ac1c3.css" rel="stylesheet">
+            <link href="../../../../_assets/ea/ea39ec5b145c83edcd8907dcec812cf984d3f913.css" rel="stylesheet">
+        <link href="../../../../_assets/47/47db5d5500cf1e95642adb454a5c02e37dab107a.css" rel="stylesheet">
+            <link href="../../../../_assets/fb/fb3c550cacaf3d1ba2fb1a5bcbe473f437d4e8a4.css" rel="stylesheet">
+        <link href="../../../../_assets/ad/adcee32f9ee097afa0aab9388f2342639a14036f.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="../../../../_assets/83/83bd94108b585cf90234f58141b8dd71fb199689.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="../../../../_assets/79/79918b03ed4571d7d2a4b83aaf5a6ff9ab070aa2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="../../../../_assets/91/91b899f536017e303068508435efc0865894bf77.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+</head>
+
+<body class=" l-body_grid"  >
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://open.kattis.com/problem-sources/2024%20ICPC%20North%20America%20Championship">https://open.kattis.com/problem-sources/2024%20ICPC%20North%20America%20Champion (2024-07-22 10:19)</a> (Wayback snapshot 2024-07-22 10:19; fetched 2026-11-02)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/nac-2024.html">nac-2024</a>  <a href="https://web.archive.org/web/20240722101941/https://open.kattis.com/problem-sources/2024%20ICPC%20North%20America%20Championship">wayback</a>  <a href="https://open.kattis.com/problem-sources/2024%20ICPC%20North%20America%20Championship">live</a></div>
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="../../../../_assets/03/03219b8c52f46766d7a7b273ca6e7c20f09567cf.png" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="module" src="/js/495de6b37acb4e96e30dfa8111332cb2/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  " title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="../../../../_assets/1f/1fc6815562480c3520219c7f201a11cb1dc7e434.png" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+            
+        </div>
+    </div>
+</header>
+
+<script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">
+    jQuery(function($) {
+        $('.page_header-arrow_expand_collapse').click(function() {
+            $('body').toggleClass('header-collapsed');
+        });
+    });
+</script>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+<div class="top_bar ">
+    <script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="module" src="/js/495de6b37acb4e96e30dfa8111332cb2/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                    <a href="/problem-sources" class="breadcrumb-link">Problem sources</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    
+    Problems from 2024 ICPC North America Championship    
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section tooltip-right-container top_bar-section-small">
+
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+    
+    
+
+    
+    
+    
+    
+
+
+
+
+
+<div class="l-report_grid">
+    <section class="strip">
+                    <div class="strip-item">
+                <h1>
+                                            Problems from 2024 ICPC North America Championship
+                                    </h1>
+                            </div>
+                            <form method="GET" name="table_filters"><input type="hidden" name="order" value="title_link"><div class="strip-item-secondary flex flex-row flex-wrap gap-4"><div class="flex flex-wrap items-center gap-3 "><div><select id="btn_kattis_language" name="f_language" class="select2 submission-filter-dropdown"><option value="-1" >Any language</option><option value="en" >English</option><option value="se" >Davvisámegiella</option><option value="zh" >中文</option><option value="is" >Íslenska</option><option value="et" >Eesti</option><option value="ru" >Pусский</option><option value="no" >Norsk</option><option value="pt" >Português</option><option value="ja" >日本語</option><option value="lt" >Lietuvių kalba</option><option value="pl" >Polszczyzna</option><option value="sv" >Svenska</option><option value="lv" >Latviešu valoda</option><option value="es" >Español</option><option value="da" >Dansk</option><option value="de" >Deutsch</option><option value="fr" >Français</option><option value="uk" >Українська</option><option value="fi" >Suomalainen</option></select></div><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">jQuery(function ($) {$('#btn_kattis_language').change(function () {document.forms.table_filters.submit();});});</script></div><div class="select-list-label"><a href="#" onclick="window.location = window.location.pathname">Clear filters</a></div></div></form><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" >document.getElementById('show-more-btn')?.addEventListener('click', () => {const moreFilters = document.getElementById('more-filters');moreFilters.classList.toggle('strip-item-is-expanded');const expanded = moreFilters.classList.contains('strip-item-is-expanded');const url = new URL(document.URL);if (expanded) {url.searchParams.set('show_more_filters', 'on');document.getElementById('show_more_filters').value = 'on';} else {url.searchParams.delete('show_more_filters');document.getElementById('show_more_filters').value = 'off';}window.history.replaceState({}, null, url);});</script><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="module" src="/js/495de6b37acb4e96e30dfa8111332cb2/modules/load_select.js"></script>
+            </section>
+
+    <article class="report_grid-full l-strip_list">
+        <div class="strip strip-item-plain">
+            
+    <script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="module" src="/js/495de6b37acb4e96e30dfa8111332cb2/pages/problems/modal_add_to_session.js"></script>
+    <div id="modal-add_to_session" class="modal modal-add_to_session is-hidden is-list-parent text-left">
+        <article class="modal-wrapper max-h-full overflow-y-hidden">
+            <i class="fas fa-times modal-close"></i>
+            <div class="modal-content strip-plain h-full">
+                <h2 class="heading-h1 text-center modal-content-item whitespace-normal-wrap"></h2>
+                <div class="table-wrapper scrollable-container">
+                    <table class="table2">
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>Add</th>
+                                <th>Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                                    </tbody>
+                    </table>
+                </div>
+            </div>
+        </article>
+    </div>
+
+            <section class="strip strip-item-plain" data-cy="problems-table">
+                <div class="strip strip-item-plain"><div class="table-wrapper">         <table class="table2 "><thead><tr><th class="  "><div class="flex whitespace-nowrap"><a href="javascript:void(0)" id="btn_kattis_sort_title_link" class="col-title">Name</a><span class="sort-indicator"><i class="fa fa-sort-down active-indicator"></i><i class="fa fa-sort sort-directions"></i></span><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">jQuery(function ($) {$('#btn_kattis_sort_title_link').click(function () {var searchParams = new URLSearchParams(window.location.search);searchParams.set("order", "-title_link");window.location.search = searchParams.toString();});});</script></div></th><th class="  "><div class="flex whitespace-nowrap"><a href="javascript:void(0)" id="btn_kattis_sort_fastest_solution" class="col-title">Fastest</a><span class="sort-indicator"><i class="fa fa-sort sort-directions"></i></span><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">jQuery(function ($) {$('#btn_kattis_sort_fastest_solution').click(function () {var searchParams = new URLSearchParams(window.location.search);searchParams.set("order", "-fastest_solution");window.location.search = searchParams.toString();});});</script></div></th><th class="  "><div class="flex whitespace-nowrap"><a href="javascript:void(0)" id="btn_kattis_sort_shortest_solution" class="col-title">Shortest</a><span class="sort-indicator"><i class="fa fa-sort sort-directions"></i></span><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">jQuery(function ($) {$('#btn_kattis_sort_shortest_solution').click(function () {var searchParams = new URLSearchParams(window.location.search);searchParams.set("order", "-shortest_solution");window.location.search = searchParams.toString();});});</script></div></th><th class="  "><div class="flex whitespace-nowrap"><a href="javascript:void(0)" id="btn_kattis_sort_submissions" class="col-title">Total</a><span class="sort-indicator"><i class="fa fa-sort sort-directions"></i></span><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">jQuery(function ($) {$('#btn_kattis_sort_submissions').click(function () {var searchParams = new URLSearchParams(window.location.search);searchParams.set("order", "-submissions");window.location.search = searchParams.toString();});});</script></div></th><th class="  "><div class="flex whitespace-nowrap"><a href="javascript:void(0)" id="btn_kattis_sort_accepted_submissions" class="col-title">Acc.</a><span class="sort-indicator"><i class="fa fa-sort sort-directions"></i></span><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">jQuery(function ($) {$('#btn_kattis_sort_accepted_submissions').click(function () {var searchParams = new URLSearchParams(window.location.search);searchParams.set("order", "-accepted_submissions");window.location.search = searchParams.toString();});});</script></div></th><th class="  "><div class="flex whitespace-nowrap"><a href="javascript:void(0)" id="btn_kattis_sort_submission_ratio" class="col-title">Ratio</a><span class="sort-indicator"><i class="fa fa-sort sort-directions"></i></span><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">jQuery(function ($) {$('#btn_kattis_sort_submission_ratio').click(function () {var searchParams = new URLSearchParams(window.location.search);searchParams.set("order", "-submission_ratio");window.location.search = searchParams.toString();});});</script></div></th><th class="  "><div class="flex whitespace-nowrap"><a href="javascript:void(0)" id="btn_kattis_sort_difficulty_data" class="col-title">Difficulty</a><span class="sort-indicator"><i class="fa fa-sort sort-directions"></i></span><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="text/javascript">jQuery(function ($) {$('#btn_kattis_sort_difficulty_data').click(function () {var searchParams = new URLSearchParams(window.location.search);searchParams.set("order", "-difficulty_data");window.location.search = searchParams.toString();});});</script></div></th><th class="  ">Languages</th><th class="table-item-autofit  text-right"></th></tr></thead><tbody><tr><td class=" "><a href="/problems/arresteddevelopment"  >Arrested Development</a></td><td class=" ">0.08</td><td class=" ">200</td><td class=" ">153</td><td class=" ">72</td><td class=" ">47%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">5.8</span>Hard</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/arresteddevelopment/en">en</a></span></td><td class="text-right "><a href="/problems/arresteddevelopment/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/champernownesubstring"  >Champernowne Substring</a></td><td class=" ">0.02</td><td class=" ">2601</td><td class=" ">75</td><td class=" ">19</td><td class=" ">25%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">7.0</span>Hard</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/champernownesubstring/en">en</a></span></td><td class="text-right "><a href="/problems/champernownesubstring/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/comparator"  >Comparator</a></td><td class=" ">0.05</td><td class=" ">2584</td><td class=" ">63</td><td class=" ">32</td><td class=" ">51%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">5.5</span>Hard</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/comparator/en">en</a></span></td><td class="text-right "><a href="/problems/comparator/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/dihedralgroup"  >Dihedral Group</a></td><td class=" ">0.01</td><td class=" ">5</td><td class=" ">260</td><td class=" ">114</td><td class=" ">44%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_medium">3.4</span>Medium</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/dihedralgroup/en">en</a></span></td><td class="text-right "><a href="/problems/dihedralgroup/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/housedeconstruction"  >House Deconstruction</a></td><td class=" ">0.08</td><td class=" ">1149</td><td class=" ">18</td><td class=" ">11</td><td class=" ">61%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">5.7</span>Hard</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/housedeconstruction/en">en</a></span></td><td class="text-right "><a href="/problems/housedeconstruction/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/magicbeancube"  >Magic Bean</a></td><td class=" ">0.00</td><td class=" ">1072</td><td class=" ">76</td><td class=" ">30</td><td class=" ">39%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_medium">3.7</span>Medium</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/magicbeancube/en">en</a></span></td><td class="text-right "><a href="/problems/magicbeancube/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/manhattanwalk"  >Manhattan Walk</a></td><td class=" ">0.01</td><td class=" ">179</td><td class=" ">52</td><td class=" ">37</td><td class=" ">71%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_medium">4.9</span>Medium</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/manhattanwalk/en">en</a></span></td><td class="text-right "><a href="/problems/manhattanwalk/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/mountaincraft"  >MountainCraft</a></td><td class=" ">0.51</td><td class=" ">1269</td><td class=" ">121</td><td class=" ">41</td><td class=" ">34%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_medium">5.1</span>Medium</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/mountaincraft/en">en</a></span></td><td class="text-right "><a href="/problems/mountaincraft/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/notanotherconstructive"  >Not Another Constructive!</a></td><td class=" ">0.03</td><td class=" ">374</td><td class=" ">305</td><td class=" ">99</td><td class=" ">32%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">5.8</span>Hard</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/notanotherconstructive/en">en</a></span></td><td class="text-right "><a href="/problems/notanotherconstructive/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/passportstamps"  >Passport Stamps</a></td><td class=" ">0.01</td><td class=" ">98</td><td class=" ">277</td><td class=" ">64</td><td class=" ">23%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">5.7</span>Hard</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/passportstamps/en">en</a></span></td><td class="text-right "><a href="/problems/passportstamps/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/shadowline"  >Shadow Line</a></td><td class=" ">2.43</td><td class=" ">2015</td><td class=" ">125</td><td class=" ">23</td><td class=" ">18%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">5.6</span>Hard</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/shadowline/en">en</a></span></td><td class="text-right "><a href="/problems/shadowline/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/squareoftriangles"  >Square of Triangles</a></td><td class=" ">0.01</td><td class=" ">5668</td><td class=" ">109</td><td class=" ">4</td><td class=" ">4%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">9.1</span>Hard</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/squareoftriangles/en">en</a></span></td><td class="text-right "><a href="/problems/squareoftriangles/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr><tr><td class=" "><a href="/problems/traininground2"  >Training, Round 2</a></td><td class=" ">0.02</td><td class=" ">773</td><td class=" ">173</td><td class=" ">65</td><td class=" ">38%</td><td class=" "><span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">6.5</span>Hard</td><td class=" "><span class="bubble-container"><a class="bubble"title="English"href="/problems/traininground2/en">en</a></span></td><td class="text-right "><a href="/problems/traininground2/statistics" title="Problem Statistics" ><i class="fa fa-chart-column"></i></a></td></tr></tbody></table></div></div><script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" type="module" src="/js/495de6b37acb4e96e30dfa8111332cb2/modules/table.js"></script>
+            </section>
+        </div>
+    </article>
+</div>
+
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm">
+        <a href="/info/contact">Contact</a> |
+        <a href="https://status.kattis.com">System Status</a> |
+        <a rel="terms-of-service" href="/info/tos">Terms of Service</a> |
+        <a rel="privacy-policy" href="https://www.kattis.com/policies/privacy_policy.pdf">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" src="/assets/85d76cccc270baca2b8c8b9e2db53d4f/moment/min/moment.min.js"></script>
+<script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" src="/assets/85d76cccc270baca2b8c8b9e2db53d4f/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" src="/assets/85d76cccc270baca2b8c8b9e2db53d4f/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="8ddb23e8b66b43e80c51bd44f4083f33e4f905ba6483b8cb5d88db6c97cecdd4" data-cf-beacon='{"rayId":"8a72b19d58fa82b6","version":"2024.7.0","serverTiming":{"name":{"cfL4":true}},"token":"6651308a007d4d459b12876077322bfb","b":1}' crossorigin="anonymous"></script>
+</body>
+</html>

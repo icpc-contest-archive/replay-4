@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+
+
+
+<html lang="pl" >
+    <head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://szkopul.edu.pl/task_archive/amppz/">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <script src="/static/darkreader.bundle.js"></script>
+    
+    
+        <title> - Szkopuł</title>
+        <meta charset="UTF-8">
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+
+<link rel="shortcut icon" href="../../../../_assets/99/9940610f931b719a2de414b602e220c8837c0498.ico"/>
+
+
+        
+        <script src="/static/jquery.bundle.js"></script>
+
+        <script src="/static/CACHE/js/output.5646a0155d34.js"></script>
+
+        
+            <link rel="stylesheet" href="../../../../_assets/84/8445ea97111293626882002beff1269c9411b0c2.css" type="text/css">
+        
+        
+        
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-22080958-5']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+
+
+        
+    
+    </head>
+    <body class="">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://szkopul.edu.pl/task_archive/amppz/">https://szkopul.edu.pl/task_archive/amppz/</a> (live fetch 2026-11-14)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/poland-2012.html">poland-2012</a>  <a href="https://web.archive.org/web/*/https://szkopul.edu.pl/task_archive/amppz/">wayback</a>  <a href="https://szkopul.edu.pl/task_archive/amppz/">live</a></div>
+
+        <div class="wrapper">
+            
+            <header id="oioioi-navbar" class="oioioi-navbar d-print-none
+            
+             ">
+
+                
+                    
+
+<a class="oioioi-navbar__brand oioioi-navbar__brand--always" href="/">
+    <img src="../../../../_assets/f3/f3abe6ec57a49c4e5dcee68a659f46fe0bcd0c9e.png" alt="SZKOpuł">
+</a>
+
+                
+
+                <div class="oioioi-navbar__contests">
+                    
+
+
+
+                </div>
+
+                
+                    
+
+
+
+
+
+
+    <div class="oioioi-navbar__menu-uncollapsed">
+        
+            
+                <a href="/contest/">Konkursy</a>
+            
+        
+            
+                <a href="/problemset/">Baza zadań</a>
+            
+        
+            
+                <a href="/task_archive/">Archiwum zadań konkursowych</a>
+            
+        
+            
+                <a href="https://kursy.szkopul.edu.pl">Kursy</a>
+            
+        
+    </div>
+
+    <div class="oioioi-navbar__menu dropdown">
+        <a href="#" type="button" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+            <span class="visually-hidden">Przełącz widoczność menu</span>
+            <i class="fa-solid fa-bars"></i>
+        </a>
+        <div class="dropdown-menu">
+            <a class="dropdown-item" href="/">Strona główna</a>
+            
+                
+                    <a class="dropdown-item" href="/contest/">Konkursy</a>
+                
+            
+                
+                    <a class="dropdown-item" href="/problemset/">Baza zadań</a>
+                
+            
+                
+                    <a class="dropdown-item" href="/task_archive/">Archiwum zadań konkursowych</a>
+                
+            
+                
+                    <a class="dropdown-item" href="https://kursy.szkopul.edu.pl">Kursy</a>
+                
+            
+        </div>
+    </div>
+
+
+                
+
+                <div class="oioioi-navbar__extra">
+                    
+                    
+                </div>
+
+                <div class="oioioi-navbar__flex"></div>
+
+                <div class="oioioi-navbar__countdown">
+                    
+                        <div class="countdown-time" id="countdown-time"></div>
+<div id="countdown-progress" class="progress countdown-progress">
+    <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+        <span class="visually-hidden"></span>
+    </div>
+</div>
+                    
+                </div>
+
+                <div class="oioioi-navbar__flex"></div>
+
+                <div class="oioioi-navbar__extra">
+                    
+                    
+                    
+                        <time class="navbar-clock" id="clock">12:24:49</time>
+                    
+                </div>
+
+                <div class="oioioi-navbar__lang">
+                    
+                        
+    
+    
+
+    <div class="dropdown">
+        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false">
+            <img title="polski" src="../../../../_assets/35/352a28b19ae241ddb9d169f94347e8cea7e238ed.png"/>
+            <span class="caret"></span>
+        </a>
+        <div class="dropdown-menu dropdown-menu-end">
+            
+                <a class="dropdown-item lang-select" href="#" lang="pl">
+                    <img title="polski" src="../../../../_assets/35/352a28b19ae241ddb9d169f94347e8cea7e238ed.png"/>
+                    polski
+                    
+                        <span class="current-language">✓</span>
+                    
+                </a>
+            
+                <a class="dropdown-item lang-select" href="#" lang="en">
+                    <img title="English" src="../../../../_assets/cc/cc063dede22e994d047bc565c97087dc2225e79b.png"/>
+                    English
+                    
+                </a>
+            
+        </div>
+    </div>
+
+
+                    
+                </div>
+
+                <div class="oioioi-navbar__user-su">
+                    
+                        
+
+<div>
+    
+</div>
+
+                    
+                </div>
+                <div class="oioioi-navbar__user">
+                    
+                        
+
+
+
+<script>
+function setFocusToLoginInput(){
+    // setTimeout used to run the focus command when the element is visible.
+    // Now the dropdown didn't open yet, but after the event queue is emptied
+    // and setTimeout is ran, it will be.
+    window.setTimeout(function ()
+    {
+        document.getElementById('navbar-login-input').focus();
+    }, 0);
+}
+</script>
+
+    <div class="dropdown">
+        <a href="#" id="navbar-username" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" onclick="setFocusToLoginInput()"
+           aria-expanded="false">
+            <i class="fa-solid fa-user"></i>
+            <span class="username"> Zaloguj się</span>
+        </a>
+        <div class="dropdown-menu dropdown-menu-end">
+            <form id="navbar-login" class="navbar-login p-3" action="/login/" method="post">
+                <input type="hidden" name="csrfmiddlewaretoken" value="vepEJ6pABpk7MiQVTHqnuU4ExdZydiUcn2B4OagWguzkW1MckfAJ6vZkRQ3WzHnw">
+                <input name="login_view-current_step" type="hidden" value="auth">
+                <div class="mb-3">
+                    <input id="navbar-login-input" type="text" name="auth-username" class="form-control" placeholder="Login" tabindex="-1">
+                </div>
+                <div class="mb-3">
+                    <input type="password" name="auth-password" class="form-control" placeholder="Hasło">
+                </div>
+                <div class="row">
+                    <div class="col"><button type="submit" class="btn btn-primary w-100">Zaloguj się</button></div>
+                    <div class="col"><a role="button" class="btn btn-outline-secondary w-100" href="/register/">Załóż konto</a></div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+                    
+                </div>
+            </header>
+
+            <div class="container-fluid body">
+                
+                
+<div class="container">
+    <h3>
+        <a href="..">Archiwum zadań konkursowych</a> /
+         AMPPZ - 
+        Akademickie Mistrzostwa Polski w Programowaniu Zespołowym
+    </h3>
+    <p> </p>
+
+    <div class="card">
+        <div id="filters-panel" class="card-header">
+            <div class="filters-heading">
+                <a class="collapse-toggle collapsed"
+                    data-bs-toggle="collapse"
+                    href="#filters-collapse">
+                    <span class="text-muted"><i class="fa-solid fa-chevron-down"></i></span>
+                    Filtry
+                </a>
+            </div>
+            <div id="filters-collapse" class="collapse">
+                <div class="btn-toolbar">
+                    <div class="btn-group me-2">
+                        <form id="task-archive-filters"
+                              method=get>
+                            <button type="submit" class="btn btn-primary">
+                                Zastosuj filtry
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="btn-group">
+                        <form id="problemset-search"
+                              method=get
+                              action="/problemset/">
+                            <button type="submit" class="btn btn-outline-secondary">
+                                Szukaj w Bazie Zadań
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <table id="filters" class="table"
+                       data-origintag="amppz">
+                <tbody>
+                
+                <tr>
+
+                    <td>
+                    <div class="btn-group w-100">
+                        <button type="button"
+                                class="btn w-100 btn-outline-secondary checkbox-menu-toggle collapsed"
+                                style="z-index: 3"
+                                data-bs-target="#year-filters">
+                            Rok
+                            <span class="caret"></span>
+                        </button>
+
+                        <ul class="dropdown-menu checkbox-menu allow-focus collapse"
+                            id="year-filters" >
+                            
+                                <li class="dropdown-item
+                                    
+                                    active
+                                    
+                                ">
+                                    <label unselectable>
+                                        <input type="checkbox"
+                                               name="year"
+                                               value="2014"
+                                               form="task-archive-filters"
+                                               
+                                               checked
+                                               
+                                        />
+                                        2014
+                                    </label>
+                                </li>
+                            
+                                <li class="dropdown-item
+                                    
+                                    active
+                                    
+                                ">
+                                    <label unselectable>
+                                        <input type="checkbox"
+                                               name="year"
+                                               value="2013"
+                                               form="task-archive-filters"
+                                               
+                                               checked
+                                               
+                                        />
+                                        2013
+                                    </label>
+                                </li>
+                            
+                                <li class="dropdown-item
+                                    
+                                    active
+                                    
+                                ">
+                                    <label unselectable>
+                                        <input type="checkbox"
+                                               name="year"
+                                               value="2012"
+                                               form="task-archive-filters"
+                                               
+                                               checked
+                                               
+                                        />
+                                        2012
+                                    </label>
+                                </li>
+                            
+                                <li class="dropdown-item
+                                    
+                                    active
+                                    
+                                ">
+                                    <label unselectable>
+                                        <input type="checkbox"
+                                               name="year"
+                                               value="2011"
+                                               form="task-archive-filters"
+                                               
+                                               checked
+                                               
+                                        />
+                                        2011
+                                    </label>
+                                </li>
+                            
+                        </ul>
+                    </div>
+                    </td>
+
+                    <td>
+                    <div id="year-search-tags" class="search-tags">
+                        
+                            
+                                <div class="search-tag-root ">
+    <div class="search-tag badge tag-label tag-label-origin">
+        <input type="hidden"
+               name="origin"
+               value="amppz_2014"
+               
+               form="problemset-search"
+               
+               
+        />
+        <span class="search-tag-text">2014</span>
+        <i class="fa-solid fa-xmark search-tag-remove"
+              
+        ></i>
+    </div>
+</div>
+
+                            
+                        
+                            
+                                <div class="search-tag-root ">
+    <div class="search-tag badge tag-label tag-label-origin">
+        <input type="hidden"
+               name="origin"
+               value="amppz_2013"
+               
+               form="problemset-search"
+               
+               
+        />
+        <span class="search-tag-text">2013</span>
+        <i class="fa-solid fa-xmark search-tag-remove"
+              
+        ></i>
+    </div>
+</div>
+
+                            
+                        
+                            
+                                <div class="search-tag-root ">
+    <div class="search-tag badge tag-label tag-label-origin">
+        <input type="hidden"
+               name="origin"
+               value="amppz_2012"
+               
+               form="problemset-search"
+               
+               
+        />
+        <span class="search-tag-text">2012</span>
+        <i class="fa-solid fa-xmark search-tag-remove"
+              
+        ></i>
+    </div>
+</div>
+
+                            
+                        
+                            
+                                <div class="search-tag-root ">
+    <div class="search-tag badge tag-label tag-label-origin">
+        <input type="hidden"
+               name="origin"
+               value="amppz_2011"
+               
+               form="problemset-search"
+               
+               
+        />
+        <span class="search-tag-text">2011</span>
+        <i class="fa-solid fa-xmark search-tag-remove"
+              
+        ></i>
+    </div>
+</div>
+
+                            
+                        
+                        &nbsp;
+                     </div>
+                    </td>
+                </tr>
+                
+                </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="card-body">
+            
+                
+
+
+
+<div class="problemgroup-heading">
+    
+        
+</div>
+
+<div class="problemgroup-body collapse show" id="problemgroups">
+
+
+
+    
+        
+            
+                
+
+
+
+<div class="problemgroup-heading">
+    
+    <a class="collapse-toggle collapsed"
+        data-bs-toggle="collapse"
+        data-bs-parent="#problemgroups"
+        href="#problems-problemgroups-2014">
+        <span class="text-muted"><i class="fa-solid fa-chevron-down"></i></span>
+        2014
+    </a>
+    <i class="fa-solid fa-link link-getter" data-link="#problems-problemgroups-2014" aria-hidden="true"
+          data-bs-toggle="tooltip" data-bs-placement="right" title="Copy link to clipboard!"></i>
+    
+        
+</div>
+
+<div class="problemgroup-body collapse" id="problems-problemgroups-2014">
+
+
+
+    <table class="table table-sm table--auto-collapse-horizontal table--borderless mb-0 task-archive-table" style="--depth: 2">
+    <tbody>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/ZsVR98dlrvVej-P2BY47ZCaQ/site/">
+                    Zadanie Adwokat (adw)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/Sk_W_I7pVsWOb39i7AwoIzw3/site/">
+                    Zadanie Benzyna (ben)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/Oi53_Ox0ZJp4TPUAokh8mcYx/site/">
+                    Zadanie Ceny (cen)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/rIPJGkprPFKvI8w_8-WObuIG/site/">
+                    Zadanie Dzielniki (dzi)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/EFrCJbCjlkCRezPKtqea85zV/site/">
+                    Zadanie Euklidesowy Nim (euk)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/AGaRSVzswszp9oxTljKzAhto/site/">
+                    Zadanie Filary (fil)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/ugANoF906jbEfO8S5aUTF4H-/site/">
+                    Zadanie Globalne ocieplenie (glo)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/HMmaLwewEZrumgCO_4G-DHO9/site/">
+                    Zadanie Hit sezonu (hit)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/pQrI7GZyeGuSLZCKwIeLmI-2/site/">
+                    Zadanie Inscenizacja (ins)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/ifmF7lzfnK5WHX4milCY7z-B/site/">
+                    Zadanie Jaskinia (jas)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/LEXKjN1FW1TpGdLBIpna6vwt/site/">
+                    Zadanie Kapitan (kap)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+    </tbody>
+    </table>
+
+
+
+</div>
+
+
+
+            
+        
+    
+        
+            
+                
+
+
+
+<div class="problemgroup-heading">
+    
+    <a class="collapse-toggle collapsed"
+        data-bs-toggle="collapse"
+        data-bs-parent="#problemgroups"
+        href="#problems-problemgroups-2013">
+        <span class="text-muted"><i class="fa-solid fa-chevron-down"></i></span>
+        2013
+    </a>
+    <i class="fa-solid fa-link link-getter" data-link="#problems-problemgroups-2013" aria-hidden="true"
+          data-bs-toggle="tooltip" data-bs-placement="right" title="Copy link to clipboard!"></i>
+    
+        
+</div>
+
+<div class="problemgroup-body collapse" id="problems-problemgroups-2013">
+
+
+
+    <table class="table table-sm table--auto-collapse-horizontal table--borderless mb-0 task-archive-table" style="--depth: 2">
+    <tbody>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/bVObQmRQiF9MfgwmiAfPcxF3/site/">
+                    Zadanie Autostrada (aut)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/3tERSzomftaS6UtBYeqHNKls/site/">
+                    Zadanie Cieśla (cie)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/MGsSp59ktNetIy4iayswgc6F/site/">
+                    Zadanie Demonstracje (dem)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/gLRneBzycJPwyUgvhUOjwLVH/site/">
+                    Zadanie Egzamin (egz)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/HLXdLq3uC93dzst3m2WZH7oN/site/">
+                    Zadanie Fotoradary (fot)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/HxVngL4THkO_T6iB12klMK7t/site/">
+                    Zadanie Gra w kulki (gra)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/iZXi3tWpLH3FaGDlDkN4lQQI/site/">
+                    Zadanie Heros (her)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/bAjh0yYSWak7FDj1k_e32DLo/site/">
+                    Zadanie Inżynieria genetyczna (inz)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/vKj0aJ5HUcVGqYUuX9lBybRh/site/">
+                    Zadanie Janosik (jan)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/ALkzXRal1Y-AYyHZk9dSntV5/site/">
+                    Zadanie Kocyki (koc)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/OiFruYKmC6XRXD2bdxarshf4/site/">
+                    Zadanie Walizki (wal)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+    </tbody>
+    </table>
+
+
+
+</div>
+
+
+
+            
+        
+    
+        
+            
+                
+
+
+
+<div class="problemgroup-heading">
+    
+    <a class="collapse-toggle collapsed"
+        data-bs-toggle="collapse"
+        data-bs-parent="#problemgroups"
+        href="#problems-problemgroups-2012">
+        <span class="text-muted"><i class="fa-solid fa-chevron-down"></i></span>
+        2012
+    </a>
+    <i class="fa-solid fa-link link-getter" data-link="#problems-problemgroups-2012" aria-hidden="true"
+          data-bs-toggle="tooltip" data-bs-placement="right" title="Copy link to clipboard!"></i>
+    
+        
+</div>
+
+<div class="problemgroup-body collapse" id="problems-problemgroups-2012">
+
+
+
+    <table class="table table-sm table--auto-collapse-horizontal table--borderless mb-0 task-archive-table" style="--depth: 2">
+    <tbody>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/lUrxM6lx8k-yUo3pa7zGuj7M/site/">
+                    Zadanie Automat (aut)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/xb7Yc8gNiakW8yBWJlXkDH0X/site/">
+                    Zadanie Biuro podróży (biu)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/NdLvIxIX40aphEil5mwP0wP0/site/">
+                    Zadanie Ciąg (cia)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/C03vrSVVhiHGjLdR3Gu1LuEq/site/">
+                    Zadanie DNA (dna)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/0bvRMYf1yPWfrgTe4ZVoYxOc/site/">
+                    Zadanie Dzielniki (dzi)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/zHvqvwqdzQpYzSG544_8r9UP/site/">
+                    Zadanie Ewaluacja (ewa)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/ygV2FbfPuIcfpMZC1Xhe1CxB/site/">
+                    Zadanie Formuła 1 (for)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/_q0A7MfLRry2AHh9Njo0eB90/site/">
+                    Zadanie Generał kontra gawiedź (gen)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/4GD-7FVrUYx92AuxZyaiR7zh/site/">
+                    Zadanie Hydra (hyd)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/EMB5uNAIW1GVi_U23U-pqurR/site/">
+                    Zadanie Jutro (jut)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/zHHAwn3CrxKmSP1paUyWOUXL/site/">
+                    Zadanie Króliki (kro)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+    </tbody>
+    </table>
+
+
+
+</div>
+
+
+
+            
+        
+    
+        
+            
+                
+
+
+
+<div class="problemgroup-heading">
+    
+    <a class="collapse-toggle collapsed"
+        data-bs-toggle="collapse"
+        data-bs-parent="#problemgroups"
+        href="#problems-problemgroups-2011">
+        <span class="text-muted"><i class="fa-solid fa-chevron-down"></i></span>
+        2011
+    </a>
+    <i class="fa-solid fa-link link-getter" data-link="#problems-problemgroups-2011" aria-hidden="true"
+          data-bs-toggle="tooltip" data-bs-placement="right" title="Copy link to clipboard!"></i>
+    
+        
+</div>
+
+<div class="problemgroup-body collapse" id="problems-problemgroups-2011">
+
+
+
+    <table class="table table-sm table--auto-collapse-horizontal table--borderless mb-0 task-archive-table" style="--depth: 2">
+    <tbody>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/p_toI-LtHNjhkL0fadUZ2PSy/site/">
+                    Zadanie Prostokąt arytmetyczny (ary)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/z6qCqHAXb3jAitMj40bCc-0o/site/">
+                    Zadanie Bajtocki Bieg Uliczny (baj)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/OoFi2h2yJwMPFpIo4WCbSZlQ/site/">
+                    Zadanie Bez sensu (bez)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/X4pQ7NKUJUkYw_MBtprKFZas/site/">
+                    Zadanie Czy się zatrzyma? (czy)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/ZtyJou7SFvY61K0KHig4-vjR/site/">
+                    Zadanie Drzewo i mrówki (drz)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/2svULAKlqHBsBU9JMER4kpjS/site/">
+                    Zadanie Eksterminacja świstaków (eks)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/dSuTaLN34_1tReKxNQH5gntf/site/">
+                    Zadanie Frania (fra)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/tJixrVadOWz9YE8Fg1ZSUcud/site/">
+                    Zadanie Herbata z mlekiem (her)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/fwqtsl1-nRJvbF1Pk6AY3r4J/site/">
+                    Zadanie Iloraz inteligencji (ilo)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/-n2S-Mig8UriIFGfC-YTxSVa/site/">
+                    Zadanie Jaskinia (jas)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/zanbxXE8whXFqUbok2Aei9RK/site/">
+                    Zadanie Krzyżak (krz)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/Fn8Pau2YXLRH9CW3K9pWzHLD/site/">
+                    Zadanie Małgosia (mal)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/ltNVOuiRwkMPkFKVS7LHDzjF/site/">
+                    Zadanie Urlop (url)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+    </tbody>
+    </table>
+
+
+
+</div>
+
+
+
+            
+        
+    
+        
+            
+                
+
+
+
+
+
+    <table class="table table-sm table--auto-collapse-horizontal table--borderless mb-0 task-archive-table" style="--depth: 1">
+    <tbody>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/VPk8S6M6iNt8afFHPNTZwQd8/site/">
+                    Analiza Autobusowa (A)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/2aud0fzTKGUgT4BvvX2v7YMk/site/">
+                    Brakujące Brzegi (B)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/abN-8oRJcMcGKUFb1gQzjugz/site/">
+                    Cenowe Combo (C)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/gp7GgoRK1p3hkmG64u5aRQ5g/site/">
+                    Dobór Danych (D)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/VQ4ZjNTsr4moTWAM2USatfjZ/site/">
+                    Ekspresowa Eksmisja (E)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/wCRXAjrd83UdEUyMWngaEX6t/site/">
+                    Fuzja Fibonacciego (F)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/a9P53QbcB98gT37kp84gRTtb/site/">
+                    Gra Geniuszy (G)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/DrLmxCST-ai_E_WAtYUPs-YK/site/">
+                    Hydraulik Henryk (H)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/o9S_HdxElcmbTjphR_zscVif/site/">
+                    Impreza ICPC (I)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/Va4Fq3QT62sm9xNG8ZMzwmW6/site/">
+                    Jednoczenie Jedynek (J)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/Mdh942PW4DgAd_d_y57T2DXv/site/">
+                    Kody Kierujące (K)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/7wleqycQNr7JsSqkP8tM_yGo/site/">
+                    Losowe Liczby (L)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="task-archive-problem-name">
+                <a href="/problemset/problem/H26s8KiK9pr2o8X_2y-1lNsd/site/">
+                    Matematyczne Mistrzostwa (M)
+                </a>
+            </td>
+            <td class="task-archive-score">
+                
+            </td>
+        </tr>
+        
+    </tbody>
+    </table>
+
+
+
+
+
+            
+        
+    
+
+
+
+</div>
+
+
+
+            
+        </div>
+    </div>
+</div>
+
+<script type="text/javascript" src="/static/problems/task-archive-filters.js"></script>
+<script type="text/javascript" src="/static/problems/task-archive-collapse-chooser.js"></script>
+
+            </div>
+
+            
+                
+                
+<footer class="footer container-fluid">
+  <div class="footer-content">
+    <span class="text-muted">
+<!--
+        Please make sure that the following text is visible. We are glad that
+        you are using SIO2 and we simply want the other people to learn about
+        this system, too. Thank you.
+    -->
+      Działa na bazie <a href="https://www.github.com/sio2project/oioioi">OIOIOI</a>, części <a href="https://github.com/sio2project">SIO2 Project</a>.
+    </span>
+  </div>
+  <input type="checkbox" id="dark-mode-toggle">
+  <script>
+    if (localStorage.getItem("dark-mode") === "enabled") {
+      document.getElementById("dark-mode-toggle").checked = true;
+    }
+  </script>
+  
+<div id="outdated-model" tabindex="-1" class="modal fade" role="dialog">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Ta strona może zawierać nieaktualną treść</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij">
+            <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        
+            <p>Ta strona może prezentować nieaktualną, bądź mylącą w inny sposób, treść. Zaleca się jej odświeżenie.</p>
+            <p>Naciśnij <strong>Oddal</strong>, by zamknąć to okienko. Zniesie to również kolejne powiadomienia.</p>
+        
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Oddal</button>
+        <button type="button" class="btn btn-primary" onclick="location.reload(true);" aria-hidden="true">Odśwież</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+    $(function() {
+        $(window).trigger('initialStatus', JSON.parse('{\u0022is_superuser\u0022: false, \u0022user\u0022: \u0022\u0022, \u0022sync_time\u0022: 3000000, \u0022status_url\u0022: \u0022/status/\u0022, \u0022is_contest_admin\u0022: false, \u0022is_contest_basicadmin\u0022: false, \u0022is_real_superuser\u0022: false, \u0022is_under_su\u0022: false, \u0022real_user\u0022: \u0022\u0022, \u0022time\u0022: 1794655489.0, \u0022round_start_date\u0022: 0, \u0022round_end_date\u0022: 0, \u0022is_time_admin\u0022: false, \u0022is_admin_time_set\u0022: false, \u0022messages\u0022: {}}'));
+    });
+</script>
+
+</footer>
+
+<div class="modal fade" id="szkopul-contact-form" tabindex="-1" role="dialog" aria-labelledby="szkopul-contact-form-title">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 id="szkopul-contact-form-title" class="modal-title">Kontakt</h5>
+        <button class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <section>
+          <p>W razie problemów technicznych ze Szkopułem, prosimy o kontakt mailowy pod adresem <a href="mailto:szkopul@fri.edu.pl">szkopul@fri.edu.pl</a>.</p> <p>Jeśli chciałbyś porozmawiać o zadaniach, rozwiązaniach lub problemach technicznych, odwiedź nasze serwery na Discordzie. Są one moderowane przez społeczność, ale członkowie zespołu wsparcia również aktywnie się tam udzielają.</p>
+        </section>
+        <div style="justify-content: space-evenly; display: flex; max-width: 100%; flex-wrap: wrap;">
+          <iframe class="my-2" id="iframe1" src="" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+          <iframe class="my-2" id="iframe2" src="" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="szkopul-contact-form-open-div">
+<button class="btn btn-info" id="szkopul-contact-form-open"  type="button"
+    data-bs-toggle="modal" data-bs-target="#szkopul-contact-form">
+  Kontakt
+</button>
+</div>
+
+
+<script type="text/javascript">
+  $('#szkopul-contact-form-open').on('click', function() {
+    $('#iframe1').attr('src', 'https://discord.com/widget?id=1172296729278820403&theme=light');
+    $('#iframe2').attr('src', 'https://discord.com/widget?id=706063478292480021&theme=light');
+  });
+</script>
+
+
+
+
+
+            
+        </div>
+        
+            <script>const oioioi_base_url = "/";</script>
+            <script src="/jsi18n/"></script>
+            <script src="/static/index.bundle.js?r=44"></script>
+            <script>
+                window.MathJax = {
+                    tex: {
+                      inlineMath: [ ['$','$'], ['\\(','\\)'] ],
+                      displayMath: [ ['$$','$$'], ['\\[','\\]'] ],
+                      processEscapes: true
+                    },
+                    options: {
+                        ignoreHtmlClass: 'tex2jax_ignore',
+                        processHtmlClass: 'tex2jax_process'
+                    }
+                };
+            </script>
+            <script type="text/javascript" id="MathJax-script" src="/static/mathjax/tex-chtml.js"></script>
+        
+    </body>
+</html>

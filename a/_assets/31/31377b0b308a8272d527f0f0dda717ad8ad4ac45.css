@@ -1,0 +1,24 @@
+/* ######################################################################################################
+** # "YAML to Joomla Template" (c) by Reinhard Hiebl (www.to-joomla.de - www.hieblmedia.de) #############
+** ######################################################################################################
+** # "Yet Another Multicolum Layout" (c) by Dirk Jesse (http://www.yaml.de) #############################
+** ######################################################################################################
+** 
+**  YAML Version: 2.5
+**  Dateiversion: 18.06.06 
+**  Datei       : iehacks_3col_vlines.css
+**  Funktion    : IE-Korrektur-Stylesheet für ein 3-Spalten-Layout mit einfachen #col3-Spaltentrennern
+**
+*/
+
+/* LAYOUT-UNABHÄNGIGE ANPASSUNGEN -------------------------------------------------------------------- */
+@import url(../main/iehacks.css);
+@import url(../main/J_iehacks.css);
+
+/* LAYOUT-ABHÄNGIGE ANPASSUNGEN ---------------------------------------------------------------------- */
+@media screen
+{
+
+/* IE5.x kollabierendes padding bei #main abfangen */
+* html #main {margin-top: 1em; padding-top: 0; } 
+}

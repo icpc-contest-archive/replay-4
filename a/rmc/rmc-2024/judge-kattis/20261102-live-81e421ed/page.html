@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://open.kattis.com/problem-sources/Rocky%20Mountain%20Regional%20Programming%20Contest%202024">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <!-- Load sentry as early as possible -->
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "eade8025c404bc787769f85646c6058691889996",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/ 
+                ],
+                ignoreErrors: [
+                    "Non-Error exception captured", 
+                    "Non-Error promise rejection captured",
+                    'ResizeObserver loop limit exceeded',
+                    'Can\'t find variable: zaloJSV2'
+                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'], 
+                autoSessionTracking: false,
+                integrations: [
+                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 0.001,
+                replaysSessionSampleRate: 0, 
+                replaysOnErrorSampleRate: 0, 
+                tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/], 
+            });
+            Sentry.configureScope((scope) => scope.setTransactionName("problem_source")); 
+        })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>        Problems from Rocky Mountain Regional Programming Contest 2024
+ &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" src="/assets/d86ee7578837c0e4962a0bba9ef5bb19/jquery/dist/jquery.min.js"></script>
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" src="/assets/d86ee7578837c0e4962a0bba9ef5bb19/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="module" src="/js/cb68d39dc678d757b1b448dd17f7aa1a/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/d86ee7578837c0e4962a0bba9ef5bb19/select2/dist/css/select2.css" rel="stylesheet">
+
+        <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="../../../../_assets/bb/bb0a2a94af17cf0eaa08d1d8ca576728511eeb3b.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="../../../../_assets/91/912f301d2efd00e0bd4ef21bce95b4f6dcb5a153.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="../../../../_assets/2c/2c201173ac314cd70a5e440591daeb7827597bb8.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/ba9e0b518ccdcbb304efad6c1e56b353/style.css">
+    <style type="text/css"> 
+     .logo {
+         background-color: ;
+     }
+     :root {
+             --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+     }
+
+     
+    </style>
+
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+</head>
+
+<body class=" l-body_grid"  >
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://open.kattis.com/problem-sources/Rocky%20Mountain%20Regional%20Programming%20Contest%202024">https://open.kattis.com/problem-sources/Rocky%20Mountain%20Regional%20Programmin</a> (live fetch 2026-11-03)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/rmc-2024.html">rmc-2024</a>  <a href="https://web.archive.org/web/*/https://open.kattis.com/problem-sources/Rocky%20Mountain%20Regional%20Programming%20Contest%202024">wayback</a>  <a href="https://open.kattis.com/problem-sources/Rocky%20Mountain%20Regional%20Programming%20Contest%202024">live</a></div>
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="../../../../_assets/03/03219b8c52f46766d7a7b273ca6e7c20f09567cf.png" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="module" src="/js/cb68d39dc678d757b1b448dd17f7aa1a/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav aria-label="Main" class="main_menu">
+                <ul>
+                        <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link "  title="Problems">
+                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Problems</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link "  title="Contests">
+                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Contests</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link "  title="Challenge">
+                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                <span class="main_menu-item_name beta_label">Challenge</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link "  title="Ranklists">
+                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Ranklists</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link "  title="Jobs">
+                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Jobs</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link "  title="Languages">
+                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Languages</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link "  title="Info">
+                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Info</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link "  title="Help">
+                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Help</span>
+                            </a>
+                        </li>
+                </ul>
+            </nav>
+                <search class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                            <img src="../../../../_assets/1f/1fc6815562480c3520219c7f201a11cb1dc7e434.png" alt="Kattis Cat" class="search-mascot" />
+                        <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </search>
+        </div>
+    </div>
+</header>
+
+
+<div class="top_bar ">
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="module" src="/js/cb68d39dc678d757b1b448dd17f7aa1a/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+        <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <nav aria-label="Breadcrumbs" class="breadcrumbs top_bar-item">
+                    <ol>
+                            <li class="breadcrumb"><a href="/problems">Problems</a></li>
+                            <li class="breadcrumb"><a href="/problem-sources">Problem sources</a></li>
+                        <li class="breadcrumb">        Problems from Rocky Mountain Regional Programming Contest 2024
+</li>
+                    </ol>
+                </nav>
+
+            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+
+    <form method="post" style="display: inline">
+<input type="hidden" name="csrf_token" value="5735920371818402807680670716022128563382" />        <button type="submit" name="login_and_return" class="button button-primary button-small">Log in</button>
+    </form>
+            </div>
+        </div>
+
+
+</div>
+
+    <main class="flex flex-col grow content_padding">
+        <div class="alerts-container">
+
+
+
+
+        </div>
+
+
+
+
+<div class="l-report_grid">
+    <section class="strip">
+            <div class="strip-item">
+                <h1>        Problems from Rocky Mountain Regional Programming Contest 2024
+</h1>
+            </div>
+    <form method="GET" name="table_filters">
+        <input type="hidden" name="order" value="title_link">
+        <div class="strip-item-secondary flex flex-row flex-wrap gap-4">
+    <div class="flex flex-wrap items-center gap-3 ">
+    <div>
+        <select id="btn_kattis_language" name="f_language" class="select2 submission-filter-dropdown">
+                <option value="-1" >Any language</option>
+                <option value="en" >English</option>
+                <option value="se" >Davvisámegiella</option>
+                <option value="zh" >中文</option>
+                <option value="is" >Íslenska</option>
+                <option value="et" >Eesti</option>
+                <option value="ru" >Pусский</option>
+                <option value="no" >Norsk</option>
+                <option value="pt" >Português</option>
+                <option value="ja" >日本語</option>
+                <option value="lt" >Lietuvių kalba</option>
+                <option value="pl" >Polszczyzna</option>
+                <option value="sv" >Svenska</option>
+                <option value="lv" >Latviešu valoda</option>
+                <option value="es" >Español</option>
+                <option value="da" >Dansk</option>
+                <option value="de" >Deutsch</option>
+                <option value="fr" >Français</option>
+                <option value="uk" >Українська</option>
+                <option value="fi" >Suomalainen</option>
+        </select>
+    </div>
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+        jQuery(function ($) {
+            $("#btn_kattis_language").change(function () {
+                document.forms.table_filters.submit();
+            });
+        });
+    </script>
+    </div>
+                <div class="select-list-label">
+                    <a href="#" onclick="window.location = window.location.pathname">Clear filters</a>
+                </div>
+                <button type="button" class="button button-tightsmall" id="show-more-btn">show more</button>
+        </div>
+
+            <div class="strip-plain gap-2 strip-item-secondary strip-item-expandable " id="more-filters">
+                <input type="hidden" id="show_more_filters" name="show_more_filters" value="off">
+    <div class="flex flex-wrap items-center gap-3 ">
+            <label class="w-120">Difficulty</label>
+
+
+
+
+    <div class="flex flex-row gap-2">
+        <input type="number" id="btn_kattis_difficulty-min" class="input-tiny input-tight" value="0.0" step="0.1" min="0" max="10">
+        <div class="slider-container">
+            <div id="btn_kattis_difficulty-slider" class="slider-range slider-range-gradient-difficulty">
+                <span class="ui-slider-handle" style="left: 0%;"></span>
+                <span class="ui-slider-handle" style="left: 100%;"></span>
+            </div>
+            <div class="slider-overlay-left" style="left: 0; width: 0%"></div>
+            <div class="slider-overlay-right" style="left: 100%; width: 0%"></div>
+        </div>
+        <input type="number" id="btn_kattis_difficulty-max" class="input-tiny input-tight" value="10.0" step="0.1" min="0" max="10">
+    </div>
+
+    <input id="btn_kattis_difficulty" name="f_difficulty" type="hidden" value="0-10">
+
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+        jQuery(function ($) {
+            const min = 0;
+            const max = 10;
+            const total = max-min;
+            const precision = 1;
+
+            const minInput = $("#btn_kattis_difficulty-min");
+            const maxInput = $("#btn_kattis_difficulty-max");
+            const valInput = $("#btn_kattis_difficulty");
+            const slider   = $("#btn_kattis_difficulty-slider");
+
+            function updateOverlays(values) {
+                const minPercent = total > 0 ? ((values[0] - min) / total) * 100 : 0;
+                const maxPercent = total > 0 ? ((values[1] - min) / total) * 100 : 0;
+
+                slider.parent().find('.slider-overlay-left').css({
+                    left: 0,
+                    width: minPercent + '%'
+                });
+
+                slider.parent().find('.slider-overlay-right').css({
+                    left: maxPercent + '%',
+                    width: (100 - maxPercent) + '%'
+                });
+            }
+
+            function update(values) {
+                if (values[0] > values[1]) values = [values[1], values[0]];
+
+                const minVal = Math.max(min, Math.min(max, values[0])).toFixed(precision);
+                const maxVal = Math.max(min, Math.min(max, values[1])).toFixed(precision);
+
+                slider.slider('values', [minVal, maxVal]);
+                valInput.val(minVal + '-' + maxVal);
+                minInput.val(minVal);
+                maxInput.val(maxVal);
+
+                updateOverlays([minVal, maxVal]);
+            }
+
+            slider.slider({
+                range: true,
+                min: min,
+                max: max,
+                step: 0.1,
+                slide: (_event, ui) => update(ui.values),
+                stop: () => document.forms.table_filters.submit(),
+            });
+
+            [minInput, maxInput].forEach((input) => {
+                input.on('input', function() {
+                    const minVal = parseFloat(minInput.val()) || 0;
+                    const maxVal = parseFloat(maxInput.val()) || 0;
+                    update([minVal, maxVal]);
+
+                    document.forms.table_filters.submit();
+                });
+            });
+
+            update([0, 10]);
+        });
+    </script>
+    </div>
+    <div class="flex flex-wrap items-center gap-3 ">
+            <label class="w-120">Order</label>
+    <div>
+        <select id="btn_kattis_order" class="select2 submission-filter-dropdown">
+                <option value="-1" >Sort by...</option>
+                <option value="added" >Time Added (oldest first)</option>
+                <option value="-added" >Time Added (latest first)</option>
+        </select>
+    </div>
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+        jQuery(function ($) {
+            $("#btn_kattis_order").change(function () {
+                document.querySelector("[name=\"order\"]").value = document.querySelector("#btn_kattis_order").value;
+                document.forms.table_filters.submit();
+            });
+        });
+    </script>
+    </div>
+    <div class="flex flex-wrap items-center gap-3 ">
+            <label class="w-120">Problem Type</label>
+    <div>
+        <select id="btn_kattis_problem_type" name="f_problem_type" class="select2 submission-filter-dropdown">
+                <option value="-1" >All</option>
+                <option value="1" >Interactive</option>
+        </select>
+    </div>
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+        jQuery(function ($) {
+            $("#btn_kattis_problem_type").change(function () {
+                document.forms.table_filters.submit();
+            });
+        });
+    </script>
+    </div>
+    <div class="flex flex-wrap items-center gap-3 ">
+            <label class="w-120">Objective</label>
+    <div>
+        <select id="btn_kattis_objective" name="f_objective" class="select2 submission-filter-dropdown">
+                <option value="-1" >All</option>
+                <option value="0" >Pass-fail</option>
+                <option value="1" >Scoring</option>
+        </select>
+    </div>
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+        jQuery(function ($) {
+            $("#btn_kattis_objective").change(function () {
+                document.forms.table_filters.submit();
+            });
+        });
+    </script>
+    </div>
+            </div>
+    </form>
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" >
+        document.getElementById("show-more-btn")?.addEventListener('click', () => {
+            const moreFilters = document.getElementById("more-filters");
+            console.log(moreFilters);
+            moreFilters.classList.toggle('strip-item-is-expanded');
+
+            const expanded = moreFilters.classList.contains('strip-item-is-expanded');
+
+            const url = new URL(document.URL);
+            if (expanded) {
+                url.searchParams.set("show_more_filters", 'on');
+                document.getElementById("show_more_filters").value = 'on';
+            } else {
+                url.searchParams.delete("show_more_filters");
+                document.getElementById("show_more_filters").value = 'off';
+            }
+
+            window.history.replaceState({ }, null, url);
+        });
+    </script>
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="module" src="/js/cb68d39dc678d757b1b448dd17f7aa1a/modules/load_select.js"></script>
+    </section>
+
+    <article class="report_grid-full l-strip_list">
+        <div class="strip strip-item-plain">
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="module" src="/js/cb68d39dc678d757b1b448dd17f7aa1a/pages/problems/modal_add_to_session.js"></script>
+    <div id="modal-add_to_session" class="modal modal-add_to_session is-hidden is-list-parent text-left">
+        <article class="modal-wrapper max-h-full overflow-y-hidden">
+            <i class="fas fa-times modal-close"></i>
+            <div class="modal-content strip-plain h-full">
+                <h2 class="heading-h1 text-center modal-content-item whitespace-normal-wrap"></h2>
+                <div class="table-wrapper scrollable-container">
+                    <table class="table2">
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>Add</th>
+                                <th>Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </article>
+    </div>
+            <section class="strip strip-item-plain" data-cy="problems-table">
+
+    <div class="strip strip-item-plain">
+        <div class="table-wrapper">
+             
+
+
+
+                <table class="table2 ">
+                    <thead>
+    <tr>
+                <th class="  " data-name="title_link">
+                        <div class="inline-flex whitespace-nowrap" title="">
+                                <a href="javascript:void(0)" id="btn_kattis_sort_title_link" class="col-title">Name</a>
+    <span class="sort-indicator">
+                <i class="fa fa-sort-down active-indicator"></i>
+        <i class="fa fa-sort sort-directions"></i>
+    </span>
+                            <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+                                jQuery(function ($) {
+                                    $("#btn_kattis_sort_title_link").click(function () {
+                                        const searchParams = new URLSearchParams(window.location.search);
+                                        searchParams.set("order", "-title_link");
+                                        window.location.search = searchParams.toString();
+                                    });
+                                });
+                            </script>
+                        </div>
+                </th>
+                <th class="  table-align-right" data-name="fastest_solution">
+                        <div class="inline-flex whitespace-nowrap" title="Runtime of fastest solution, measured in seconds">
+                                <a href="javascript:void(0)" id="btn_kattis_sort_fastest_solution" class="col-title">Fastest</a>
+    <span class="sort-indicator">
+        <i class="fa fa-sort sort-directions"></i>
+    </span>
+                            <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+                                jQuery(function ($) {
+                                    $("#btn_kattis_sort_fastest_solution").click(function () {
+                                        const searchParams = new URLSearchParams(window.location.search);
+                                        searchParams.set("order", "fastest_solution");
+                                        window.location.search = searchParams.toString();
+                                    });
+                                });
+                            </script>
+                        </div>
+                </th>
+                <th class="  table-align-right" data-name="shortest_solution">
+                        <div class="inline-flex whitespace-nowrap" title="Length of shortest solution, measured in bytes">
+                                <a href="javascript:void(0)" id="btn_kattis_sort_shortest_solution" class="col-title">Shortest</a>
+    <span class="sort-indicator">
+        <i class="fa fa-sort sort-directions"></i>
+    </span>
+                            <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+                                jQuery(function ($) {
+                                    $("#btn_kattis_sort_shortest_solution").click(function () {
+                                        const searchParams = new URLSearchParams(window.location.search);
+                                        searchParams.set("order", "shortest_solution");
+                                        window.location.search = searchParams.toString();
+                                    });
+                                });
+                            </script>
+                        </div>
+                </th>
+                <th class="  table-align-right" data-name="authors">
+                        <div class="inline-flex whitespace-nowrap" title="Number of users that have submitted on the problem">
+                                <a href="javascript:void(0)" id="btn_kattis_sort_authors" class="col-title">Authors</a>
+    <span class="sort-indicator">
+        <i class="fa fa-sort sort-directions"></i>
+    </span>
+                            <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+                                jQuery(function ($) {
+                                    $("#btn_kattis_sort_authors").click(function () {
+                                        const searchParams = new URLSearchParams(window.location.search);
+                                        searchParams.set("order", "authors");
+                                        window.location.search = searchParams.toString();
+                                    });
+                                });
+                            </script>
+                        </div>
+                </th>
+                <th class="  table-align-right" data-name="full_solve_authors">
+                        <div class="inline-flex whitespace-nowrap" title="Number of users that have solved the problem fully">
+                                    <a href="javascript:void(0)" id="btn_kattis_sort_full_solve_authors" class="col-title">Full Solves</a>
+                                <a href="https://support.kattis.com/support/solutions/articles/79000147257-why-do-problems-such-as-travelling-salesperson-2d-have-0-full-solves-"  class="col-url" style="">
+                                        <i class="fas fa-external-link-alt"></i>
+                                </a>
+    <span class="sort-indicator">
+        <i class="fa fa-sort sort-directions"></i>
+    </span>
+                            <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+                                jQuery(function ($) {
+                                    $("#btn_kattis_sort_full_solve_authors").click(function () {
+                                        const searchParams = new URLSearchParams(window.location.search);
+                                        searchParams.set("order", "full_solve_authors");
+                                        window.location.search = searchParams.toString();
+                                    });
+                                });
+                            </script>
+                        </div>
+                </th>
+                <th class="  table-align-right" data-name="full_solve_ratio">
+                        <div class="inline-flex whitespace-nowrap" title="Full solves / Authors">
+                                <a href="javascript:void(0)" id="btn_kattis_sort_full_solve_ratio" class="col-title">Ratio</a>
+    <span class="sort-indicator">
+        <i class="fa fa-sort sort-directions"></i>
+    </span>
+                            <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+                                jQuery(function ($) {
+                                    $("#btn_kattis_sort_full_solve_ratio").click(function () {
+                                        const searchParams = new URLSearchParams(window.location.search);
+                                        searchParams.set("order", "full_solve_ratio");
+                                        window.location.search = searchParams.toString();
+                                    });
+                                });
+                            </script>
+                        </div>
+                </th>
+                <th class="  " data-name="difficulty_data">
+                        <div class="inline-flex whitespace-nowrap" title="">
+                                <a href="javascript:void(0)" id="btn_kattis_sort_difficulty_data" class="col-title">Difficulty</a>
+    <span class="sort-indicator">
+        <i class="fa fa-sort sort-directions"></i>
+    </span>
+                            <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="text/javascript">
+                                jQuery(function ($) {
+                                    $("#btn_kattis_sort_difficulty_data").click(function () {
+                                        const searchParams = new URLSearchParams(window.location.search);
+                                        searchParams.set("order", "difficulty_data");
+                                        window.location.search = searchParams.toString();
+                                    });
+                                });
+                            </script>
+                        </div>
+                </th>
+                <th class="  " data-name="languages_data">
+                            Languages
+                </th>
+                <th class="table-item-autofit  table-align-right" data-name="stats_link">
+                            
+                </th>
+    </tr>
+                    </thead>
+                    <tbody>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/airfaregrants"  >
+            Airfare Grants
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.00</td>
+
+                        <td class=" table-align-right ">38</td>
+
+                        <td class=" table-align-right ">2,186</td>
+
+                        <td class=" table-align-right ">2,099</td>
+
+                        <td class=" table-align-right ">96%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_easy">
+            1.3</span>
+    Easy
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/airfaregrants/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/airfaregrants/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/alwaysknowwhereyourtowelis"  >
+            Always Know Where Your Towel Is
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.55</td>
+
+                        <td class=" table-align-right ">489</td>
+
+                        <td class=" table-align-right ">163</td>
+
+                        <td class=" table-align-right ">73</td>
+
+                        <td class=" table-align-right ">45%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">
+            7.6</span>
+    Hard
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/alwaysknowwhereyourtowelis/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/alwaysknowwhereyourtowelis/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/bigand"  >
+            Big And
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.02</td>
+
+                        <td class=" table-align-right ">130</td>
+
+                        <td class=" table-align-right ">254</td>
+
+                        <td class=" table-align-right ">200</td>
+
+                        <td class=" table-align-right ">79%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_medium">
+            4.6</span>
+    Medium
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/bigand/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/bigand/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/emoticons2"  >
+            Emoticons
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.00</td>
+
+                        <td class=" table-align-right ">251</td>
+
+                        <td class=" table-align-right ">216</td>
+
+                        <td class=" table-align-right ">181</td>
+
+                        <td class=" table-align-right ">84%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_medium">
+            4.3</span>
+    Medium
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/emoticons2/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/emoticons2/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/enchantedmaze"  >
+            Enchanted Maze
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.00</td>
+
+                        <td class=" table-align-right ">1,607</td>
+
+                        <td class=" table-align-right ">110</td>
+
+                        <td class=" table-align-right ">83</td>
+
+                        <td class=" table-align-right ">75%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">
+            7.1</span>
+    Hard
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/enchantedmaze/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/enchantedmaze/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/garagedoorcode"  >
+            Garage Door Code
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.00</td>
+
+                        <td class=" table-align-right ">91</td>
+
+                        <td class=" table-align-right ">208</td>
+
+                        <td class=" table-align-right ">189</td>
+
+                        <td class=" table-align-right ">91%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_easy">
+            2.3</span>
+    Easy
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/garagedoorcode/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/garagedoorcode/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/palindromicwordsearch"  >
+            Palindromic Word Search
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.03</td>
+
+                        <td class=" table-align-right ">284</td>
+
+                        <td class=" table-align-right ">200</td>
+
+                        <td class=" table-align-right ">146</td>
+
+                        <td class=" table-align-right ">73%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">
+            5.7</span>
+    Hard
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/palindromicwordsearch/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/palindromicwordsearch/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/pillowstacking"  >
+            Pillow Stacking
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.00</td>
+
+                        <td class=" table-align-right ">167</td>
+
+                        <td class=" table-align-right ">124</td>
+
+                        <td class=" table-align-right ">86</td>
+
+                        <td class=" table-align-right ">69%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">
+            5.8</span>
+    Hard
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/pillowstacking/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/pillowstacking/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/rectangletiling"  >
+            Rectangle Tiling
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.00</td>
+
+                        <td class=" table-align-right ">272</td>
+
+                        <td class=" table-align-right ">136</td>
+
+                        <td class=" table-align-right ">96</td>
+
+                        <td class=" table-align-right ">71%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">
+            6.0</span>
+    Hard
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/rectangletiling/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/rectangletiling/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/rockymountain"  >
+            Rocky Mountain
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.03</td>
+
+                        <td class=" table-align-right ">211</td>
+
+                        <td class=" table-align-right ">126</td>
+
+                        <td class=" table-align-right ">85</td>
+
+                        <td class=" table-align-right ">67%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">
+            6.0</span>
+    Hard
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/rockymountain/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/rockymountain/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/sandwichart"  >
+            Sandwich Art
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.18</td>
+
+                        <td class=" table-align-right ">388</td>
+
+                        <td class=" table-align-right ">84</td>
+
+                        <td class=" table-align-right ">63</td>
+
+                        <td class=" table-align-right ">75%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_medium">
+            5.2</span>
+    Medium
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/sandwichart/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/sandwichart/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/sauna"  >
+            Sauna
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.00</td>
+
+                        <td class=" table-align-right ">76</td>
+
+                        <td class=" table-align-right ">1,115</td>
+
+                        <td class=" table-align-right ">1,046</td>
+
+                        <td class=" table-align-right ">94%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_easy">
+            1.6</span>
+    Easy
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/sauna/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/sauna/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+        <tr class="" >
+
+                        <td class="  ">    <a href="/problems/spaceelevator"  >
+            Space Elevator
+    </a>
+</td>
+
+                        <td class=" table-align-right ">0.00</td>
+
+                        <td class=" table-align-right ">335</td>
+
+                        <td class=" table-align-right ">100</td>
+
+                        <td class=" table-align-right ">33</td>
+
+                        <td class=" table-align-right ">33%</td>
+
+                        <td class="  ">        <span class="whitespace-nowrap difficulty_number difficulty_number-problems_table difficulty_hard">
+            9.3</span>
+    Hard
+</td>
+
+                        <td class="  ">    <span class="bubble-container">
+            <a  class="bubble"
+                title="English"
+                href="/problems/spaceelevator/en"
+            >en</a>
+    </span>
+</td>
+
+                        <td class="table-item-autofit table-align-right ">    <a href="/problems/spaceelevator/statistics" title="Problem Statistics" >
+            <i class="fa fa-chart-column"></i>
+    </a>
+</td>
+        </tr>
+                    </tbody>
+                </table>
+        </div>
+    </div>
+
+
+    <script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" type="module" src="/js/cb68d39dc678d757b1b448dd17f7aa1a/modules/table.js"></script>
+            </section>
+        </div>
+    </article>
+</div>
+    </main>
+
+
+
+
+    <footer class="l-footer">
+        <nav aria-label="Footer links" class="text-center text-sm">
+            <ul class="divider-separated-list">
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="https://status.kattis.com">System Status</a></li>
+                <li><a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a></li>
+                <li><a rel="privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+
+<script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" src="/assets/d86ee7578837c0e4962a0bba9ef5bb19/moment/min/moment.min.js"></script>
+<script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" src="/assets/d86ee7578837c0e4962a0bba9ef5bb19/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" src="/assets/d86ee7578837c0e4962a0bba9ef5bb19/select2/dist/js/select2.full.min.js"></script>
+
+
+    <script defer nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" src="https://status.kattis.com/embed/script.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" nonce="cd45f9c33a5db0e69505fe0bc4df28423adb2b5f30c8d6e2f36524586a9db403" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
