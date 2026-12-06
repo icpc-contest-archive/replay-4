@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:55:39+00:00",
+ "generated": "2026-12-06T06:58:59+00:00",
  "shard": 4,
  "shards": {
   "1": "replay",
@@ -947,6 +947,26 @@
    "url": "https://www.codechef.com/AMR16MOS",
    "fetched": "2026-11-14T06:55:20+00:00",
    "sha256_source": "0dae68fe4e67877aba3617ec0215597dbe76eabc69c61a439104b430d1a7672e"
+  },
+  {
+   "contest": "amritapuri-2019",
+   "artifact": "judge-codechef",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/amritapuri/amritapuri-2019/judge-codechef/20261206-live-4fc7c0f5/page.html",
+   "url": "https://www.codechef.com/AM19MOS",
+   "fetched": "2026-12-06T02:31:16+00:00",
+   "sha256_source": "ab20121086f081ab3ee1b2e43f2420244dbdbe01f4fa6d7435c5039fbf9e6ca0"
+  },
+  {
+   "contest": "amritapuri-2025",
+   "artifact": "judge-codechef",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/amritapuri/amritapuri-2025/judge-codechef/20261206-live-5f847efd/page.html",
+   "url": "https://www.codechef.com/ICPCAMRRP25",
+   "fetched": "2026-12-06T02:31:16+00:00",
+   "sha256_source": "04e5cae42de23bb0e41436d6b89aabbf0898b52d7aaf2711cf7ec497dd52f4fe"
   },
   {
    "contest": "angola-2026",
@@ -7943,6 +7963,16 @@
    "sha256_source": "7cf1d19be746f45991a1ad13c271d9c64481d577489d9ea0327a1f750deaaa1c"
   },
   {
+   "contest": "chennai-2025",
+   "artifact": "judge-codechef",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/chennai/chennai-2025/judge-codechef/20261206-live-3fadb138/page.html",
+   "url": "https://www.codechef.com/ICPCCHNRP25",
+   "fetched": "2026-12-06T02:31:16+00:00",
+   "sha256_source": "3f006810c4459ced8cad2f026e43c5593ca457a48a38da26f5ef0e3a8e9a385c"
+  },
+  {
    "contest": "coimbatore-2006",
    "artifact": "editorial",
    "shard": 4,
@@ -14427,6 +14457,16 @@
    "sha256_source": "13d2fa6230839342f036e2dfb6e9441668628217e171e59011ad28416de776ef"
   },
   {
+   "contest": "gwalior-pune-2019",
+   "artifact": "judge-codechef",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/gwalior-pune/gwalior-pune-2019/judge-codechef/20261206-live-eabb5deb/page.html",
+   "url": "https://www.codechef.com/GW19MOS",
+   "fetched": "2026-12-06T02:31:16+00:00",
+   "sha256_source": "8dd0da684680a42afa0338cf2df236f3c6e13e1228e6e982034687122d92d755"
+  },
+  {
    "contest": "hangzhou-2005",
    "artifact": "judge-baekjoon",
    "shard": 4,
@@ -17113,6 +17153,26 @@
    "url": "https://www.codechef.com/KAN13ACM",
    "fetched": "2026-11-13T07:22:02+00:00",
    "sha256_source": "2f409f5cd530f2e668ba9ad49b69e9d2893a41089858630407c582e2e1144005"
+  },
+  {
+   "contest": "kanpur-2019",
+   "artifact": "judge-codechef",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/kanpur/kanpur-2019/judge-codechef/20261206-live-c6dab45e/page.html",
+   "url": "https://www.codechef.com/KA19MOS",
+   "fetched": "2026-12-06T02:31:16+00:00",
+   "sha256_source": "ab2158b85088a8c4cdec60538d332c436b03ee13aa502d5694c7b3a8da685f5e"
+  },
+  {
+   "contest": "kanpur-2025",
+   "artifact": "judge-codechef",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/kanpur/kanpur-2025/judge-codechef/20261206-live-a6ee3c02/page.html",
+   "url": "https://www.codechef.com/ICPCKANRP25",
+   "fetched": "2026-12-06T02:31:16+00:00",
+   "sha256_source": "b5ab113a30c0d51a6398d910dde7cdd842f0f3d21c1d284ea6bf2e2d0421e27f"
   },
   {
    "contest": "kharagpur-2013",
