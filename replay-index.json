@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:46:52+00:00",
+ "generated": "2026-12-06T13:06:48+00:00",
  "shard": 4,
  "shards": {
   "1": "replay",
@@ -1379,6 +1379,36 @@
    "sha256_source": "8ed6b676d6a541f25ea1af8c2b3a09e83f8c310aacb58c517820156c1b4c6f1b"
   },
   {
+   "contest": "asia-east-online-1-2023",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/asia-east-online-1/asia-east-online-1-2023/judge-qoj/20261206-live-7a1aed51/page.html",
+   "url": "https://qoj.ac/contest/1485",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "629bba7020a3e759d4ce08deef9d1a4d867b4ea69e38faa7f41a861760274f11"
+  },
+  {
+   "contest": "asia-east-online-1-2024",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/asia-east-online-1/asia-east-online-1-2024/judge-qoj/20261206-live-50e5c5f3/page.html",
+   "url": "https://qoj.ac/contest/1794",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "82f069e3f46e7d156360f788c817571891d5606ae9f940aabb57aa060f83f11b"
+  },
+  {
+   "contest": "asia-east-online-1-2025",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/asia-east-online-1/asia-east-online-1-2025/judge-qoj/20261206-live-3e5dc05c/page.html",
+   "url": "https://qoj.ac/contest/2513",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "c3cae3fa9f39ec7266dc72c570a55c74f33ca71904319d9bab17a4c89eeaafd9"
+  },
+  {
    "contest": "asia-east-online-1-2026",
    "artifact": "editorial",
    "shard": 4,
@@ -1387,6 +1417,16 @@
    "url": "https://icpcarchive.github.io/Asia-East-Continent/Asia-East-Continent-Online-Contest/The-2026-ICPC-Asia-East-Continent-Online-Contest-I/tutorials_en.pdf",
    "fetched": "2026-12-02T10:41:47+00:00",
    "sha256_source": "abd5cb36e449f8c69d1c7952bc3afc4a30262fdb5f02662a87300b3d8a080c03"
+  },
+  {
+   "contest": "asia-east-online-1-2026",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/asia-east-online-1/asia-east-online-1-2026/judge-qoj/20261206-live-3ccea743/page.html",
+   "url": "https://qoj.ac/contest/4071",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "f767c2fdd348721d219b65c6539d4c527c8f3a292a47b24589cc248ba33c9b11"
   },
   {
    "contest": "asia-east-online-2-2024",
@@ -1399,6 +1439,16 @@
    "sha256_source": "c91d8f0482f1c50e5d7c46a69e6137e78f8886a8a9b195f96c61d7b35dd88695"
   },
   {
+   "contest": "asia-east-online-2-2024",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/asia-east-online-2/asia-east-online-2-2024/judge-qoj/20261206-live-8635ef73/page.html",
+   "url": "https://qoj.ac/contest/1799",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "7e69c745e8ecacd2e414a06f6844cdd7bb8f4bfd8077a10a3c41ca27cb0e3b8a"
+  },
+  {
    "contest": "asia-east-online-2-2025",
    "artifact": "editorial",
    "shard": 4,
@@ -1409,6 +1459,16 @@
    "sha256_source": "4a922e5d15e7692fdee4ab5794d5c91d51fca6e58ac0b9231e28f4d5940d5fbe"
   },
   {
+   "contest": "asia-east-online-2-2025",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/asia-east-online-2/asia-east-online-2-2025/judge-qoj/20261206-live-9fab6555/page.html",
+   "url": "https://qoj.ac/contest/2524",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "e456371930a2d2d606c1fb6855da5d114570ab88a807696f29dbfc2185b06e6b"
+  },
+  {
    "contest": "asia-east-online-2-2026",
    "artifact": "editorial",
    "shard": 4,
@@ -1417,6 +1477,16 @@
    "url": "https://icpcarchive.github.io/Asia-East-Continent/Asia-East-Continent-Online-Contest/The-2026-ICPC-Asia-East-Continent-Online-Contest-II/tutorials_zh-cn.pdf",
    "fetched": "2026-12-02T10:41:52+00:00",
    "sha256_source": "78d4b163ceac94ec6902a8994a0fb096d905fcdd43af73dc9979b7f3fc8dacd9"
+  },
+  {
+   "contest": "asia-east-online-2-2026",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/asia-east-online-2/asia-east-online-2-2026/judge-qoj/20261206-live-49b179c9/page.html",
+   "url": "https://qoj.ac/contest/4113",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "c865adfa3259fb6ed2d9a3f216f1dc6b81c565919f4a3575811e1f41c3746451"
   },
   {
    "contest": "atlantic-canada-2021",
@@ -29555,16 +29625,6 @@
   },
   {
    "contest": "nwerc-2016",
-   "artifact": "editorial",
-   "shard": 4,
-   "repo": "replay-4",
-   "path": "a/nwerc/nwerc-2016/editorial/20261116-live-2eed9ee8/nwerc2016slides.pdf",
-   "url": "https://people.bath.ac.uk/masjhd/2016.NWERC/nwerc2016slides.pdf",
-   "fetched": "2026-11-16T16:15:08+00:00",
-   "sha256_source": "171a9d4af459b97b4bdf56e718a9ffb915801929f540a02e4751ff7df46b11c2"
-  },
-  {
-   "contest": "nwerc-2016",
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
@@ -33757,16 +33817,6 @@
   },
   {
    "contest": "scusa-2012",
-   "artifact": "editorial",
-   "shard": 4,
-   "repo": "replay-4",
-   "path": "a/scusa/scusa-2012/editorial/20230924-wayback-16276bab/index-tutorials.html",
-   "url": "https://ld2012.scusa.lsu.edu/perl/index-tutorials.html",
-   "fetched": "2026-11-16T16:17:13+00:00",
-   "sha256_source": "f6908203a1169f0f1e8f3782d8f13a474d74548c3ef93aaaa2c18fba9f69fe57"
-  },
-  {
-   "contest": "scusa-2012",
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
@@ -33794,36 +33844,6 @@
    "url": "https://www.acmicpc.net/category/detail/1166",
    "fetched": "2026-11-23T13:41:15+00:00",
    "sha256_source": "10e7d8a635effcc94d0abd44117f079f3343b2204213b729bcf85b39aedbcf08"
-  },
-  {
-   "contest": "scusa-2014",
-   "artifact": "editorial",
-   "shard": 4,
-   "repo": "replay-4",
-   "path": "a/scusa/scusa-2014/editorial/20241007-wayback-2626c8ab/File-Name-Resolution.html",
-   "url": "http://ld2014.scusa.lsu.edu/gnu_c_libs/File-Name-Resolution.html",
-   "fetched": "2026-11-16T05:46:19+00:00",
-   "sha256_source": "049dd5e98dfd8e0c98e1c650ec0d19fd607c44814652845618a4604314547c33"
-  },
-  {
-   "contest": "scusa-2014",
-   "artifact": "editorial",
-   "shard": 4,
-   "repo": "replay-4",
-   "path": "a/scusa/scusa-2014/editorial/20241008-wayback-2a6dac6c/High_002dResolution-Calendar.html",
-   "url": "http://ld2014.scusa.lsu.edu/gnu_c_libs/High_002dResolution-Calendar.html",
-   "fetched": "2026-11-16T05:46:15+00:00",
-   "sha256_source": "09dfea810bc677e76f4bcbca723a96acbef6993c580667f4261ecf450dd50bf0"
-  },
-  {
-   "contest": "scusa-2014",
-   "artifact": "editorial",
-   "shard": 4,
-   "repo": "replay-4",
-   "path": "a/scusa/scusa-2014/editorial/20241106-wayback-a1e1d5a2/tutorial.requirements.html",
-   "url": "http://ld2014.scusa.lsu.edu/php/tutorial.requirements.html",
-   "fetched": "2026-11-22T12:22:06+00:00",
-   "sha256_source": "892e4fb3da93837e4ef61f72abc266f6a2e06b9d663414b43f4050be4797d261"
   },
   {
    "contest": "scusa-2014",
@@ -36949,16 +36969,6 @@
   },
   {
    "contest": "south-africa-2008",
-   "artifact": "editorial",
-   "shard": 4,
-   "repo": "replay-4",
-   "path": "a/south-africa/south-africa-2008/editorial/20261114-live-ce508d88/ioi-2008-solutions.html",
-   "url": "http://marco-za.blogspot.com/2008/08/ioi-2008-solutions.html?showComment=1267913486825",
-   "fetched": "2026-11-14T11:26:25+00:00",
-   "sha256_source": "db9091852702b2ba3b74100fee36c474067c7c790dd137ddb9963c90d35ce218"
-  },
-  {
-   "contest": "south-africa-2008",
    "artifact": "judge-livearchive",
    "shard": 4,
    "repo": "replay-4",
@@ -39501,16 +39511,6 @@
   },
   {
    "contest": "swerc-2006",
-   "artifact": "editorial",
-   "shard": 4,
-   "repo": "replay-4",
-   "path": "a/swerc/swerc-2006/editorial/20261114-live-26195992/ICPCLogo-Regionals-2006-RGB-outline.pdf",
-   "url": "https://sites.google.com/site/swerc2006/ICPCLogo-Regionals-2006-RGB-outline.pdf",
-   "fetched": "2026-11-14T11:25:26+00:00",
-   "sha256_source": "81c390baabab2c18ae78c8cf6a6fb9813fa0790d993ef2ce0963761ecfcae5db"
-  },
-  {
-   "contest": "swerc-2006",
    "artifact": "judge-livearchive",
    "shard": 4,
    "repo": "replay-4",
@@ -41101,6 +41101,56 @@
    "url": "https://icpcarchive.github.io/Asia-Pacific/Taiwan/The-2016-ICPC-Taiwan-Online-Programming-Contest/tutorials_zh-tw.pdf",
    "fetched": "2026-12-02T10:41:53+00:00",
    "sha256_source": "58cfa1df41f4a4169939aa01be3346e7ed9ce1254ad03c3556670a43aaa2a3be"
+  },
+  {
+   "contest": "taiwan-online-2016",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/taiwan-online/taiwan-online-2016/judge-qoj/20261206-live-9e39aafa/page.html",
+   "url": "https://qoj.ac/contest/917",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "a8a46d486781973e82f53679ff47c8a200306ff8805670c43912db1fe3d167fc"
+  },
+  {
+   "contest": "taiwan-online-2022",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/taiwan-online/taiwan-online-2022/judge-qoj/20261206-live-b338b32d/page.html",
+   "url": "https://qoj.ac/contest/1026",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "d579aec7155ab42a2fcb0bd982bc1509be5a847ba567c8687bc750aa67e0bab0"
+  },
+  {
+   "contest": "taiwan-online-2023",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/taiwan-online/taiwan-online-2023/judge-qoj/20261206-live-f7d985f1/page.html",
+   "url": "https://qoj.ac/contest/2623",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "eeac7d0ac0f235d6061a0877841f0b86267c3dd6053a8843dbaf16b66b7aab54"
+  },
+  {
+   "contest": "taiwan-online-2024",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/taiwan-online/taiwan-online-2024/judge-qoj/20261206-live-b1e9d05b/page.html",
+   "url": "https://qoj.ac/contest/2622",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "7bee99b64920b50a00dc0c69357eb37e92351c28c678545bdea42e2fe9bf0a05"
+  },
+  {
+   "contest": "taiwan-online-2025",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/taiwan-online/taiwan-online-2025/judge-qoj/20261206-live-02c4fd47/page.html",
+   "url": "https://qoj.ac/contest/2621",
+   "fetched": "2026-12-06T13:04:35+00:00",
+   "sha256_source": "51984d8c66ac8e4354ec8aa5cc40fde95154c4ba53fd2276df7c93b2977e63a9"
   },
   {
    "contest": "taiwan-2000",
@@ -43612,16 +43662,6 @@
    "url": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&category=42",
    "fetched": "2026-11-02T19:58:45+00:00",
    "sha256_source": "0aab40a415eab636535a08e321d36c76b5ae2c3af3bdb0159b6eb7cec24469bd"
-  },
-  {
-   "contest": "wf-2009",
-   "artifact": "editorial",
-   "shard": 4,
-   "repo": "replay-4",
-   "path": "a/wf/wf-2009/editorial/20240924-wayback-d76e5932/Logo-sketches.pdf",
-   "url": "http://icpc09.csc.kth.se/wiki/images/f/fc/Logo-sketches.pdf",
-   "fetched": "2026-11-22T12:24:16+00:00",
-   "sha256_source": "3e84008dc2d784942b561e63cff7d3d8a2afd3e06c2c9ede2dab679c29c7e992"
   },
   {
    "contest": "wf-2009",
