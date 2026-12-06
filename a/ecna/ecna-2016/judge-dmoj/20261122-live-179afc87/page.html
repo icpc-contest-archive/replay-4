@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://dmoj.ca/problems/?search=ICPC+ECNA+2016">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <title>Problems - DMOJ: Modern Online Judge</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="keywords" content="DMOJ,Canadian,online judge,programming,code,contest,CCC,CCC Solutions,CCC 2015,CCO,IOI,JOI,COCI,DMOPC,Canada,Ontario,Toronto,grade,interactive">
+    <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Favicons-->
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/icon.svg">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#FFBB33">
+    <meta property="og:site_name" content="DMOJ: Modern Online Judge">
+    <meta property="og:url"
+          content="https://dmoj.ca/problems/?search=ICPC+ECNA+2016">
+<link rel="stylesheet" href="../../../../_assets/4b/4b3e03469389ab82b49c959317bb636c0a051eb2.css" type="text/css">    <link rel="canonical"
+          href="https://dmoj.ca/problems/?search=ICPC+ECNA+2016">
+    <link rel="stylesheet" href="../../../../_assets/60/60905c3efbd5bbc4352467b800ee07a84fe401a0.css">
+    <noscript>
+        <style>#category, #types {
+            visibility: visible;
+        }
+        </style>
+    </noscript>
+        <style>
+            #problem-table th {
+                padding: 0;
+            }
+        </style>
+
+<script src="https://static.dmoj.ca/static/cache/js/output.c381b7d93fc7.js"></script>    <script>
+        window.point_start = 7.0;
+        window.point_end = 20.0;
+        window.point_values = {"min": 7.0, "33.33%": 10.0, "66.67%": 15.0, "max": 20.0};
+    </script>
+<script src="https://static.dmoj.ca/static/cache/js/output.8a279b9e7257.js"></script>
+        <script>window.user = {};</script>
+
+        <script>window.user && Raven.setUserContext(window.user)</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JGLJBRF2NF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JGLJBRF2NF');
+</script>
+
+
+    <noscript>
+        <style>
+            #content {
+                margin: 80px auto auto;
+            }
+
+            #navigation {
+                top: 27px;
+            }
+        </style>
+    </noscript>
+</head>
+<body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://dmoj.ca/problems/?search=ICPC+ECNA+2016">https://dmoj.ca/problems/?search=ICPC+ECNA+2016</a> (live fetch 2026-11-23)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/ecna-2016.html">ecna-2016</a>  <a href="https://web.archive.org/web/*/https://dmoj.ca/problems/?search=ICPC+ECNA+2016">wayback</a>  <a href="https://dmoj.ca/problems/?search=ICPC+ECNA+2016">live</a></div>
+
+<svg width="0" height="0" style="display: block">
+    <defs>
+        <clipPath id="rating-clip"><circle cx="8" cy="8" r="7"/></clipPath>
+    </defs>
+</svg>
+<nav id="navigation" class="unselectable">
+    <div id="nav-container">
+        <a id="navicon" href="javascript:void(0)"><i class="fa fa-bars"></i></a>
+        <ul id="nav-list">
+            <li class="home-nav-element"><a href="/">    <img src="../../../../_assets/36/36acbdd48df49b358b6c9982d0ec885ef5454848.svg" alt="DMOJ" width="160" height="44"
+         onerror="this.src=&quot;https://static.dmoj.ca/static/icons/logo.6ced6e9f0399.png&quot;; this.onerror=null" style="border: none">
+</a></li>
+            <li class="home-nav-element"><span class="nav-divider"></span></li>
+            <li class="home-menu-item"><a href="/" class="nav-home">Home</a></li>
+                <li>
+                    <a href="/problems/" class="nav-problem active">
+                        Problems
+                    </a>
+                </li>
+                <li>
+                    <a href="/submissions/" class="nav-submit">
+                        Submissions
+                    </a>
+                </li>
+                <li>
+                    <a href="/users/" class="nav-user">
+                        Users
+                    </a>
+                </li>
+                <li>
+                    <a href="/contests/" class="nav-contest">
+                        Contests
+                    </a>
+                </li>
+                <li>
+                    <a href="/about/" class="nav-about">
+                        About
+                            <div class="nav-expand">&gt;</div>
+                    </a>
+<ul>                <li>
+                    <a href="/status/" class="nav-status">
+                        Status
+                    </a>
+                </li>
+                <li>
+                    <a href="/tips/" class="nav-tips">
+                        Tips
+                    </a>
+                </li>
+                <li>
+                    <a href="https://docs.dmoj.ca/#/site/api" class="nav-api">
+                        API
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/DMOJ/" class="nav-github">
+                        Github
+                    </a>
+                </li>
+</ul>                </li>
+        </ul>
+
+        <span id="user-links">
+                <span class="anon">
+                    <a href="/accounts/login/?next=/problems/%3Fsearch%3DICPC%2BECNA%2B2016"><b>Log in</b></a>
+                        &nbsp;or&nbsp;
+                        <a href="/accounts/register/"><b>Sign up</b></a>
+                </span>
+        </span>
+    </div>
+    <div id="nav-shadow"></div>
+</nav>
+<div id="page-container">
+    <noscript>
+        <div id="noscript">This site works best with JavaScript enabled.</div>
+    </noscript>
+    <br>
+    <main id="content">
+
+<div class="tabs">
+    <h2>Problems</h2>
+    <ul>
+    </ul>
+</div>        <div id="content-body">
+    <div id="common-content">
+            <div id="content-right" class="problems">
+                <div class="info-float">
+<div class="sidebox">
+    <h3>Problem search <i class="fa fa-search"></i>
+    </h3>
+    <div class="sidebox-content">
+        <form id="filter-form" name="form" action="" method="get">
+            <div>
+                <input id="search" type="text" name="search" value="ICPC ECNA 2016"
+                       placeholder="Search problems...">
+            </div>
+                <div>
+                    <input id="full_text" type="checkbox" name="full_text" value="1"
+>
+                    <label for="full_text">Full text search</label>
+                </div>
+            <div>
+                <input id="has_public_editorial" type="checkbox" name="has_public_editorial" value="1"
+>
+                <label for="has_public_editorial">Has editorial</label>
+            </div>
+            <div>
+                <input id="show_types" type="checkbox" name="show_types" value="1"
+>
+                <label for="show_types">Show problem types</label>
+            </div>
+            <div class="filter-form-group">
+                <label for="category"><i>Category</i></label>
+                <select id="category" name="category">
+                        <option value="">All</option>                    <option disabled="disabled">---</option>
+                        <option value="50">
+                            AAC
+                        </option>
+                        <option value="51">
+                            ACC
+                        </option>
+                        <option value="31">
+                            APIO
+                        </option>
+                        <option value="42">
+                            Balkan OI
+                        </option>
+                        <option value="34">
+                            Baltic OI
+                        </option>
+                        <option value="46">
+                            BlueBook
+                        </option>
+                        <option value="43">
+                            Brazil OI
+                        </option>
+                        <option value="30">
+                            Bubble Cup
+                        </option>
+                        <option value="41">
+                            Bulgarian OI
+                        </option>
+                        <option value="4">
+                            CCC
+                        </option>
+                        <option value="24">
+                            CCO
+                        </option>
+                        <option value="25">
+                            CEOI
+                        </option>
+                        <option value="40">
+                            China NOI
+                        </option>
+                        <option value="63">
+                            CIW
+                        </option>
+                        <option value="16">
+                            Classics
+                        </option>
+                        <option value="13">
+                            COCI
+                        </option>
+                        <option value="21">
+                            CSPC
+                        </option>
+                        <option value="44">
+                            CTF
+                        </option>
+                        <option value="12">
+                            Data Structure Tests
+                        </option>
+                        <option value="11">
+                            DMOPC
+                        </option>
+                        <option value="14">
+                            DWITE
+                        </option>
+                        <option value="2">
+                            ECOO
+                        </option>
+                        <option value="55">
+                            EGOI
+                        </option>
+                        <option value="53">
+                            ESOI
+                        </option>
+                        <option value="19">
+                            FHC
+                        </option>
+                        <option value="1">
+                            Fun Math
+                        </option>
+                        <option value="15">
+                            GFSSOC
+                        </option>
+                        <option value="29">
+                            Google Code Jam
+                        </option>
+                        <option value="57">
+                            Google Hash Code
+                        </option>
+                        <option value="56">
+                            Google Kick Start
+                        </option>
+                        <option value="27">
+                            ICPC
+                        </option>
+                        <option value="5">
+                            IOI
+                        </option>
+                        <option value="23">
+                            JOI
+                        </option>
+                        <option value="20">
+                            Mock CCC
+                        </option>
+                        <option value="49">
+                            Mock CCO
+                        </option>
+                        <option value="26">
+                            MWC
+                        </option>
+                        <option value="39">
+                            Olympiads School
+                        </option>
+                        <option value="33">
+                            POI
+                        </option>
+                        <option value="52">
+                            SAC Coding Challenge
+                        </option>
+                        <option value="22">
+                            Seasonal
+                        </option>
+                        <option value="32">
+                            SIUCF
+                        </option>
+                        <option value="47">
+                            Taiwan NOI
+                        </option>
+                        <option value="28">
+                            TLE
+                        </option>
+                        <option value="17">
+                            TSOC
+                        </option>
+                        <option value="3">
+                            Uncategorized
+                        </option>
+                        <option value="18">
+                            VM7WC
+                        </option>
+                        <option value="48">
+                            WAC
+                        </option>
+                        <option value="58">
+                            Waterloo Local
+                        </option>
+                        <option value="45">
+                            Woburn Challenge
+                        </option>
+                        <option value="54">
+                            YAC
+                        </option>
+                </select>
+            </div>
+                <div class="form-label">Point range</div>
+                <div id="point-slider"></div>
+            <input id="point-start" type="hidden" name="point_start" disabled>
+            <input id="point-end" type="hidden" name="point_end" disabled>
+            <div class="form-submit-group">
+                <a id="go" class="button">Go</a>
+                <a id="random" class="button">Random</a>
+            </div>
+        </form>
+    </div>
+</div>                        <div class="sidebox">
+                            <h3>Hot problems <i class="fa fa-fire"></i></h3>
+                            <div class="sidebox-content">
+                                <ul class="problem-list">                                    <li><a href="/problem/coci06c2p4" class="hot-problem-link">
+                                        COCI &#39;06 Contest 2 #4 Sjecišta
+                                    </a></li>
+                                    <li><a href="/problem/ccc17s4" class="hot-problem-link">
+                                        CCC &#39;17 S4 - Minimum Cost Flow
+                                    </a></li>
+                                    <li><a href="/problem/ccc21s5" class="hot-problem-link">
+                                        CCC &#39;21 S5 - Math Homework
+                                    </a></li>
+                                    <li><a href="/problem/ccc22s5" class="hot-problem-link">
+                                        CCC &#39;22 S5 - Good Influencers
+                                    </a></li>
+                                    <li><a href="/problem/dmopc17c2p2" class="hot-problem-link">
+                                        DMOPC &#39;17 Contest 2 P2 - Balance
+                                    </a></li>
+                                    <li><a href="/problem/aac2p4" class="hot-problem-link">
+                                        An Animal Contest 2 P4 - Koala Gambling
+                                    </a></li>
+                                    <li><a href="/problem/ccc17s3" class="hot-problem-link">
+                                        CCC &#39;17 S3 - Nailed It!
+                                    </a></li>
+</ul>
+                            </div>
+                        </div>
+                </div>
+            </div>
+        <div id="content-left" class="problems h-scrollable-table">
+            <table id="problem-table" class="table striped">
+                <thead>
+                <tr>
+                        <th class="problem">
+                            <a href="/problems/?search=ICPC+ECNA+2016&amp;order=name">Problem</a>
+                        </th>
+                        <th class="category">
+                            <a href="/problems/?search=ICPC+ECNA+2016&amp;order=group">Category</a>
+                        </th>
+                        <th class="points">
+                            <a href="/problems/?search=ICPC+ECNA+2016&amp;order=-points">Points</a>
+                        </th>
+                        <th class="ac-rate">
+                            <a href="/problems/?search=ICPC+ECNA+2016&amp;order=-ac_rate">AC %</a>
+                        </th>
+                        <th class="editorial" title="Editorial">
+                            <a href="/problems/?search=ICPC+ECNA+2016&amp;order=editorial">
+                                <i class="fa fa-book"></i>
+                            </a>
+                        </th>
+                        <th class="users">
+                            <a href="/problems/?search=ICPC+ECNA+2016&amp;order=-user_count">Users</a>
+                        </th>
+                </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16a">ICPC ECNA 2016 A - Bubbly Troubly</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">20</td>
+                            <td class="ac-rate">33.3%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16a/rank/">
+                                    3
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16b">ICPC ECNA 2016 B - Foosball Dynasty</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">10</td>
+                            <td class="ac-rate">21.2%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16b/rank/">
+                                    15
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16c">ICPC ECNA 2016 C - The Key to Cryptography</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">7</td>
+                            <td class="ac-rate">55.2%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16c/rank/">
+                                    77
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16d">ICPC ECNA 2016 D - Lost in Translation</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">10</td>
+                            <td class="ac-rate">30.1%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16d/rank/">
+                                    155
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16e">ICPC ECNA 2016 E - Red Rover</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">7</td>
+                            <td class="ac-rate">50.9%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16e/rank/">
+                                    31
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16f">ICPC ECNA 2016 F - Removal Game</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">20</td>
+                            <td class="ac-rate">36.9%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16f/rank/">
+                                    27
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16g">ICPC ECNA 2016 G - That&#39;s One Hanoi-ed Teacher</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">15</td>
+                            <td class="ac-rate">47.9%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16g/rank/">
+                                    18
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16h">ICPC ECNA 2016 H - Vin Diagrams</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">15</td>
+                            <td class="ac-rate">49.1%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16h/rank/">
+                                    17
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16i">ICPC ECNA 2016 I - Waif Until Dark</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">15</td>
+                            <td class="ac-rate">35.9%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16i/rank/">
+                                    33
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="problem">
+                            <a href="/problem/ecna16j">ICPC ECNA 2016 J - Yes, Yes, It&#39;s Nonograms</a>
+                        </td>
+                        <td class="category">ICPC</td>
+                        <td class="p">20</td>
+                            <td class="ac-rate">55.0%</td>
+                            <td>
+                                    <i class="no-editorial-color fa fa-minus-circle"></i>
+                            </td>
+                        <td class="users">
+                            <a href="/problem/ecna16j/rank/">
+                                    6
+                            </a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+    </main>
+
+
+<script type="text/javascript" src="https://static.dmoj.ca/static/mathjax_config.05b06deb82aa.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.0/es5/tex-chtml.min.js"></script>
+<script type="text/javascript">
+    MathJax.typesetPromise().then(function () {
+        $('.tex-image').hide();
+        $('.tex-text').show();
+    });
+</script>
+    <footer>
+        <span id="footer-content">
+            <br>
+                <a style="color: rgb(128, 128, 128)" href="//github.com/DMOJ/">fork us on <span style="font-weight:bold">Github</span></a> <!--| <a style="color: rgb(128, 128, 128); font-weight:bold" href="http://dmojsites2fpbeve.onion">onion</a> (<a style="color: rgb(128, 128, 128); font-weight:bold" href="http://dmojsiteox2gl6n5sj6aslbchjma3gyvon2rdawb625p4f2dd434i6ad.onion">v3</a>)--> | <a style="color: rgb(128, 128, 128);" href="//www.facebook.com/dmoj.ca">like us on <span style="font-weight: bold;">Facebook</span></a> | <a style="color: rgb(128, 128, 128)" href="https://translate.dmoj.ca/">help us <span style="font-weight: bold;">translate</span></a> | <a style="color: rgb(128, 128, 128)" href="https://dmoj.ca/tos/">terms of service</a> |
+            <form action="/i18n/setlang/" method="post" style="display: inline">
+<input type='hidden' name='csrfmiddlewaretoken' value='redacted' />            <input name="next" type="hidden" value="/problems/?search=ICPC+ECNA+2016">
+            <select name="language" onchange="form.submit()" style="height: 1.5em">
+                    <option value="ca" >
+                        català (ca)
+                    </option>
+                    <option value="de" >
+                        Deutsch (de)
+                    </option>
+                    <option value="el" >
+                        Ελληνικά (el)
+                    </option>
+                    <option value="en" selected>
+                        English (en)
+                    </option>
+                    <option value="es" >
+                        español (es)
+                    </option>
+                    <option value="fr" >
+                        français (fr)
+                    </option>
+                    <option value="hr" >
+                        Hrvatski (hr)
+                    </option>
+                    <option value="hu" >
+                        Magyar (hu)
+                    </option>
+                    <option value="ja" >
+                        日本語 (ja)
+                    </option>
+                    <option value="kk" >
+                        Қазақ (kk)
+                    </option>
+                    <option value="ko" >
+                        한국어 (ko)
+                    </option>
+                    <option value="pt" >
+                        Português (pt)
+                    </option>
+                    <option value="ro" >
+                        Română (ro)
+                    </option>
+                    <option value="ru" >
+                        Русский (ru)
+                    </option>
+                    <option value="sr-latn" >
+                        srpski (latinica) (sr-latn)
+                    </option>
+                    <option value="tr" >
+                        Türkçe (tr)
+                    </option>
+                    <option value="vi" >
+                        Tiếng Việt (vi)
+                    </option>
+                    <option value="zh-hans" >
+                        简体中文 (zh-hans)
+                    </option>
+                    <option value="zh-hant" >
+                        繁體中文 (zh-hant)
+                    </option>
+            </select>
+          </form>
+        </span>
+    </footer>
+</div>
+</body>
+</html>
