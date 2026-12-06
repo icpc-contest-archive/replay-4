@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:32:43+00:00",
+ "generated": "2026-12-06T10:57:46+00:00",
  "shard": 4,
  "shards": {
   "1": "replay",
@@ -859,6 +859,276 @@
    "sha256_source": "1af28bede004a6c0950a4b6b9a7a5f0c7dd55ce359c93258951897f519df44e6"
   },
   {
+   "contest": "alberta-2003",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2003/judge-baekjoon/20201024-wayback-2234588f/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1127",
+   "fetched": "2026-11-02T19:58:44+00:00",
+   "sha256_source": "2e70c2abd73aa188a05790ef447334b2f9effa93d8da2d1393721bd4b63e47e2"
+  },
+  {
+   "contest": "alberta-2003",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2003/judge-baekjoon/20261123-live-8acd11de/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1127",
+   "fetched": "2026-11-23T13:22:47+00:00",
+   "sha256_source": "bf8dec82de95f9bf4870e75116e5983aa58bb3b5acc943f412a47c0f62e47af1"
+  },
+  {
+   "contest": "alberta-2012",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2012/judge-baekjoon/20190823-wayback-02e2dacd/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1126",
+   "fetched": "2026-11-02T19:58:49+00:00",
+   "sha256_source": "93e47aeb9b214e48453afebd6242765581ea91b10eb3fe4e7ca3479ea20cc6d6"
+  },
+  {
+   "contest": "alberta-2012",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2012/judge-baekjoon/20261123-live-11b6ecee/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1126",
+   "fetched": "2026-11-23T13:22:48+00:00",
+   "sha256_source": "369c076759c30a98f6e9ad21e90cb35dc7e02630e6e932db148cda22e218caf4"
+  },
+  {
+   "contest": "alberta-2016",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2016/judge-kattis/20190717-wayback-c26167dd/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202016",
+   "fetched": "2026-11-13T07:22:43+00:00",
+   "sha256_source": "e648648fc391e581988fddcd74a87f67429db8a47f99da3f2cae25b1c2d96cb7"
+  },
+  {
+   "contest": "alberta-2016",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2016/judge-kattis/20261102-live-270a5663/page.html",
+   "url": "https://acpc16.kattis.com/contests/acpc16/problems",
+   "fetched": "2026-11-02T19:56:23+00:00",
+   "sha256_source": "d5eb1004e546bc36dc8c30dd20d6cc7680efefff1f49399261ae6702ec936dfa"
+  },
+  {
+   "contest": "alberta-2016",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2016/judge-kattis/20261102-live-930f6273/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202016",
+   "fetched": "2026-11-03T05:24:24+00:00",
+   "sha256_source": "545a3108fade219a2475ac3c29d8fe484385c6165c16d89e3947195582d677cb"
+  },
+  {
+   "contest": "alberta-2017",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2017/judge-kattis/20190719-wayback-56d73eee/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202017",
+   "fetched": "2026-11-13T07:21:21+00:00",
+   "sha256_source": "e6da5d5ecfaaceadd5bbe4c2b6b581e415f3a0fd6116e9be9e6b9d36409fe12e"
+  },
+  {
+   "contest": "alberta-2017",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2017/judge-kattis/20261102-live-1709f4ff/page.html",
+   "url": "https://acpc17.kattis.com/contests/acpc17/problems",
+   "fetched": "2026-11-02T19:56:23+00:00",
+   "sha256_source": "73a770400b533129bed1a34bdc86a92876bd219e0bfa2aafe3e51f533d26bb3e"
+  },
+  {
+   "contest": "alberta-2017",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2017/judge-kattis/20261102-live-93191bed/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202017",
+   "fetched": "2026-11-03T05:24:25+00:00",
+   "sha256_source": "ef028c9c12f76606f19375e149a44ad0a8205286d69628d2f898ed051030cec4"
+  },
+  {
+   "contest": "alberta-2018",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2018/judge-kattis/20200925-wayback-5b3a6b20/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202018",
+   "fetched": "2026-11-13T07:21:33+00:00",
+   "sha256_source": "20f59af96e02a62d07a23205bc8fec82ca40333f278848196c0cf24309488577"
+  },
+  {
+   "contest": "alberta-2018",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2018/judge-kattis/20261102-live-239989b4/page.html",
+   "url": "https://acpc18.kattis.com/contests/acpc18/problems",
+   "fetched": "2026-11-02T19:56:23+00:00",
+   "sha256_source": "56d4319041c05a823193d8fc2445f28803be82e5d00601c31b84abf8ff62de70"
+  },
+  {
+   "contest": "alberta-2018",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2018/judge-kattis/20261102-live-e700c84c/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202018",
+   "fetched": "2026-11-03T05:24:26+00:00",
+   "sha256_source": "7f6504ecd21e982682528760a87d05af9fed3fe2a1214b053a26c6ec4770982d"
+  },
+  {
+   "contest": "alberta-2020",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2020/judge-kattis/20220528-wayback-714ca297/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202020",
+   "fetched": "2026-11-02T19:59:01+00:00",
+   "sha256_source": "3596d8d319b871ec513a59e1ff28982b6a55d31e6780911b092354f31cd5bde1"
+  },
+  {
+   "contest": "alberta-2020",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2020/judge-kattis/20261102-live-e2d5058b/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202020",
+   "fetched": "2026-11-02T19:56:23+00:00",
+   "sha256_source": "742957cfb02b89232b6b8cef602e73689df3f7e73a07cd108f74d9fece9be068"
+  },
+  {
+   "contest": "alberta-2021",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2021/judge-kattis/20220528-wayback-89671035/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202021",
+   "fetched": "2026-11-02T20:00:12+00:00",
+   "sha256_source": "18d95fc8204bbae97f5f16fd9ad8d5c1927bbbf59208f81d7bb2280e8c19642f"
+  },
+  {
+   "contest": "alberta-2021",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2021/judge-kattis/20261102-live-783f8418/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202021",
+   "fetched": "2026-11-02T19:56:22+00:00",
+   "sha256_source": "dd1562bb0511b48a419b43145a361e388927f21f4aab2546f729928c2a0e529c"
+  },
+  {
+   "contest": "alberta-2022",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2022/judge-kattis/20231001-wayback-ab0aa85f/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202022",
+   "fetched": "2026-11-02T19:58:47+00:00",
+   "sha256_source": "6292f2b868873670382186e0cc7bfcd946e1972d39aa01176884b16919fcb74e"
+  },
+  {
+   "contest": "alberta-2022",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2022/judge-kattis/20261102-live-9d7dbaa0/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202022",
+   "fetched": "2026-11-02T19:56:24+00:00",
+   "sha256_source": "ecd303286d72fbb7e27c89d88045ad4777b39a75e89d722454b766b43d0eb96a"
+  },
+  {
+   "contest": "alberta-2023",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2023/judge-kattis/20241114-wayback-85f6a7c1/page.html",
+   "url": "https://acpc23.kattis.com/contests/acpc23d1/problems",
+   "fetched": "2026-11-02T19:57:16+00:00",
+   "sha256_source": "2caea8a495125e1e1afdd38cce8ecbf33740804563155e380ed89192b2daa474"
+  },
+  {
+   "contest": "alberta-2023",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2023/judge-kattis/20250915-wayback-fc58ac74/page.html",
+   "url": "https://acpc23.kattis.com/contests/acpc23d2/problems",
+   "fetched": "2026-11-02T19:57:20+00:00",
+   "sha256_source": "684282199fba3d79982ef8e9dd30f2f90d4ba67176230adf44c4ac185493b11e"
+  },
+  {
+   "contest": "alberta-2023",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2023/judge-kattis/20261102-live-614fbe6d/page.html",
+   "url": "https://acpc23.kattis.com/contests/acpc23d2/problems",
+   "fetched": "2026-11-02T19:56:23+00:00",
+   "sha256_source": "71f53622da372e71002a9a9b14346e75e3ec1174836ac434a632c110b3980d3e"
+  },
+  {
+   "contest": "alberta-2023",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2023/judge-kattis/20261102-live-96346ae0/page.html",
+   "url": "https://acpc23.kattis.com/contests/acpc23d1/problems",
+   "fetched": "2026-11-02T19:56:22+00:00",
+   "sha256_source": "b92c8474646411b4c241ca7501e0b54c62959bef602a72a251cd5c7955b17481"
+  },
+  {
+   "contest": "alberta-2023",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2023/judge-kattis/20261102-live-b7c409e1/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202023",
+   "fetched": "2026-11-03T05:24:27+00:00",
+   "sha256_source": "46536f01221f53854be97ae9a9e384d74898ffad98a79fc48fc23f47cd10f84f"
+  },
+  {
+   "contest": "alberta-2024",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2024/judge-kattis/20250906-wayback-baefd583/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202024",
+   "fetched": "2026-11-13T07:21:23+00:00",
+   "sha256_source": "65630e40befc52c126c5ad2266828416fcf8a09b9f0d90d9d77dd98d8891d704"
+  },
+  {
+   "contest": "alberta-2024",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2024/judge-kattis/20261102-live-2239f6d1/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202024",
+   "fetched": "2026-11-03T05:24:28+00:00",
+   "sha256_source": "ccb092c5e2e2fa1dd4e0d590f8b8282b5c6a9c1cf739006b8ccc45d49c1b2846"
+  },
+  {
+   "contest": "alberta-2025",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/alberta/alberta-2025/judge-kattis/20261102-live-bd6f2e44/page.html",
+   "url": "https://open.kattis.com/problem-sources/Alberta%20Collegiate%20Programming%20Contest%202025",
+   "fetched": "2026-11-03T05:24:29+00:00",
+   "sha256_source": "ae44c9584bc87348bf5e2bd6ebf0bd521ae4dc4b6bd1263ef6fb3bfa72aa2c38"
+  },
+  {
    "contest": "amritapuri-2008",
    "artifact": "judge-baekjoon",
    "shard": 4,
@@ -1147,6 +1417,76 @@
    "url": "https://icpcarchive.github.io/Asia-East-Continent/Asia-East-Continent-Online-Contest/The-2026-ICPC-Asia-East-Continent-Online-Contest-II/tutorials_zh-cn.pdf",
    "fetched": "2026-12-02T10:41:52+00:00",
    "sha256_source": "78d4b163ceac94ec6902a8994a0fb096d905fcdd43af73dc9979b7f3fc8dacd9"
+  },
+  {
+   "contest": "atlantic-canada-2021",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/atlantic-canada/atlantic-canada-2021/judge-kattis/20261125-live-bb13869b/page.html",
+   "url": "https://atlantic-canada.kattis.com/contests/atlantic-canada21/problems",
+   "fetched": "2026-11-25T18:47:24+00:00",
+   "sha256_source": "95b7f7b87a66865e72cb633d026a1cb9807c71cf99ecbe1d162e56d3deabf5f3"
+  },
+  {
+   "contest": "atlantic-canada-2022",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/atlantic-canada/atlantic-canada-2022/judge-kattis/20261125-live-1cccc35d/page.html",
+   "url": "https://atlantic-canada.kattis.com/contests/atlantic-canada22/problems",
+   "fetched": "2026-11-25T18:47:46+00:00",
+   "sha256_source": "af276c3a71d1f6e20ef9a2367226d9041811c8f2343f250ba6b73b4cd9e0d144"
+  },
+  {
+   "contest": "atlantic-canada-2023",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/atlantic-canada/atlantic-canada-2023/judge-kattis/20260114-wayback-866bbe4b/page.html",
+   "url": "https://atlantic-canada.kattis.com/contests/atlantic-canada23/problems",
+   "fetched": "2026-11-25T18:47:53+00:00",
+   "sha256_source": "884e5ce22ffd8a79eaf108079aa3ddfb2659ad4f7eb316a4d122a8360435f36d"
+  },
+  {
+   "contest": "atlantic-canada-2023",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/atlantic-canada/atlantic-canada-2023/judge-kattis/20261125-live-257a0afc/page.html",
+   "url": "https://atlantic-canada.kattis.com/contests/atlantic-canada23/problems",
+   "fetched": "2026-11-25T18:47:52+00:00",
+   "sha256_source": "779aff4c294073aa3404cadb0351d7925ce0f4cfaad01ac216b9b53b36c720cd"
+  },
+  {
+   "contest": "atlantic-canada-2024",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/atlantic-canada/atlantic-canada-2024/judge-kattis/20261125-live-4741b27c/page.html",
+   "url": "https://atlantic-canada.kattis.com/contests/atlantic-canada24/problems",
+   "fetched": "2026-11-25T18:48:33+00:00",
+   "sha256_source": "eff877cbfa8c12767b3057f6fe4d35f4a41a91f008c3306dc2ab4690d9d0ccc5"
+  },
+  {
+   "contest": "atlantic-canada-2025",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/atlantic-canada/atlantic-canada-2025/judge-kattis/20261125-live-f7296e6f/page.html",
+   "url": "https://atlantic-canada.kattis.com/contests/atlantic-canada25/problems",
+   "fetched": "2026-11-25T18:48:36+00:00",
+   "sha256_source": "618f7380fda38bc4aa6bc447f0d5196836ce067b0f6cab76a41d5d4db8e93cfa"
+  },
+  {
+   "contest": "atlantic-canada-2026",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/atlantic-canada/atlantic-canada-2026/judge-kattis/20261125-live-41673797/page.html",
+   "url": "https://atlantic-canada26.kattis.com/contests/atlantic-canada26/problems",
+   "fetched": "2026-11-25T18:48:40+00:00",
+   "sha256_source": "c1dc832c03742a25e4f9de252d38a38bcdc3c2c616f05d4e1a2a34d1053c9a84"
   },
   {
    "contest": "australia-2013",
@@ -2294,6 +2634,16 @@
    "url": "https://qoj.ac/contest/3896",
    "fetched": "2026-11-23T01:49:11+00:00",
    "sha256_source": "654b7e0f9fb8f8a7df5ffc4a0c4640881cf0f741078496065474093ae6ee08c1"
+  },
+  {
+   "contest": "bapc-2013",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bapc/bapc-2013/editorial/20240329-wayback-6ce213f2/page.pdf",
+   "url": "https://2013.bapc.eu/docs/bapc2013juryslides.pdf",
+   "fetched": "2026-10-21T04:20:52+00:00",
+   "sha256_source": "ef79d38c5aeb8fc1e2b5bc461b809fbf5b6d4687a48b350cba4cd5511b64772d"
   },
   {
    "contest": "bapc-2013",
@@ -4170,6 +4520,16 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/brazil/brazil-2005/judge-baekjoon/20191114-wayback-129a3b58/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1556",
+   "fetched": "2026-11-02T21:37:29+00:00",
+   "sha256_source": "796088b09c4049aaffc4848eee7192ed8c5406dc2fac12c0d4e15b4394690da7"
+  },
+  {
+   "contest": "brazil-2005",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/brazil/brazil-2005/judge-baekjoon/20261123-live-570f25e7/page.html",
    "url": "https://www.acmicpc.net/category/detail/571",
    "fetched": "2026-11-23T13:24:11+00:00",
@@ -4184,6 +4544,16 @@
    "url": "https://www.acmicpc.net/category/detail/570",
    "fetched": "2026-11-02T19:56:53+00:00",
    "sha256_source": "7286c92c2ddc5600f3e0bab3eb98f6c68f0b5e8a6e6aca96bf0fc83bb99e7acd"
+  },
+  {
+   "contest": "brazil-2006",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil/brazil-2006/judge-baekjoon/20201024-wayback-a9251f7f/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1555",
+   "fetched": "2026-11-02T19:56:54+00:00",
+   "sha256_source": "ab8cfc0e0048ea2759379a2abbba10ee5aeff8e1cc13a839e844a5caa4f2ce1e"
   },
   {
    "contest": "brazil-2006",
@@ -4210,6 +4580,16 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/brazil/brazil-2007/judge-baekjoon/20201026-wayback-d2605f91/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1554",
+   "fetched": "2026-11-02T19:56:52+00:00",
+   "sha256_source": "40338eb490917a33afc55455f23f5789f569e110c1f6f481c5b05cb18f0d57c3"
+  },
+  {
+   "contest": "brazil-2007",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/brazil/brazil-2007/judge-baekjoon/20261123-live-38c37366/page.html",
    "url": "https://www.acmicpc.net/category/detail/569",
    "fetched": "2026-11-23T13:24:13+00:00",
@@ -4224,6 +4604,16 @@
    "url": "https://www.acmicpc.net/category/detail/568",
    "fetched": "2026-11-02T19:56:51+00:00",
    "sha256_source": "a63b5b513283c187d5b4da53809010cb8cd75b9753139b608d341fb161844303"
+  },
+  {
+   "contest": "brazil-2008",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil/brazil-2008/judge-baekjoon/20191211-wayback-302ca681/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1553",
+   "fetched": "2026-11-02T19:56:50+00:00",
+   "sha256_source": "61a69d370d38cd3be51001511001300f5ed01e1b73f747f257c417bce10c5035"
   },
   {
    "contest": "brazil-2008",
@@ -4250,6 +4640,16 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/brazil/brazil-2009/judge-baekjoon/20201021-wayback-29573921/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1552",
+   "fetched": "2026-11-02T19:56:41+00:00",
+   "sha256_source": "b2b941fd0d29d2666f8f5c7e241c2574acea53b2ee90b19396f7638552e98023"
+  },
+  {
+   "contest": "brazil-2009",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/brazil/brazil-2009/judge-baekjoon/20261123-live-dc7a4b9c/page.html",
    "url": "https://www.acmicpc.net/category/detail/567",
    "fetched": "2026-11-23T13:24:15+00:00",
@@ -4270,6 +4670,16 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/brazil/brazil-2010/judge-baekjoon/20201028-wayback-379f63f6/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1551",
+   "fetched": "2026-11-02T19:56:28+00:00",
+   "sha256_source": "6e59c79ae44cad0a356fa81a022ef8363df2b2c45e77ff4645a41eb4efd5723a"
+  },
+  {
+   "contest": "brazil-2010",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/brazil/brazil-2010/judge-baekjoon/20261123-live-53635087/page.html",
    "url": "https://www.acmicpc.net/category/detail/566",
    "fetched": "2026-11-23T13:24:16+00:00",
@@ -4284,6 +4694,16 @@
    "url": "https://www.acmicpc.net/category/detail/565",
    "fetched": "2026-11-02T19:56:31+00:00",
    "sha256_source": "97d25c3a0b5be3cd8494fc50543fb605a1fdc7dd6fd0a01d88131c2c45abda49"
+  },
+  {
+   "contest": "brazil-2011",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil/brazil-2011/judge-baekjoon/20201021-wayback-7d875a96/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1550",
+   "fetched": "2026-11-02T19:56:34+00:00",
+   "sha256_source": "92b9b34d4cb9379fc09c7624f2ffeba3bd91f6b097cc4e8d41fc555882f01057"
   },
   {
    "contest": "brazil-2011",
@@ -4340,6 +4760,16 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/brazil/brazil-2012/judge-baekjoon/20201027-wayback-b18587c0/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1549",
+   "fetched": "2026-11-02T19:56:38+00:00",
+   "sha256_source": "e959a91276136757a0128f76bfac2596b3055e03f7afcd21656db3a2f537312c"
+  },
+  {
+   "contest": "brazil-2012",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/brazil/brazil-2012/judge-baekjoon/20261123-live-c42d977b/page.html",
    "url": "https://www.acmicpc.net/category/detail/564",
    "fetched": "2026-11-23T13:24:18+00:00",
@@ -4370,6 +4800,16 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/brazil/brazil-2013/judge-baekjoon/20191207-wayback-dd3bc730/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1548",
+   "fetched": "2026-11-02T19:56:30+00:00",
+   "sha256_source": "3a2171846c8825d2c33f6f987190c9ee01b2acfc72ff9995faa937b07294ff1b"
+  },
+  {
+   "contest": "brazil-2013",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/brazil/brazil-2013/judge-baekjoon/20261123-live-f098e1f0/page.html",
    "url": "https://www.acmicpc.net/category/detail/1175",
    "fetched": "2026-11-23T13:24:19+00:00",
@@ -4384,6 +4824,16 @@
    "url": "https://eolymp.com/contests/3423",
    "fetched": "2026-11-03T13:31:18+00:00",
    "sha256_source": "a77d4f97a052963e5962b944b31cdfe8e668c9c2c9142240a1622e7e9adea962"
+  },
+  {
+   "contest": "brazil-2014",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil/brazil-2014/judge-baekjoon/20191120-wayback-11ba8fbc/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1547",
+   "fetched": "2026-11-02T19:56:38+00:00",
+   "sha256_source": "83ceda444fc79f68c2d12b62fb71b65ebceb2f5febf4f2be981811ca2b41f58b"
   },
   {
    "contest": "brazil-2014",
@@ -4410,6 +4860,16 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/brazil/brazil-2015/judge-baekjoon/20190722-wayback-ffdde9e5/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1546",
+   "fetched": "2026-11-02T19:56:56+00:00",
+   "sha256_source": "d478a3c71fc916a1a1f230af9f77895a519b0c727def45581821d283839b754f"
+  },
+  {
+   "contest": "brazil-2015",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/brazil/brazil-2015/judge-baekjoon/20261123-live-10bf44eb/page.html",
    "url": "https://www.acmicpc.net/category/detail/1418",
    "fetched": "2026-11-23T13:24:21+00:00",
@@ -4430,6 +4890,16 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/brazil/brazil-2016/judge-baekjoon/20201019-wayback-35538ce6/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1545",
+   "fetched": "2026-11-02T19:56:53+00:00",
+   "sha256_source": "92b084af356ce90d6b897e80c34d4426d0a209095c8892bf24bec7a1bf0ec1de"
+  },
+  {
+   "contest": "brazil-2016",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/brazil/brazil-2016/judge-baekjoon/20261123-live-2b9e5200/page.html",
    "url": "https://www.acmicpc.net/category/detail/1572",
    "fetched": "2026-11-23T13:24:22+00:00",
@@ -4444,6 +4914,16 @@
    "url": "https://www.acmicpc.net/category/detail/1787",
    "fetched": "2026-11-02T19:56:50+00:00",
    "sha256_source": "6d6265f99d86339d103cb16a3fe01b9aaad4bb765d7c5bc5a9661b1ee3010729"
+  },
+  {
+   "contest": "brazil-2017",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil/brazil-2017/judge-baekjoon/20201028-wayback-c5833cc4/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1786",
+   "fetched": "2026-11-02T19:56:54+00:00",
+   "sha256_source": "ffca6ffb5c3684fad40d9c7c8ea3da4cf76ffbf949ec6b499490d7a8681df2e1"
   },
   {
    "contest": "brazil-2017",
@@ -4490,10 +4970,30 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/brazil/brazil-2018/judge-baekjoon/20190723-wayback-901c5e2d/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1950",
+   "fetched": "2026-11-02T19:56:57+00:00",
+   "sha256_source": "c3c47b187cf1773b00d3177d729871b977d636ed53ea26d663de6fb547a56358"
+  },
+  {
+   "contest": "brazil-2018",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/brazil/brazil-2018/judge-baekjoon/20261123-live-7109a3d4/page.html",
    "url": "https://www.acmicpc.net/category/detail/1956",
    "fetched": "2026-11-23T13:24:24+00:00",
    "sha256_source": "701f7211abc80108f3fbf111be5389b319b288e30bf844319306dc765d22d52e"
+  },
+  {
+   "contest": "brazil-2019",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil/brazil-2019/judge-baekjoon/20191117-wayback-39e10331/page.html",
+   "url": "https://www.acmicpc.net/category/detail/2065",
+   "fetched": "2026-11-02T19:56:26+00:00",
+   "sha256_source": "d5db7a2a308a1f24a17cd34213d9495f5fdb156ddbf3d17a68b9bbdd6c4d799f"
   },
   {
    "contest": "brazil-2019",
@@ -4734,6 +5234,16 @@
    "url": "https://icpcarchive.github.io/Latin-America/Latin-American-Regional-Contests/The-2023-ICPC-Latin-America-Regional-Contests/tutorials_en.pdf",
    "fetched": "2026-11-14T11:23:09+00:00",
    "sha256_source": "2e55626ceee85867a8cffe107d5022c7df0d9b26ea9d1245b8fb88abe8d6e263"
+  },
+  {
+   "contest": "brazil-2023",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil/brazil-2023/judge-baekjoon/20260420-wayback-4bc8cd27/page.html",
+   "url": "https://www.acmicpc.net/category/detail/3902",
+   "fetched": "2026-11-02T19:56:57+00:00",
+   "sha256_source": "fd50570204f3e8d53e467d59e6ca3e0fa00287e9d424f297d62dcfdf71d6e854"
   },
   {
    "contest": "brazil-2023",
@@ -5429,6 +5939,16 @@
    "sha256_source": "3ef84ad272ffaac5aca6710e4021cbe171739690be0b7d1d8f3bae3a6221f2ca"
   },
   {
+   "contest": "central-america-1998",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/central-america/central-america-1998/judge-baekjoon/20211020-wayback-4d749ad7/page.html",
+   "url": "https://www.acmicpc.net/category/detail/2723",
+   "fetched": "2026-11-02T19:56:36+00:00",
+   "sha256_source": "c583c2e295b9fe403fc9111e2297757dd0ca4053b9e17a6e16a1dc380152e297"
+  },
+  {
    "contest": "central-america-2000",
    "artifact": "judge-livearchive",
    "shard": 4,
@@ -5447,6 +5967,76 @@
    "url": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&category=102",
    "fetched": "2026-11-02T19:56:33+00:00",
    "sha256_source": "04bc7208a79d90a96dde0932cf869fc652bbcd30ac3c231280409c8fb8af98d8"
+  },
+  {
+   "contest": "central-america-2002",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/central-america/central-america-2002/judge-baekjoon/20150418-wayback-29d3d8a5/page.html",
+   "url": "https://www.acmicpc.net/category/detail/574",
+   "fetched": "2026-11-02T19:56:57+00:00",
+   "sha256_source": "b3b281fb4ef295c92c88efe05746083eed7579ed3b1b94f2b2c3934f43e0eecb"
+  },
+  {
+   "contest": "central-america-2003",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/central-america/central-america-2003/judge-baekjoon/20150416-wayback-aa75c8c1/page.html",
+   "url": "https://www.acmicpc.net/category/detail/573",
+   "fetched": "2026-11-02T19:59:08+00:00",
+   "sha256_source": "8ee9b154906f00942aafd6b63e7a8347522bdfb3061ea1b7fccf251b1d9192bb"
+  },
+  {
+   "contest": "central-america-2004",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/central-america/central-america-2004/judge-baekjoon/20150416-wayback-4bfd67e5/page.html",
+   "url": "https://www.acmicpc.net/category/detail/572",
+   "fetched": "2026-11-02T19:59:09+00:00",
+   "sha256_source": "811ddfb07cc1713ec48e1338b1b67755b920bb38d2b3a35f6afa169eac004fc7"
+  },
+  {
+   "contest": "central-america-2005",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/central-america/central-america-2005/judge-baekjoon/20150416-wayback-c656e9b8/page.html",
+   "url": "https://www.acmicpc.net/category/detail/571",
+   "fetched": "2026-11-02T19:58:59+00:00",
+   "sha256_source": "11f9ad1c3951b93355dc361e037f1d08f5229dc55006433890eafe783904633c"
+  },
+  {
+   "contest": "central-america-2006",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/central-america/central-america-2006/judge-baekjoon/20150416-wayback-3536ed81/page.html",
+   "url": "https://www.acmicpc.net/category/detail/570",
+   "fetched": "2026-11-02T19:59:04+00:00",
+   "sha256_source": "7286c92c2ddc5600f3e0bab3eb98f6c68f0b5e8a6e6aca96bf0fc83bb99e7acd"
+  },
+  {
+   "contest": "central-america-2007",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/central-america/central-america-2007/judge-baekjoon/20150416-wayback-ebb641b3/page.html",
+   "url": "https://www.acmicpc.net/category/detail/569",
+   "fetched": "2026-11-02T19:59:03+00:00",
+   "sha256_source": "83cb9e0cf6eb5e40071cf3139a4d815e8bb54a9c97e14d0dad2ad4ac07c4b7c4"
+  },
+  {
+   "contest": "central-america-2008",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/central-america/central-america-2008/judge-baekjoon/20150418-wayback-b6d0847f/page.html",
+   "url": "https://www.acmicpc.net/category/detail/568",
+   "fetched": "2026-11-02T19:59:05+00:00",
+   "sha256_source": "a63b5b513283c187d5b4da53809010cb8cd75b9753139b608d341fb161844303"
   },
   {
    "contest": "central-america-2009",
@@ -24519,6 +25109,16 @@
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/nerc/nerc-2020/judge-baekjoon/20261123-live-8cfdb67d/page.html",
+   "url": "https://www.acmicpc.net/category/detail/2397",
+   "fetched": "2026-11-23T13:36:18+00:00",
+   "sha256_source": "0f9a3545469dc4ceff227004b248fa40cc8322b0d92728c88ae7552a4b0f2b55"
+  },
+  {
+   "contest": "nerc-2020",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/nerc/nerc-2020/judge-baekjoon/20261123-live-eb0d16f6/page.html",
    "url": "https://www.acmicpc.net/category/detail/2575",
    "fetched": "2026-11-23T13:36:19+00:00",
@@ -24529,10 +25129,30 @@
    "artifact": "judge-codeforces",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/nerc/nerc-2020/judge-codeforces/20201225-wayback-8114adae/page.html",
+   "url": "https://codeforces.com/gym/102896",
+   "fetched": "2026-11-14T06:59:17+00:00",
+   "sha256_source": "39edb8ce12a779b672a1ef34dd3600bd71652c6e526f47d7671d1fdecb8cbb7c"
+  },
+  {
+   "contest": "nerc-2020",
+   "artifact": "judge-codeforces",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/nerc/nerc-2020/judge-codeforces/20211023-wayback-cf5e16de/page.html",
    "url": "https://codeforces.com/contest/1510",
    "fetched": "2026-11-14T06:59:27+00:00",
    "sha256_source": "e6bc116d47447e2f760659a9f3e7a109bc35d5bf74cd15e6b627bbbb04ca030c"
+  },
+  {
+   "contest": "nerc-2020",
+   "artifact": "judge-codeforces",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nerc/nerc-2020/judge-codeforces/20261103-live-6d219bfb/page.html",
+   "url": "https://codeforces.com/gym/102896",
+   "fetched": "2026-11-03T13:35:10+00:00",
+   "sha256_source": "64671a37c1aedf7be05b32ec76a543c2d2a4ebd1983fe43d29e4acd5f9355735"
   },
   {
    "contest": "nerc-2020",
@@ -24553,6 +25173,16 @@
    "url": "https://qoj.ac/contest/639",
    "fetched": "2026-11-13T07:20:42+00:00",
    "sha256_source": "18c136a927738ab5d6e42e3521896776ee108db1fdb25444a73ad3a7a90269c5"
+  },
+  {
+   "contest": "nerc-2020",
+   "artifact": "judge-qoj",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nerc/nerc-2020/judge-qoj/20261122-live-77a5a509/page.html",
+   "url": "https://qoj.ac/contest/2862",
+   "fetched": "2026-11-23T01:49:28+00:00",
+   "sha256_source": "150dd91e672d7e5247e50921d4d67ce1fc67fbae5a13d31c52e2a0ab16aae904"
   },
   {
    "contest": "nerc-2021",
@@ -28172,10 +28802,30 @@
    "artifact": "judge-kattis",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/nwerc/nwerc-2010/judge-kattis/20220125-wayback-cc4cb817/page.html",
+   "url": "https://open.kattis.com/problem-sources/Northwestern%20Europe%20Regional%20Contest%20%28NWERC%29%202011",
+   "fetched": "2026-11-02T19:58:40+00:00",
+   "sha256_source": "b08d574a77c72c4e8d3fe9c6700c3a6d5d1e6809740ef68b3401209da4c7b4cc"
+  },
+  {
+   "contest": "nwerc-2010",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/nwerc/nwerc-2010/judge-kattis/20261102-live-84edf367/page.html",
    "url": "https://open.kattis.com/problem-sources/Northwestern%20Europe%20Regional%20Contest%20%28NWERC%29%202010",
    "fetched": "2026-11-03T05:25:58+00:00",
    "sha256_source": "047eb86435b285c6d75314ca2f9e117094ae9897ac516e88f1035092886e9b2b"
+  },
+  {
+   "contest": "nwerc-2010",
+   "artifact": "judge-kattis",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nwerc/nwerc-2010/judge-kattis/20261102-live-d9816f8d/page.html",
+   "url": "https://open.kattis.com/problem-sources/Northwestern%20Europe%20Regional%20Contest%20%28NWERC%29%202011",
+   "fetched": "2026-11-02T19:58:10+00:00",
+   "sha256_source": "d407a6b2c5f00ed770ae7ea0cd8f0568c7b5f4a9cb06a340b8029cf74b08e377"
   },
   {
    "contest": "nwerc-2010",
@@ -29623,6 +30273,266 @@
    "url": "https://qoj.ac/contest/2694",
    "fetched": "2026-11-23T01:49:28+00:00",
    "sha256_source": "69a486db100fec1c405f0dc9a0432df0c721cdbc7fc263ac88636f0f948f998a"
+  },
+  {
+   "contest": "nzpc-2002",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2002/judge-baekjoon/20191212-wayback-77e1e486/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1145",
+   "fetched": "2026-11-02T19:59:52+00:00",
+   "sha256_source": "4489988cba47f8e7a4c2f1e38e763c81576b332ab3e3e8806086d5c9edd0e8a6"
+  },
+  {
+   "contest": "nzpc-2002",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2002/judge-baekjoon/20261123-live-32242744/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1145",
+   "fetched": "2026-11-23T13:37:39+00:00",
+   "sha256_source": "22019af23e2f88532a20dfdf47f27d70f569d1cf9a196291ee6e2579bb6270bd"
+  },
+  {
+   "contest": "nzpc-2004",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2004/judge-baekjoon/20190823-wayback-579cecbc/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1144",
+   "fetched": "2026-11-02T19:59:49+00:00",
+   "sha256_source": "2271602a28fa169aaa614248c7ef0321a707d2677d440ef1e0e5eeddfeb1be5b"
+  },
+  {
+   "contest": "nzpc-2004",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2004/judge-baekjoon/20261123-live-eb399933/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1144",
+   "fetched": "2026-11-23T13:37:40+00:00",
+   "sha256_source": "716cc0fa48a2f6b97563120093f0b5638eb30a0c3d9fb441ee7e2e65a1e4b867"
+  },
+  {
+   "contest": "nzpc-2005",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2005/judge-baekjoon/20190719-wayback-621b0959/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1143",
+   "fetched": "2026-11-02T19:59:57+00:00",
+   "sha256_source": "72b522a82e9b01e17431a4aacca164e9fc258221cb04b59ce89dfcdeff72d2fc"
+  },
+  {
+   "contest": "nzpc-2005",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2005/judge-baekjoon/20261123-live-3b86fd15/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1143",
+   "fetched": "2026-11-23T13:37:41+00:00",
+   "sha256_source": "3383467c6efb9e954b06664282bd138e58cd5927d593096e971b131e938625ce"
+  },
+  {
+   "contest": "nzpc-2006",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2006/judge-baekjoon/20190819-wayback-2e114b53/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1142",
+   "fetched": "2026-11-02T19:59:55+00:00",
+   "sha256_source": "ea2a96c5e7ae1f6d7dc6c967c81d713b7a87e4170f5233da594efd2518842580"
+  },
+  {
+   "contest": "nzpc-2006",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2006/judge-baekjoon/20261123-live-36b022db/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1142",
+   "fetched": "2026-11-23T13:37:42+00:00",
+   "sha256_source": "df22a39ba5866abb088d52564c29060ef547ee7bcfeb4a28cdfbd8aac456dc97"
+  },
+  {
+   "contest": "nzpc-2007",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2007/judge-baekjoon/20210126-wayback-cb1af957/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1232",
+   "fetched": "2026-11-02T19:59:55+00:00",
+   "sha256_source": "75a860180082a6dbc1ee0a1764c2c81927f953406d1eabdd2002502d051cf4a2"
+  },
+  {
+   "contest": "nzpc-2007",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2007/judge-baekjoon/20261123-live-157b60fe/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1232",
+   "fetched": "2026-11-23T13:37:43+00:00",
+   "sha256_source": "60a0e4123062ecb17916ce57729324dfb758ee73a1cfdd8ab236c6b7980ab3bb"
+  },
+  {
+   "contest": "nzpc-2008",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2008/judge-baekjoon/20191022-wayback-7d1d7909/page.html",
+   "url": "https://www.acmicpc.net/category/detail/914",
+   "fetched": "2026-11-02T19:59:51+00:00",
+   "sha256_source": "4772d9675bdd7f47c95746ce345eb73a0e7a1fa6aaa8db54d9a27c0e0b0c3ba2"
+  },
+  {
+   "contest": "nzpc-2008",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2008/judge-baekjoon/20261123-live-35e63459/page.html",
+   "url": "https://www.acmicpc.net/category/detail/914",
+   "fetched": "2026-11-23T13:37:44+00:00",
+   "sha256_source": "ca1e56168a137650c19f77eb703675ee0fabbe507adc71e038b1e3e0322ac15e"
+  },
+  {
+   "contest": "nzpc-2009",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2009/judge-baekjoon/20190721-wayback-519692db/page.html",
+   "url": "https://www.acmicpc.net/category/detail/913",
+   "fetched": "2026-11-02T19:59:55+00:00",
+   "sha256_source": "31b61a71540f64d9fda629a80153479867c2073ffe2dd5e7d432db98aa64a8d3"
+  },
+  {
+   "contest": "nzpc-2009",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2009/judge-baekjoon/20261123-live-8b83c0e9/page.html",
+   "url": "https://www.acmicpc.net/category/detail/913",
+   "fetched": "2026-11-23T13:37:45+00:00",
+   "sha256_source": "53abf0b7b2973892caf99ecbfbfe5ad3317e8e3b55c8af851916ca6ac2e7ca10"
+  },
+  {
+   "contest": "nzpc-2010",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2010/judge-baekjoon/20201124-wayback-a2e4879f/page.html",
+   "url": "https://www.acmicpc.net/category/detail/447",
+   "fetched": "2026-11-02T19:59:55+00:00",
+   "sha256_source": "64fba11895bc6f7475e3ae943f9c9bdf5a4fa00c698db195e216ddd376d8e4e6"
+  },
+  {
+   "contest": "nzpc-2010",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2010/judge-baekjoon/20261123-live-8ab1781f/page.html",
+   "url": "https://www.acmicpc.net/category/detail/447",
+   "fetched": "2026-11-23T13:37:46+00:00",
+   "sha256_source": "32e7390ec24847f1d0d7f11806daa0d0820a451c7a3092fa9da82745b18ca7dc"
+  },
+  {
+   "contest": "nzpc-2011",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2011/judge-baekjoon/20201028-wayback-4ded5087/page.html",
+   "url": "https://www.acmicpc.net/category/detail/446",
+   "fetched": "2026-11-02T19:59:50+00:00",
+   "sha256_source": "09cdd9a32e06b84b512f2110d627eb31da208d4845a4a210463c0a31b08618c6"
+  },
+  {
+   "contest": "nzpc-2011",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2011/judge-baekjoon/20261123-live-0f813a20/page.html",
+   "url": "https://www.acmicpc.net/category/detail/446",
+   "fetched": "2026-11-23T13:37:48+00:00",
+   "sha256_source": "0e3a84f0efd46d62af057f99df9cffe8ba48fb66eeeed002c29b5091f4fcfb7c"
+  },
+  {
+   "contest": "nzpc-2012",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2012/judge-baekjoon/20201026-wayback-3c86d3e5/page.html",
+   "url": "https://www.acmicpc.net/category/detail/445",
+   "fetched": "2026-11-02T19:59:55+00:00",
+   "sha256_source": "93ac2e7ad755ede3e9ede5380ad89a589665507388bb0269afe37afe4e9b3865"
+  },
+  {
+   "contest": "nzpc-2012",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2012/judge-baekjoon/20261123-live-6970e223/page.html",
+   "url": "https://www.acmicpc.net/category/detail/445",
+   "fetched": "2026-11-23T13:37:50+00:00",
+   "sha256_source": "549667eed5fc182da13abf8d133a0eb4f03b8970d08840d5329e11559f259a03"
+  },
+  {
+   "contest": "nzpc-2015",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2015/judge-baekjoon/20210119-wayback-3c56991d/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1395",
+   "fetched": "2026-11-02T20:00:09+00:00",
+   "sha256_source": "ee6000c35e015304d00fde9bb9b7f6a8f52aa246c0a0b204b9d10d99aa0d47ac"
+  },
+  {
+   "contest": "nzpc-2015",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2015/judge-baekjoon/20261123-live-8ff73cdc/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1395",
+   "fetched": "2026-11-23T13:37:52+00:00",
+   "sha256_source": "69603c1e66bf9ade4a771705f0158204a1fe473442915282f8b0b830906bf7ec"
+  },
+  {
+   "contest": "nzpc-2016",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2016/judge-baekjoon/20190821-wayback-238f30f0/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1562",
+   "fetched": "2026-11-02T21:37:30+00:00",
+   "sha256_source": "7cfdf7416a67128fd9aed894a992085e7d06e88ed44fedcbba270b16d59ab90f"
+  },
+  {
+   "contest": "nzpc-2016",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2016/judge-baekjoon/20261123-live-932f5f5f/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1562",
+   "fetched": "2026-11-23T13:37:50+00:00",
+   "sha256_source": "c9f638b16f5083f76c08b75b1f26890ae7de2a526e13ca38d073d8b0230d7f3b"
+  },
+  {
+   "contest": "nzpc-2017",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2017/judge-baekjoon/20190719-wayback-9987e5e0/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1799",
+   "fetched": "2026-11-02T19:59:50+00:00",
+   "sha256_source": "3f5d066317cd27fdd0fadae263e58f845ec034bd5e0b802369e08eb7d1a4e22f"
+  },
+  {
+   "contest": "nzpc-2017",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nzpc/nzpc-2017/judge-baekjoon/20261123-live-c237785b/page.html",
+   "url": "https://www.acmicpc.net/category/detail/1799",
+   "fetched": "2026-11-23T13:37:54+00:00",
+   "sha256_source": "5e1631eb46dd0cf5d46ee39b3cd49e162ea748abed81baf85205b49ea889277e"
   },
   {
    "contest": "oman-coastline-2026",
@@ -37960,6 +38870,16 @@
    "sha256_source": "7d64d94cf7dd22334a069b6d05bd025d6d46aead3ec21b265ebacf5143a74f1e"
   },
   {
+   "contest": "swerc-1993",
+   "artifact": "judge-livearchive",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/swerc/swerc-1993/judge-livearchive/20210924-wayback-9569b9cf/page.html",
+   "url": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&category=451",
+   "fetched": "2026-11-02T20:00:20+00:00",
+   "sha256_source": "d518a752fcbb84a87b6f182f270fa898bae0ff91369b1cad7be9ea30e2195b8d"
+  },
+  {
    "contest": "swerc-1994",
    "artifact": "judge-livearchive",
    "shard": 4,
@@ -39526,6 +40446,16 @@
    "fetched": "2026-11-14T11:23:47+00:00",
    "sha256_source": "e5bddff9ebdc3770dcc7d32bf18847c71a060bdd26bccbc84f597861bd80e08d",
    "at": "a/swerc/swerc-2022/editorial/20230328-wayback-0b3f1c43/solutions_swerc2022_2023.pdf"
+  },
+  {
+   "contest": "swerc-2022",
+   "artifact": "judge-baekjoon",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/swerc/swerc-2022/judge-baekjoon/20261123-live-0b3eb882/page.html",
+   "url": "https://www.acmicpc.net/category/detail/3100",
+   "fetched": "2026-11-23T13:46:32+00:00",
+   "sha256_source": "a3e6a7fc846f1e25d979eea481feda1ad3f34f8e39b40d493affb6f59d3930c6"
   },
   {
    "contest": "swerc-2022",
