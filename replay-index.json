@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:29:21+00:00",
+ "generated": "2026-12-08T17:27:42+00:00",
  "shard": 4,
  "shards": {
   "1": "replay",
@@ -2759,6 +2759,17 @@
   },
   {
    "contest": "bapc-2013",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bapc/bapc-2013/editorial/20241105-wayback-6f53fd2c/bapc2013juryslides.pdf",
+   "url": "https://2013.bapc.eu/docs/bapc2013juryslides.pdf",
+   "fetched": "2026-11-16T16:15:13+00:00",
+   "sha256_source": "ef79d38c5aeb8fc1e2b5bc461b809fbf5b6d4687a48b350cba4cd5511b64772d",
+   "at": "a/bapc/bapc-2013/editorial/20240329-wayback-6ce213f2/page.pdf"
+  },
+  {
+   "contest": "bapc-2013",
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
@@ -3591,10 +3602,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/bapc/bapc-2023/editorial/20231203-wayback-b523545c/solutions-web.pdf",
+   "url": "https://2023.bapc.eu/static/solutions-web.pdf",
+   "fetched": "2026-11-14T11:25:09+00:00",
+   "sha256_source": "690d731e4cc93a8d812f4bf33245cfe6743e172ff3d236007b21dba7c2fbb99b"
+  },
+  {
+   "contest": "bapc-2023",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/bapc/bapc-2023/editorial/20261114-live-6e66cff5/solutions-web.pdf",
    "url": "https://2023.bapc.eu/static/solutions-web.pdf",
    "fetched": "2026-11-14T11:24:37+00:00",
-   "sha256_source": "690d731e4cc93a8d812f4bf33245cfe6743e172ff3d236007b21dba7c2fbb99b"
+   "sha256_source": "690d731e4cc93a8d812f4bf33245cfe6743e172ff3d236007b21dba7c2fbb99b",
+   "at": "a/bapc/bapc-2023/editorial/20231203-wayback-b523545c/solutions-web.pdf"
   },
   {
    "contest": "bapc-2023",
@@ -3605,7 +3627,7 @@
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/Benelux-Algorithm-Programming-Contest/The-2023-ICPC-Benelux-Algorithm-Programming-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:23:06+00:00",
    "sha256_source": "690d731e4cc93a8d812f4bf33245cfe6743e172ff3d236007b21dba7c2fbb99b",
-   "at": "a/bapc/bapc-2023/editorial/20261114-live-6e66cff5/solutions-web.pdf"
+   "at": "a/bapc/bapc-2023/editorial/20231203-wayback-b523545c/solutions-web.pdf"
   },
   {
    "contest": "bapc-2023",
@@ -8103,10 +8125,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/cerc/cerc-2020/editorial/20240304-wayback-766f26a4/presentation.pdf",
+   "url": "https://contest.felk.cvut.cz/20cerc/solved/presentation.pdf",
+   "fetched": "2026-11-14T11:26:36+00:00",
+   "sha256_source": "94ccbe68e8703d6fc98697c20d90e93fd5e5777b255f1c76e816d62c48318d8e"
+  },
+  {
+   "contest": "cerc-2020",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/cerc/cerc-2020/editorial/20261114-live-288a8d45/presentation.pdf",
    "url": "https://contest.felk.cvut.cz/20cerc/solved/presentation.pdf",
    "fetched": "2026-11-14T11:22:43+00:00",
-   "sha256_source": "94ccbe68e8703d6fc98697c20d90e93fd5e5777b255f1c76e816d62c48318d8e"
+   "sha256_source": "94ccbe68e8703d6fc98697c20d90e93fd5e5777b255f1c76e816d62c48318d8e",
+   "at": "a/cerc/cerc-2020/editorial/20240304-wayback-766f26a4/presentation.pdf"
   },
   {
    "contest": "cerc-2020",
@@ -13479,10 +13512,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/germany/germany-2013/editorial/20230321-wayback-be3ab297/solution_2013.pdf",
+   "url": "https://2013.gcpc.nwerc.eu/solution_2013.pdf",
+   "fetched": "2026-11-14T11:25:33+00:00",
+   "sha256_source": "0df901a09aeae0d95f5484b36eadc0aba950217880ed4f9668ef78264267415c"
+  },
+  {
+   "contest": "germany-2013",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/germany/germany-2013/editorial/20261114-live-2880a3df/solution_2013.pdf",
    "url": "https://2013.gcpc.nwerc.eu/solution_2013.pdf",
    "fetched": "2026-11-14T11:24:58+00:00",
-   "sha256_source": "0df901a09aeae0d95f5484b36eadc0aba950217880ed4f9668ef78264267415c"
+   "sha256_source": "0df901a09aeae0d95f5484b36eadc0aba950217880ed4f9668ef78264267415c",
+   "at": "a/germany/germany-2013/editorial/20230321-wayback-be3ab297/solution_2013.pdf"
   },
   {
    "contest": "germany-2013",
@@ -13493,7 +13537,7 @@
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/German-Collegiate-Programming-Contest/The-2013-German-Collegiate-Programming-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:23:38+00:00",
    "sha256_source": "0df901a09aeae0d95f5484b36eadc0aba950217880ed4f9668ef78264267415c",
-   "at": "a/germany/germany-2013/editorial/20261114-live-2880a3df/solution_2013.pdf"
+   "at": "a/germany/germany-2013/editorial/20230321-wayback-be3ab297/solution_2013.pdf"
   },
   {
    "contest": "germany-2013",
@@ -13764,10 +13808,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/germany/germany-2017/editorial/20220705-wayback-c0d1ab24/solution_2017.pdf",
+   "url": "https://2017.gcpc.nwerc.eu/solution_2017.pdf",
+   "fetched": "2026-11-14T11:26:11+00:00",
+   "sha256_source": "9928b64551c4cc37725ec3e2c1694284893d94f872dd728d437f23d4ee857a72"
+  },
+  {
+   "contest": "germany-2017",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/germany/germany-2017/editorial/20261114-live-c83e0125/solution_2017.pdf",
    "url": "https://2017.gcpc.nwerc.eu/solution_2017.pdf",
    "fetched": "2026-11-14T11:25:01+00:00",
-   "sha256_source": "9928b64551c4cc37725ec3e2c1694284893d94f872dd728d437f23d4ee857a72"
+   "sha256_source": "9928b64551c4cc37725ec3e2c1694284893d94f872dd728d437f23d4ee857a72",
+   "at": "a/germany/germany-2017/editorial/20220705-wayback-c0d1ab24/solution_2017.pdf"
   },
   {
    "contest": "germany-2017",
@@ -13778,7 +13833,7 @@
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/German-Collegiate-Programming-Contest/The-2017-German-Collegiate-Programming-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:23:40+00:00",
    "sha256_source": "9928b64551c4cc37725ec3e2c1694284893d94f872dd728d437f23d4ee857a72",
-   "at": "a/germany/germany-2017/editorial/20261114-live-c83e0125/solution_2017.pdf"
+   "at": "a/germany/germany-2017/editorial/20220705-wayback-c0d1ab24/solution_2017.pdf"
   },
   {
    "contest": "germany-2017",
@@ -13937,10 +13992,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/germany/germany-2019/editorial/20230320-wayback-cbbb7509/solution_2019.pdf",
+   "url": "https://2019.gcpc.nwerc.eu/solution_2019.pdf",
+   "fetched": "2026-11-14T11:25:46+00:00",
+   "sha256_source": "433b1a89b189a600d9f533de995e39353af0b9a2eed4be9d8c1c050f44074cdd"
+  },
+  {
+   "contest": "germany-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/germany/germany-2019/editorial/20261114-live-1c172c44/solution_2019.pdf",
    "url": "https://2019.gcpc.nwerc.eu/solution_2019.pdf",
    "fetched": "2026-11-14T11:25:02+00:00",
-   "sha256_source": "433b1a89b189a600d9f533de995e39353af0b9a2eed4be9d8c1c050f44074cdd"
+   "sha256_source": "433b1a89b189a600d9f533de995e39353af0b9a2eed4be9d8c1c050f44074cdd",
+   "at": "a/germany/germany-2019/editorial/20230320-wayback-cbbb7509/solution_2019.pdf"
   },
   {
    "contest": "germany-2019",
@@ -13951,7 +14017,7 @@
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/German-Collegiate-Programming-Contest/The-2019-German-Collegiate-Programming-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:23:41+00:00",
    "sha256_source": "433b1a89b189a600d9f533de995e39353af0b9a2eed4be9d8c1c050f44074cdd",
-   "at": "a/germany/germany-2019/editorial/20261114-live-1c172c44/solution_2019.pdf"
+   "at": "a/germany/germany-2019/editorial/20230320-wayback-cbbb7509/solution_2019.pdf"
   },
   {
    "contest": "germany-2019",
@@ -13998,10 +14064,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/germany/germany-2020/editorial/20230325-wayback-0518f2fa/solution_2020.pdf",
+   "url": "https://2020.gcpc.nwerc.eu/solution_2020.pdf",
+   "fetched": "2026-11-14T11:27:00+00:00",
+   "sha256_source": "d2ccfbac3694f5d470d6a59b33a4ca43f9868727d7de714313ce82b3a2cacbed"
+  },
+  {
+   "contest": "germany-2020",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/germany/germany-2020/editorial/20261114-live-ba37778b/solution_2020.pdf",
    "url": "https://2020.gcpc.nwerc.eu/solution_2020.pdf",
    "fetched": "2026-11-14T11:25:02+00:00",
-   "sha256_source": "d2ccfbac3694f5d470d6a59b33a4ca43f9868727d7de714313ce82b3a2cacbed"
+   "sha256_source": "d2ccfbac3694f5d470d6a59b33a4ca43f9868727d7de714313ce82b3a2cacbed",
+   "at": "a/germany/germany-2020/editorial/20230325-wayback-0518f2fa/solution_2020.pdf"
   },
   {
    "contest": "germany-2020",
@@ -14012,7 +14089,7 @@
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/German-Collegiate-Programming-Contest/The-2020-German-Collegiate-Programming-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:23:42+00:00",
    "sha256_source": "d2ccfbac3694f5d470d6a59b33a4ca43f9868727d7de714313ce82b3a2cacbed",
-   "at": "a/germany/germany-2020/editorial/20261114-live-ba37778b/solution_2020.pdf"
+   "at": "a/germany/germany-2020/editorial/20230325-wayback-0518f2fa/solution_2020.pdf"
   },
   {
    "contest": "germany-2020",
@@ -30108,10 +30185,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/nwerc/nwerc-2020/editorial/20210518-wayback-1095a6db/nwerc2020slides.pdf",
+   "url": "https://2020.nwerc.eu/files/nwerc2020slides.pdf",
+   "fetched": "2026-11-16T16:15:55+00:00",
+   "sha256_source": "e71d516b12d144992bf85814a45b201004cc61d01ce8d206cc86cac33f1e2b6f"
+  },
+  {
+   "contest": "nwerc-2020",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/nwerc/nwerc-2020/editorial/20261114-live-3affb618/tutorials_en.pdf",
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/The-2020-ICPC-Northwestern-Europe-Regional-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:25:09+00:00",
-   "sha256_source": "e71d516b12d144992bf85814a45b201004cc61d01ce8d206cc86cac33f1e2b6f"
+   "sha256_source": "e71d516b12d144992bf85814a45b201004cc61d01ce8d206cc86cac33f1e2b6f",
+   "at": "a/nwerc/nwerc-2020/editorial/20210518-wayback-1095a6db/nwerc2020slides.pdf"
   },
   {
    "contest": "nwerc-2020",
@@ -30122,7 +30210,7 @@
    "url": "https://2020.nwerc.eu/files/nwerc2020slides.pdf",
    "fetched": "2026-11-16T05:47:01+00:00",
    "sha256_source": "e71d516b12d144992bf85814a45b201004cc61d01ce8d206cc86cac33f1e2b6f",
-   "at": "a/nwerc/nwerc-2020/editorial/20261114-live-3affb618/tutorials_en.pdf"
+   "at": "a/nwerc/nwerc-2020/editorial/20210518-wayback-1095a6db/nwerc2020slides.pdf"
   },
   {
    "contest": "nwerc-2020",
@@ -30199,10 +30287,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/nwerc/nwerc-2021/editorial/20220119-wayback-16f8a36a/nwerc2021slides.pdf",
+   "url": "https://2021.nwerc.eu/files/nwerc2021slides.pdf",
+   "fetched": "2026-11-16T16:16:12+00:00",
+   "sha256_source": "8ead1271972ca117ab0525b4761c87baf72a3f20a40ad99b47bdf83603f4f029"
+  },
+  {
+   "contest": "nwerc-2021",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/nwerc/nwerc-2021/editorial/20261114-live-c250e869/tutorials_en.pdf",
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/The-2021-ICPC-Northwestern-Europe-Regional-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:25:13+00:00",
-   "sha256_source": "8ead1271972ca117ab0525b4761c87baf72a3f20a40ad99b47bdf83603f4f029"
+   "sha256_source": "8ead1271972ca117ab0525b4761c87baf72a3f20a40ad99b47bdf83603f4f029",
+   "at": "a/nwerc/nwerc-2021/editorial/20220119-wayback-16f8a36a/nwerc2021slides.pdf"
   },
   {
    "contest": "nwerc-2021",
@@ -30213,7 +30312,7 @@
    "url": "https://2021.nwerc.eu/files/nwerc2021slides.pdf",
    "fetched": "2026-11-16T16:14:54+00:00",
    "sha256_source": "8ead1271972ca117ab0525b4761c87baf72a3f20a40ad99b47bdf83603f4f029",
-   "at": "a/nwerc/nwerc-2021/editorial/20261114-live-c250e869/tutorials_en.pdf"
+   "at": "a/nwerc/nwerc-2021/editorial/20220119-wayback-16f8a36a/nwerc2021slides.pdf"
   },
   {
    "contest": "nwerc-2021",
@@ -32289,10 +32388,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/poland/poland-2019/editorial/20220704-wayback-285a7df0/amppz-slajdy.pdf",
+   "url": "https://amppz.tcs.uj.edu.pl/2019/data/amppz-slajdy.pdf",
+   "fetched": "2026-11-16T05:15:25+00:00",
+   "sha256_source": "0432ccb7a5cebf6b896a15d05810130e3b8c3b0bc9040b31a662de00282b27f2"
+  },
+  {
+   "contest": "poland-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/poland/poland-2019/editorial/20261115-live-6e4a8103/amppz-slajdy.pdf",
    "url": "https://amppz.tcs.uj.edu.pl/2019/data/amppz-slajdy.pdf",
    "fetched": "2026-11-16T05:15:23+00:00",
-   "sha256_source": "0432ccb7a5cebf6b896a15d05810130e3b8c3b0bc9040b31a662de00282b27f2"
+   "sha256_source": "0432ccb7a5cebf6b896a15d05810130e3b8c3b0bc9040b31a662de00282b27f2",
+   "at": "a/poland/poland-2019/editorial/20220704-wayback-285a7df0/amppz-slajdy.pdf"
   },
   {
    "contest": "poland-2019",
@@ -35003,6 +35113,17 @@
    "url": "https://icpcarchive.github.io/Europe/Southeastern-Europe/The-2019-Southeastern-Europe-Regional-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:25:21+00:00",
    "sha256_source": "9069e6b340d82fbb194918bfeab45af83906ccd7fcc90b6bc50f523bd6e320b7"
+  },
+  {
+   "contest": "seerc-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/seerc/seerc-2019/editorial/20261208-live-28baecf1/seerc-2019-editorial.pdf",
+   "url": "https://seerc.icpc.global/2019/prob/seerc-2019-editorial.pdf",
+   "fetched": "2026-12-08T16:16:29+00:00",
+   "sha256_source": "9069e6b340d82fbb194918bfeab45af83906ccd7fcc90b6bc50f523bd6e320b7",
+   "at": "a/seerc/seerc-2019/editorial/20261114-live-898b28a2/tutorials_en.pdf"
   },
   {
    "contest": "seerc-2019",
@@ -40535,10 +40656,21 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/swerc/swerc-2018/editorial/20241106-wayback-b915891b/problemanalysis.pdf",
+   "url": "https://swerc.eu/2018/theme/slides/problemanalysis.pdf",
+   "fetched": "2026-11-14T11:23:53+00:00",
+   "sha256_source": "042743859e405ab54178c3eab175770cff42645f20f6901a6457fa36f017ea83"
+  },
+  {
+   "contest": "swerc-2018",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/swerc/swerc-2018/editorial/20261114-live-a04393d9/problemanalysis.pdf",
    "url": "https://swerc.eu/2018/theme/slides/problemanalysis.pdf",
    "fetched": "2026-11-14T11:22:49+00:00",
-   "sha256_source": "042743859e405ab54178c3eab175770cff42645f20f6901a6457fa36f017ea83"
+   "sha256_source": "042743859e405ab54178c3eab175770cff42645f20f6901a6457fa36f017ea83",
+   "at": "a/swerc/swerc-2018/editorial/20241106-wayback-b915891b/problemanalysis.pdf"
   },
   {
    "contest": "swerc-2018",
