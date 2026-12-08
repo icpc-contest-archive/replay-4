@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:27:42+00:00",
+ "generated": "2026-12-08T18:09:26+00:00",
  "shard": 4,
  "shards": {
   "1": "replay",
@@ -4315,6 +4315,16 @@
    "url": "https://www.acmicpc.net/category/detail/1546",
    "fetched": "2026-11-23T13:24:04+00:00",
    "sha256_source": "5ac699f32dcd40447ef29d64f4cbbeff9635cce11bc8a712ae612cd25252a5ce"
+  },
+  {
+   "contest": "brazil-first-phase-2016",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil-first-phase/brazil-first-phase-2016/editorial/20261209-live-b4fa7474/SolucoesdaRegionaldaMaratona2016.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2016/primeira-fase/SolucoesdaRegionaldaMaratona2016.pdf",
+   "fetched": "2026-12-08T17:35:30+00:00",
+   "sha256_source": "4b8e5ce6c921b3237913a1e10e9a0935c387e02c825e52f04f04aac7f9119f98"
   },
   {
    "contest": "brazil-first-phase-2016",
