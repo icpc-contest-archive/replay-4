@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:22:17+00:00",
+ "generated": "2026-12-08T09:02:23+00:00",
  "shard": 4,
  "shards": {
   "1": "replay",
@@ -1217,6 +1217,16 @@
    "url": "https://www.codechef.com/AMR16MOS",
    "fetched": "2026-11-14T06:55:20+00:00",
    "sha256_source": "0dae68fe4e67877aba3617ec0215597dbe76eabc69c61a439104b430d1a7672e"
+  },
+  {
+   "contest": "amritapuri-2019",
+   "artifact": "judge-codechef",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/amritapuri/amritapuri-2019/judge-codechef/20201024-wayback-97fab334/page.html",
+   "url": "https://www.codechef.com/AM19MOS",
+   "fetched": "2026-12-06T16:10:56+00:00",
+   "sha256_source": "75ceff8aea7dbc5a5f0a51cd454542489d789b3eee6a36752509cdec0225fca0"
   },
   {
    "contest": "amritapuri-2019",
@@ -43452,6 +43462,16 @@
    "url": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&category=419",
    "fetched": "2026-11-02T21:39:24+00:00",
    "sha256_source": "ebdba4ea64c581f6618c2de7b0025e44ab7ede3ea1eccd22c35674bfad2d6db6"
+  },
+  {
+   "contest": "wf-1991",
+   "artifact": "judge-livearchive",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/wf/wf-1991/judge-livearchive/20211127-wayback-591081b6/page.html",
+   "url": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&category=419",
+   "fetched": "2026-12-06T16:11:26+00:00",
+   "sha256_source": "da55a7ee5ca407a5c8d5fb0b4f443c34609a005a379463a0c05e2b62df5db0b9"
   },
   {
    "contest": "wf-1992",
