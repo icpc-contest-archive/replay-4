@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:54:29+00:00",
+ "generated": "2026-12-12T19:43:22+00:00",
  "shard": 4,
  "shards": {
   "1": "replay",
@@ -1589,6 +1589,26 @@
    "sha256_source": "fc08dc2c26cc4606a30874aee27f48e6b2807113d20d1c28470838f01fed017f"
   },
   {
+   "contest": "bangladesh-national-2016",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bangladesh-national/bangladesh-national-2016/judge-codemarshal/20160404-wayback-0c36f858/page.html",
+   "url": "https://algo.codemarshal.org/contests/ncpc-uap-2016",
+   "fetched": "2026-12-12T18:56:27+00:00",
+   "sha256_source": "7469a0270f0650315eec57d217cd76bf7caee6c59285af9a08017388b967ba42"
+  },
+  {
+   "contest": "bangladesh-national-2018",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bangladesh-national/bangladesh-national-2018/judge-codemarshal/20180807-wayback-45952b51/page.html",
+   "url": "https://algo.codemarshal.org/contests/ncpc18",
+   "fetched": "2026-12-12T18:56:30+00:00",
+   "sha256_source": "959e895bd35508c5b62ca9e71a47a752d427c4644b571439b5b29c6540f906d5"
+  },
+  {
    "contest": "bapc-prelims-2009",
    "artifact": "editorial",
    "shard": 4,
@@ -1959,6 +1979,16 @@
   },
   {
    "contest": "bapc-prelims-2018",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bapc-prelims/bapc-prelims-2018/editorial/20261212-live-b76a80e9/preliminaries-solutions.pdf",
+   "url": "https://github.com/GuillaumeDerval/BAPC2018-website/releases/download/preliminaries/preliminaries-solutions.pdf",
+   "fetched": "2026-12-12T19:19:49+00:00",
+   "sha256_source": "146e4347d669eb19f3da23b8c9c3a0b4c666011d17a31da60e573c1cbaebab34"
+  },
+  {
+   "contest": "bapc-prelims-2018",
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
@@ -1996,6 +2026,26 @@
    "url": "https://open.kattis.com/problem-sources/Benelux%20Algorithm%20Programming%20Contest%20%28BAPC%29%20preliminaries%202018",
    "fetched": "2026-11-02T19:56:27+00:00",
    "sha256_source": "7064fddb069f568a41a25a76dc5044586e7b348db6dfaacd687313a39baa5c7a"
+  },
+  {
+   "contest": "bapc-prelims-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bapc-prelims/bapc-prelims-2019/editorial/20261212-live-4c994199/solutions-web.pdf",
+   "url": "https://github.com/pingiun/BAPC2019-website/releases/download/2019-preliminaries/solutions-web.pdf",
+   "fetched": "2026-12-12T19:20:16+00:00",
+   "sha256_source": "6799acc9d900ff510048f3df3643fd91a4163b731a66372869b119316465088f"
+  },
+  {
+   "contest": "bapc-prelims-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bapc-prelims/bapc-prelims-2019/editorial/20261212-live-ed99d755/solutions.pdf",
+   "url": "https://github.com/pingiun/BAPC2019-website/releases/download/2019-preliminaries/solutions.pdf",
+   "fetched": "2026-12-12T19:20:16+00:00",
+   "sha256_source": "a4acb40f1c5dbe912eeedb1b7e75737c1fd4b8a2640b717a2503d530e3b6242d"
   },
   {
    "contest": "bapc-prelims-2019",
@@ -3325,6 +3375,27 @@
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/Benelux-Algorithm-Programming-Contest/The-2019-Benelux-Algorithm-Programming-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:23:01+00:00",
    "sha256_source": "aae0ffbbbad5a0fd38bfde2e808c04452fa5dc529edfc18ed474d98dee7be8e3"
+  },
+  {
+   "contest": "bapc-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bapc/bapc-2019/editorial/20261212-live-8f9cebce/solutions.pdf",
+   "url": "https://github.com/pingiun/BAPC2019-website/releases/download/bapc2019/solutions.pdf",
+   "fetched": "2026-12-12T19:21:15+00:00",
+   "sha256_source": "aae0ffbbbad5a0fd38bfde2e808c04452fa5dc529edfc18ed474d98dee7be8e3",
+   "at": "a/bapc/bapc-2019/editorial/20261114-live-0027923f/tutorials_en.pdf"
+  },
+  {
+   "contest": "bapc-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bapc/bapc-2019/editorial/20261212-live-d8fc22c0/solutions-web.pdf",
+   "url": "https://github.com/pingiun/BAPC2019-website/releases/download/bapc2019/solutions-web.pdf",
+   "fetched": "2026-12-12T19:21:15+00:00",
+   "sha256_source": "8e288505e520d8efc3c7fab31bdcdf41c27b8c1bbf7421c8af553c3516ad3c73"
   },
   {
    "contest": "bapc-2019",
@@ -10800,6 +10871,86 @@
    "url": "https://acm.hdu.edu.cn/contests/contest_show.php?cid=736",
    "fetched": "2026-11-13T07:17:21+00:00",
    "sha256_source": "9aa5bb1c3664a8a37ed5a49b1781bf0e9c5153402a73bfc8e7c621183f677c79"
+  },
+  {
+   "contest": "dhaka-preliminary-2014",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/dhaka-preliminary/dhaka-preliminary-2014/judge-codemarshal/20230204-wayback-80ca3a71/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-2014-pre",
+   "fetched": "2026-12-12T18:59:36+00:00",
+   "sha256_source": "dc8a0950f2248dec0eba0fb66207db80269e91bd83c68ac9ec51fa4b8cad92cb"
+  },
+  {
+   "contest": "dhaka-preliminary-2016",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/dhaka-preliminary/dhaka-preliminary-2016/judge-codemarshal/20161018-wayback-da967013/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-2016-preli",
+   "fetched": "2026-12-12T18:59:35+00:00",
+   "sha256_source": "ef1e0ce0aca435ca354688a0bcdc1e942e8737a21f043d6c8a11977a8a81f295"
+  },
+  {
+   "contest": "dhaka-preliminary-2017",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/dhaka-preliminary/dhaka-preliminary-2017/judge-codemarshal/20170923-wayback-7e6adad0/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-preli-2017",
+   "fetched": "2026-12-12T18:59:40+00:00",
+   "sha256_source": "196e362d3aa1ff68655c773a8ef9c1c05e42a81ccf43e484dd847240b8e373da"
+  },
+  {
+   "contest": "dhaka-preliminary-2018",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/dhaka-preliminary/dhaka-preliminary-2018/judge-codemarshal/20181008-wayback-6c440098/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-preli-18",
+   "fetched": "2026-12-12T18:59:44+00:00",
+   "sha256_source": "1da31286ae1a3776a503c050a352fad45833a482ea94cb02e952ce0b42cd76ed"
+  },
+  {
+   "contest": "dhaka-preliminary-2019",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/dhaka-preliminary/dhaka-preliminary-2019/judge-codemarshal/20191019-wayback-1fa1e871/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-19-preli",
+   "fetched": "2026-12-12T18:59:45+00:00",
+   "sha256_source": "d2391e67a8d418c773b3b413144a55c3b5ae224f2267f2f0d774d83c7448906b"
+  },
+  {
+   "contest": "dhaka-preliminary-2020",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/dhaka-preliminary/dhaka-preliminary-2020/judge-codemarshal/20210415-wayback-6c8f3770/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-20-preli",
+   "fetched": "2026-12-12T18:59:49+00:00",
+   "sha256_source": "9c81096e039802096d097e1acdb6d1644e865e41bdc095ab3841f2f943ed13ca"
+  },
+  {
+   "contest": "dhaka-preliminary-2021",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/dhaka-preliminary/dhaka-preliminary-2021/judge-codemarshal/20220927-wayback-f9c0c63b/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-21-preli",
+   "fetched": "2026-12-12T18:59:52+00:00",
+   "sha256_source": "a3007e68d0ca2041521e6f36c1a67c62187ec578fbc411d6bfda7776b8fff690"
+  },
+  {
+   "contest": "dhaka-preliminary-2022",
+   "artifact": "judge-codemarshal",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/dhaka-preliminary/dhaka-preliminary-2022/judge-codemarshal/20230327-wayback-84137470/page.html",
+   "url": "https://algo.codemarshal.org/contests/icpc-dhaka-22-preli",
+   "fetched": "2026-12-12T19:00:00+00:00",
+   "sha256_source": "78c9440d4cfdf0a83b7eb37b6bb3e14c1b9c0e4861b9188ee01002413bb2eedf"
   },
   {
    "contest": "dhaka-1998",
@@ -27201,6 +27352,17 @@
   },
   {
    "contest": "nordic-2022",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nordic/nordic-2022/editorial/20261212-live-20e96a25/ncpc22slides.pdf",
+   "url": "https://github.com/icpc/ncpc-web/releases/download/ncpc2022-data/ncpc22slides.pdf",
+   "fetched": "2026-12-12T19:21:15+00:00",
+   "sha256_source": "e2025e13909ba4ad2fbc544c252245ef6e7057e35d5f32a51c86ba7b485a1d63",
+   "at": "a/nordic/nordic-2022/editorial/20261114-live-1af887a8/tutorials_en.pdf"
+  },
+  {
+   "contest": "nordic-2022",
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
@@ -27268,6 +27430,17 @@
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/Nordic-Collegiate-Programming-Contest/The-2023-ICPC-Nordic-Collegiate-Programming-Contest/tutorials.pdf",
    "fetched": "2026-11-23T12:18:52+00:00",
    "sha256_source": "c2625a73399961d263ac570b7fa843bd887aafc04a0fda1f5c866dc0fcdaf8fe"
+  },
+  {
+   "contest": "nordic-2023",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nordic/nordic-2023/editorial/20261212-live-52111f77/ncpc23slides.pdf",
+   "url": "https://github.com/icpc/ncpc-web/releases/download/ncpc2023-data/ncpc23slides.pdf",
+   "fetched": "2026-12-12T19:21:15+00:00",
+   "sha256_source": "c2625a73399961d263ac570b7fa843bd887aafc04a0fda1f5c866dc0fcdaf8fe",
+   "at": "a/nordic/nordic-2023/editorial/20261123-live-e6f2f865/tutorials.pdf"
   },
   {
    "contest": "nordic-2023",
@@ -43207,6 +43380,26 @@
    "url": "https://eolymp.com/contests/tp7qkhk9a95mvdkneti6o1obg4",
    "fetched": "2026-11-03T13:31:29+00:00",
    "sha256_source": "bc811e235722c41991a7a513d4da3d53feab176412392cbda00d24530ac0efb0"
+  },
+  {
+   "contest": "urals-round-1-2004",
+   "artifact": "judge-timus",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/urals-round-1/urals-round-1-2004/judge-timus/20061017-wayback-6c54678b/page.html",
+   "url": "https://acm.timus.ru/problemset.aspx?space=14",
+   "fetched": "2026-12-12T18:54:16+00:00",
+   "sha256_source": "1b7508b5dbc5f8f84cc0900ad1a0e1eea62055c6611e38213f7363a087972506"
+  },
+  {
+   "contest": "urals-round-1-2004",
+   "artifact": "judge-timus",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/urals-round-1/urals-round-1-2004/judge-timus/20261212-live-41521284/page.html",
+   "url": "https://acm.timus.ru/problemset.aspx?space=14",
+   "fetched": "2026-12-12T18:50:29+00:00",
+   "sha256_source": "078ce276cde69ff8e038730c25e4609a9780405f7f7daddd80a715c88e4f0b97"
   },
   {
    "contest": "urals-2009",
