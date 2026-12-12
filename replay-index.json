@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:43:45+00:00",
+ "generated": "2026-12-12T13:54:29+00:00",
  "shard": 4,
  "shards": {
   "1": "replay",
@@ -5019,6 +5019,16 @@
   },
   {
    "contest": "brazil-2017",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil/brazil-2017/editorial/20261209-live-e6dfc16c/presentation_brazil_nopause.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2017/resultados/presentation_brazil_nopause.pdf",
+   "fetched": "2026-12-09T04:57:19+00:00",
+   "sha256_source": "83d221df4f70564fa0874fdaf834b8457e11e8b2beecbbb034c5363da4ef15be"
+  },
+  {
+   "contest": "brazil-2017",
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
@@ -5349,6 +5359,16 @@
   },
   {
    "contest": "brazil-2023",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil/brazil-2023/editorial/20261209-live-93956ba8/editorial.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2023/contest/editorial.pdf",
+   "fetched": "2026-12-09T04:58:17+00:00",
+   "sha256_source": "346c0ea16c028738ef77f8a5dcce0ad2eefecd93967d8c347320c22e889a1b72"
+  },
+  {
+   "contest": "brazil-2023",
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
@@ -5488,6 +5508,47 @@
    "url": "https://codeforces.com/gym/106178",
    "fetched": "2026-11-13T07:17:14+00:00",
    "sha256_source": "43e0022826840f94c41159e145932713d16cb412439e923fed9e29b2db856aef"
+  },
+  {
+   "contest": "caribbean-local-2015",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/caribbean-local/caribbean-local-2015/editorial/20231126-wayback-457356a3/the-2015-acm-icpc-caribbean-local.html",
+   "url": "https://halexv.blogspot.com/2015/10/the-2015-acm-icpc-caribbean-local.html",
+   "fetched": "2026-12-11T23:33:57+00:00",
+   "sha256_source": "a24ccc347f425416cae68aab6148b84d8c06815e324c1e05652e1ef09ee37130"
+  },
+  {
+   "contest": "caribbean-local-2015",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/caribbean-local/caribbean-local-2015/editorial/20261211-live-92cb4eb6/the-2015-acm-icpc-caribbean-local.html",
+   "url": "https://halexv.blogspot.com/2015/10/the-2015-acm-icpc-caribbean-local.html",
+   "fetched": "2026-12-11T23:33:26+00:00",
+   "sha256_source": "41decf8f1dc7cdf80d540ef182a798259ca58cbeb59cc3a96c5aa31c90d741b3"
+  },
+  {
+   "contest": "caribbean-local-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/caribbean-local/caribbean-local-2019/editorial/20240701-wayback-3ac9518a/editorial_clc2019.pdf",
+   "url": "https://matcomgrader.com/media/contests/6245/editorial_clc2019.pdf",
+   "fetched": "2026-12-11T23:34:54+00:00",
+   "sha256_source": "68485c9bb7ea7a8d69fafac4aaba4991a28787ab600f47f850ccfdbfe47f9062"
+  },
+  {
+   "contest": "caribbean-local-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/caribbean-local/caribbean-local-2019/editorial/20261211-live-c2eff575/editorial_clc2019.pdf",
+   "url": "https://matcomgrader.com/media/contests/6245/editorial_clc2019.pdf",
+   "fetched": "2026-12-11T23:34:34+00:00",
+   "sha256_source": "68485c9bb7ea7a8d69fafac4aaba4991a28787ab600f47f850ccfdbfe47f9062",
+   "at": "a/caribbean-local/caribbean-local-2019/editorial/20240701-wayback-3ac9518a/editorial_clc2019.pdf"
   },
   {
    "contest": "caribbean-2009",
@@ -40727,6 +40788,16 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/swerc/swerc-2019/editorial/20201231-wayback-0d5f03e2/practice-analysis.pdf",
+   "url": "https://swerc.eu/2019/theme/problems/practice-analysis.pdf",
+   "fetched": "2026-12-09T07:52:45+00:00",
+   "sha256_source": "316add2505c65ad170ed8e3f54ad64be7f4a817de13f41760dcf46d8a126d9bc"
+  },
+  {
+   "contest": "swerc-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/swerc/swerc-2019/editorial/20201231-wayback-6a1c3140/swerc-analysis.pdf",
    "url": "https://swerc.eu/2019/theme/problems/swerc-analysis.pdf",
    "fetched": "2026-11-14T11:23:53+00:00",
@@ -40753,6 +40824,17 @@
    "fetched": "2026-11-14T11:25:39+00:00",
    "sha256_source": "9dbd55ed21e459f80626de16d71acf6f7b1ca8981b421e9da9ba775952999f40",
    "at": "a/swerc/swerc-2019/editorial/20201231-wayback-6a1c3140/swerc-analysis.pdf"
+  },
+  {
+   "contest": "swerc-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/swerc/swerc-2019/editorial/20261209-live-9a761cde/practice-analysis.pdf",
+   "url": "https://swerc.eu/2019/theme/problems/practice-analysis.pdf",
+   "fetched": "2026-12-09T07:52:36+00:00",
+   "sha256_source": "316add2505c65ad170ed8e3f54ad64be7f4a817de13f41760dcf46d8a126d9bc",
+   "at": "a/swerc/swerc-2019/editorial/20201231-wayback-0d5f03e2/practice-analysis.pdf"
   },
   {
    "contest": "swerc-2019",
