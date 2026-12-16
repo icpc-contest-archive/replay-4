@@ -1,0 +1,822 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://matcomgrader.com/contest/problems/6245">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+        <meta charset="UTF-8">
+        <meta name="description"
+              content="Matcom Online Grader. Programming contests, algorithms and mathematics.">
+        <meta name="keywords"
+              content="programming algorithm contest competition informatics olympiads c++ java python graphs matcom" />
+
+        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+        <meta http-equiv="Cache-Control" max-age="0"/>
+        <meta http-equiv="Pragma" content="no-cache" />
+
+        
+            
+        
+        <title>The 2019 ICPC Caribbean Local Contests (Real) | Problems | MatCom Online Grader</title>
+        <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/mog/images/favicon.ico"/>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha256-916EbMg70RQy9LHiGkXzG8hSg9EdNy97GazNG/aiY1w=" crossorigin="anonymous" />
+        <link href="/static/mog/css/body.css?v=7" rel="stylesheet"/>
+
+        <!-- AddSense configuration -->
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({
+                google_ad_client: "ca-pub-2363660083477988",
+                enable_page_level_ads: true
+            });
+        </script>
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-108230808-1"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', 'UA-108230808-1');
+        </script>
+
+        
+            
+        
+
+        <style>
+            .no-underline {
+                text-decoration: none !important;
+            }
+
+            /* USED IN HOME */
+            .first-post {
+                margin-top: 0 !important;
+            }
+
+            /* USED IN SUBMIT */
+            .CodeMirror {
+                border: 1px solid #DDD;
+                height: auto;
+            }
+
+            /* COMMENTS */
+            img.media-object {
+                height: 64px; width: 64px;
+            }
+
+            /* BIG TITLE IN SOME PAGES */
+            h1.title, h2.title, h3.title, h4.title, h5.title {
+                margin-top: 0 !important;
+            }
+
+            /* UNIFORM TEXT (used as small/medium titles) */
+            .uniform-text {
+                font-weight: bold;
+                color: #999;
+                text-transform: uppercase;
+            }
+
+            .uniform-text.uniform-small {  font-size: 11px; }
+            .uniform-text.uniform-medium { font-size: 13px; }
+            .uniform-text.uniform-big { font-size: 15px; }
+
+            /* MARGIN  SHORTCUTS */
+            .margin-left-0 { margin-left: 0px !important; }
+            .margin-left-5 { margin-left: 5px !important; }
+            .margin-left-10 { margin-left: 10px !important; }
+            .margin-left-15 { margin-left: 15px !important; }
+            .margin-left-20 { margin-left: 20px !important; }
+            .margin-left-25 { margin-left: 25px !important; }
+
+            .margin-top-0 { margin-top: 0px !important; }
+            .margin-top-5 { margin-top: 5px !important; }
+            .margin-top-10 { margin-top: 10px !important; }
+            .margin-top-15 { margin-top: 15px !important; }
+            .margin-top-20 { margin-top: 20px !important; }
+            .margin-top-25 { margin-top: 25px !important; }
+
+            .margin-bottom-0 { margin-bottom: 0px !important; }
+            .margin-bottom-5 { margin-bottom: 5px !important; }
+            .margin-bottom-10 { margin-bottom: 10px !important; }
+            .margin-bottom-15 { margin-bottom: 15px !important; }
+            .margin-bottom-20 { margin-bottom: 20px !important; }
+            .margin-bottom-25 { margin-bottom: 25px !important; }
+
+            .padding-0 { padding: 0 !important; }
+            .margin-0 { margin: 0 !important; }
+
+            /* Used mostly in wells */
+            .bckg-white {
+                background-color: white !important;
+            }
+
+            /* Contest Standing */
+            .problem-solved { background-color: #DFF0D8; color: #468847; }
+            .problem-failed { background-color: #F2DEDE; color: #B94A48; }
+            .problem-pending { background-color: #9999FF; color: #000000; }
+            .problem-solved-first { background-color: #B9D4AC; color: #39703A; }
+            .contest-solved-first { background-color: #d49836; color: #704e1b; }
+
+            .problem-solved-legend { background-color: #a0d497; color: #468847; }
+            .problem-failed-legend { background-color: #e97d6c; color: #B94A48; }
+            .problem-pending-legend { background-color: #7676d8; color: #000000; }
+            .problem-solved-first-legend { background-color: #76a463; color: #39703A; }
+            .contest-solved-first-legend { background-color: #d39736; color: #704e1b; }
+
+            .token-input-list-facebook {
+                width: 100% !important;
+            }
+
+            /* Used in helped text of a form */
+            .form-help-text {
+                color: #777;
+                display: block;
+                margin-top: 5px;
+            }
+            .form-help-text-checkbox {
+                padding-left: 20px;
+            }
+
+            /* Used as a title of a well element */
+            .well > .well-title {
+                margin-top: 0;
+                margin-bottom: 1.25rem;
+                font-size: 1.6rem;
+                font-weight: 700;
+                line-height: 1.2;
+            }
+        </style>
+    </head>
+
+    <body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="http://matcomgrader.com/contest/problems/6245">http://matcomgrader.com/contest/problems/6245</a> (live fetch 2026-12-11)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/caribbean-local-2019.html">caribbean-local-2019</a>  <a href="https://web.archive.org/web/*/http://matcomgrader.com/contest/problems/6245">wayback</a>  <a href="http://matcomgrader.com/contest/problems/6245">live</a></div>
+
+        <nav class="navbar navbar-inverse navbar-fixed-top">
+            <div class="container">
+                <div id="navbar" class="navbar-collapse collapse">
+                    <ul class="nav navbar-nav">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/users/">Users</a></li>
+                        <li><a href="/problems/">Problems</a></li>
+                        <li><a href="/contests/">Contests</a></li>
+                        <li><a href="/posts/">Posts</a></li>
+                        <li><a href="/submissions/">Submissions</a></li>
+                        <li><a href="/faq/">FAQ</a></li>
+                        <li>
+                            <a href="https://www.paypal.com/donate/?hosted_button_id=H8DNJ354WNMZC" target="_blank">
+                                <span style="font-size: 1em; vertical-align: middle;">❤️</span>
+                                Donate
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="nav navbar-nav navbar-right">
+                        
+                            ﻿
+
+
+
+    <li>
+        <a href="/login/">Login</a>
+    </li>
+    <li>
+        <a href="/register/">Register</a>
+    </li>
+
+
+                        
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div class="row">
+                <div class="page-header">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <a href="/">
+                                
+                                
+                                    <img src="/static/mog/images/logo.png" class="img-responsive"
+                                         alt="MOG"/>
+                                
+                            </a>
+                        </div>
+                        <div class="col-md-9">
+                            <div class="pull-right">
+                                <form action="/i18n/setlang/" method="post" style="display: inline-block;">
+                                    <input type="hidden" name="csrfmiddlewaretoken" value="redacted">
+                                    <input type="hidden" name="language" value="es" />
+                                    <a href="javascript:;" class="no-underline" onclick="this.parentNode.submit();">
+                                        <img src="/static/mog/images/spa-flag.png" alt="Spanish" class="flagSizeSmall"/>
+                                    </a>
+                                </form>
+                                |
+                                <form action="/i18n/setlang/" method="post" style="display: inline-block;">
+                                    <input type="hidden" name="csrfmiddlewaretoken" value="redacted">
+                                    <input type="hidden" name="language" value="en" />
+                                    <a href="javascript:;" class="no-underline" onclick="this.parentNode.submit();">
+                                        <img src="/static/mog/images/eng-flag.png" alt="English" class="flagSizeSmall"/>
+                                    </a>
+                                </form>
+                            </div>
+                            <h1>Matcom Online Grader</h1>
+                            <!-- <div class="alert alert-info" role="alert">
+                                ℹ️ We've recently migrated MOG to a new server with a different grader. As a result, some features—especially those related to submission evaluation—might not work correctly. If you encounter any issues, please report them by clicking the exclamation icon in the bottom right corner of the website.
+                            </div> -->
+                            <a href="https://github.com/MatcomOnlineGrader/judge" target="_blank" style="display: inline-flex; align-items: center;">
+                                <img src="/static/mog/images/github-mark.svg" height="20px" style="display: block;" />
+                                <span style="line-height: 1; margin-left: 5px;">View on GitHub</span>
+                            </a>
+                            <a href="https://discord.gg/ZVYCzPXMGa" target="_blank" style="display: inline-flex; align-items: center; margin-left: 10px;">
+                                <img src="/static/mog/images/Discord-Symbol-Black.svg" height="20px" style="display: block;" />
+                                <span style="line-height: 1; margin-left: 5px;">Join our community</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+                
+
+            
+
+            
+                <div class="row">
+                    <div class="col-md-3">
+                        
+    
+
+
+
+
+
+
+<div class="row">
+    <div class="col-md-12">
+        <table class="table table-bordered">
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="text-center">
+                            <h3>
+                                <a href="/contest/problems/6245" class="no-underline">
+                                    The 2019 ICPC Caribbean Local Contests (Real)
+                                </a>
+                            </h3>
+
+                            
+                                
+                                    
+                                        <h5>Ended</h5>
+                                    
+                                
+                            
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <ul class="nav nav-pills nav-stacked">
+                            <li class="">
+                                <a href="/contest/overview/6245">
+                                    <i class="glyphicon glyphicon-info-sign"></i> Overview
+                                </a>
+                            </li>
+                            
+                                <li class="active">
+                                    <a href="/contest/problems/6245">
+                                        <i class="glyphicon glyphicon-list-alt"></i> Problems
+                                    </a>
+                                </li>
+                                <li class="">
+                                    <a href="/contest/standing/6245?group=<all>">
+                                        <i class="glyphicon glyphicon-signal"></i> Standing
+                                    </a>
+                                </li>
+                                <li class="">
+                                    <a href="/contest/submissions/6245">
+                                        <i class="glyphicon glyphicon-road"></i> Submissions
+                                    </a>
+                                </li>
+                                <li class="">
+                                    
+                                        
+                                            
+                                                <a href="/submit/9574/">
+                                                    <i class="glyphicon glyphicon-envelope"></i> Submit
+                                                </a>
+                                            
+                                        
+                                    
+                                </li>
+                                <li class="">
+                                    <a href="/contest/6245/clarifications">
+                                        <i class="glyphicon glyphicon-question-sign"></i> Clarifications
+                                        
+                                    </a>
+                                </li>
+                            
+                            
+                            
+                            <li>
+                                <a class="" href="#" data-toggle="modal" data-target="#register-6245">
+                                    <i class="glyphicon glyphicon-log-in"></i> Virtual participation
+                                </a>
+                                
+
+<div class="modal fade" id="register-6245" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog modal-sm" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                        aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">
+                    Register
+                </h4>
+            </div>
+            <div class="modal-body">
+                <p class="text-justify">
+                    Are you sure you want to participate in this contest ?
+                    
+                        If you select a team then virtual participation for other team members will be disabled. So, pick one if and only if your teammates are ready to compete with you.
+                    
+                </p>
+                <form action="/contest/register/6245" method="post">
+                    <input type="hidden" name="csrfmiddlewaretoken" value="redacted">
+                    
+                        <div class="form-group">
+                            <label for="name"></label>
+                            <select id="name" name="team" class="form-control">
+                                <option value="">-- Individual --</option>
+                                
+                            </select>
+                        </div>
+                    
+                    <div class="text-center">
+                        <button type="button" class="btn btn-default" data-dismiss="modal">No</button>
+                        <button type="submit" class="btn btn-primary">Yes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+                            </li>
+                            
+                        </ul>
+                    </td>
+                </tr>
+                
+                
+            </tbody>
+        </table>
+    </div>
+
+    
+    
+</div>
+
+
+    <script>
+        const downloadJson = document.getElementById("download-json-saris");
+        function changeDownloadUrl(url) {
+            downloadJson.setAttribute('href', "/contest/saris/6245/download?group=" + url)
+        }
+    </script>
+
+
+                    </div>
+                    <div class="col-md-9">
+                        <section>
+                            
+    <div class="row">
+        <div class="col-md-12">
+            <div class="row">
+                <div class="col-md-12">
+                    <h3 class="title margin-bottom-20">
+                        Problems
+                        
+
+
+
+
+
+
+                    </h3>
+                </div>
+
+                
+
+                <div class="col-md-12">
+                    <table class="table table-bordered">
+                        <thead>
+                        <tr>
+                            <th class="cell-problem-letter"></th>
+                            <th>Problem</th>
+                            <th class="cell-small">Solved</th>
+                            <th class="cell-small">Submit</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9574/string-in-the-tree-i/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %235acafa &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        A
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9574/string-in-the-tree-i/">String in the tree I</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    31
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9574/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9575/string-in-the-tree-ii/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %23ff2121 &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        B
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9575/string-in-the-tree-ii/">String in the tree II</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    2
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9575/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9576/chinese-curves/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %23a642b3 &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        C
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9576/chinese-curves/">Chinese curves</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    0
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9576/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9577/set/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %23fff024 &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        D
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9577/set/">Set</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    8
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9577/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9578/rotate-circles/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %233d3d3d &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        E
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9578/rotate-circles/">Rotate circles</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    12
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9578/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9579/sigma/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %2300ff15 &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        F
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9579/sigma/">Sigma</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    2
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9579/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9580/three-numbers/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %235841d9 &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        G
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9580/three-numbers/">Three numbers</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    84
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9580/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9581/queries-with-recurrences/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %23b3b3b3 &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        H
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9581/queries-with-recurrences/">Queries with recurrences</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    11
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9581/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9582/build-me-a-fence/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %23a86f25 &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        I
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9582/build-me-a-fence/">Build me a fence</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    0
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9582/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9583/elevator/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %23ffa51f &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        J
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9583/elevator/">Elevator</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    82
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9583/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                            
+                                
+                                    <tr class="">
+                                
+
+                                <th class="text-center cell-medium">
+                                    <a href="/problem/9605/polygon/"
+                                       
+                                           style="padding: 10px; color: #ffffff; background: no-repeat center/25px url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 17.5 20.2&quot;><path fill=&quot; %23ff66ff &quot; d=&quot;M17.5 8.3c0 6-8.7 11.8-8.7 11.8S0 14.3 0 8.3C0 3.7 3.9 0 8.7 0S17.5 3.7 17.5 8.3z&quot;/></svg>');"
+                                       
+                                    >
+                                        K
+                                    </a>
+                                </th>
+                                <td>
+                                    <a href="/problem/9605/polygon/">Polygon</a>
+                                </td>
+                                
+                                <td class="text-center">
+                                    0
+                                </td>
+                                <td class="text-center">
+                                    <a href="/submit/9605/"><i
+                                            class="glyphicon glyphicon-envelope"></i></a>
+                                </td>
+                            </tr>
+                            
+                        
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                        </section>
+                    </div>
+                </div>
+            
+
+            <div id="report-issues"></div>
+
+            <hr>
+
+            <footer>
+                <div class="center">
+                    <p>&copy; 2016 - 2026 Matcom Online Grader (MOG)</p>
+                    <p>Server Time: 11th December 2026 18:34</p>
+                    <p>
+                        <a href="https://www.facebook.com/MatcomOnlineGrader" target="_blank" style="text-decoration: none;">
+                            <img src="/static/mog/images/fl.png" class="margin-right-5">
+                        </a>
+                        <a href="https://twitter.com/MatcomGrader" target="_blank" style="text-decoration: none;">
+                            <img src="/static/mog/images/tl.png" class="margin-left-5">
+                        </a>
+                    </p>
+                    <p>
+                        <a href="/privacy/">
+                            Privacy Policy
+                        </a>
+                    </p>
+                    <div class="d-flex justify-content-center flex-column align-items-center text-center margin-top-25">
+                        <div>Sponsored by</div>
+                        <a href="https://www.clubesdeprogramacioncompetitiva.com">
+                            <img src="/static/mog/images/cpc.webp" class="img-fluid" width="256px" height="auto"
+                                alt="Clubes de Programación Competitiva CPC" />
+                        </a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js" integrity="sha256-cCueBR6CsyA4/9szpPfrX3s49M9vUU5BgtiJj06wt/s=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha256-U5ZEeKfGNOja007MMD3YBI0A3OSZOQbeG6z2f2Y0hu8=" crossorigin="anonymous"></script>
+        <script type="text/javascript" src="/static/mog/js/mog.js"></script>
+
+        
+        <script>
+            var CurrentUser = {
+                csrftoken: 'redacted',
+                authenticated: ('False' === 'True')
+            };
+        </script>
+
+        <script crossorigin src="https://unpkg.com/react@16/umd/react.production.min.js"></script>
+        <script crossorigin src="https://unpkg.com/react-dom@16/umd/react-dom.production.min.js"></script>
+        <script type="text/javascript" src="/static/frontend/dist/bundle.js"></script>
+
+        
+            
+        
+
+        <script>
+            $(document).ready(function () {
+                 $('[data-toggle="tooltip"]').tooltip();
+                 $('[data-toggle="popover"]').popover();
+                if (window.MOG !== undefined) {
+                    window.MOG.initializeSummernote(false);
+                    window.MOG.initializeSimpleMDE(false);
+                }
+            });
+        </script>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"af48a9406d5b4d98b771e311700b09bc","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
